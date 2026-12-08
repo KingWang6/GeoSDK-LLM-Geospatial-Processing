@@ -1,0 +1,12 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "all_touched": {
+      "default": false,
+      "title": "All Touched",
+      "type": "boolean"
+    }
+  },
+  "title": "ClipParams",
+  "type": "object"
+}

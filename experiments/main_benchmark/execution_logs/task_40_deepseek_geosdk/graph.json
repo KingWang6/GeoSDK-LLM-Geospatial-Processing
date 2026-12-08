@@ -1,0 +1,937 @@
+{
+  "schema_version": "geosdk.graph/1",
+  "operator_set": "geosdk.ops/1",
+  "resources": [
+    {
+      "id": "dsm_nj",
+      "type": "Raster",
+      "revision": "candidate-f8abfc608741ac60",
+      "sha256": "f8abfc608741ac60849cc5dbd7b2cb9884af7e5087e237d3a06d172400d28722"
+    },
+    {
+      "id": "img_may",
+      "type": "Raster",
+      "revision": "candidate-269ac75b04efa18d",
+      "sha256": "269ac75b04efa18da7f9ef1262a9c8b1d9b0ad3c1feec7fb6bd441ded92dec54"
+    },
+    {
+      "id": "img_nov",
+      "type": "Raster",
+      "revision": "candidate-f3005460344c8104",
+      "sha256": "f3005460344c81040b458fb0d2b29c6f0ef8c0b89c14844174b88d97bf7acce9"
+    },
+    {
+      "id": "mask_pair",
+      "type": "Raster",
+      "revision": "candidate-17af5f291c8c9847",
+      "sha256": "17af5f291c8c98475066280bad13548ad1e80459285dd52c4fbe6b802a2e72e1"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "operator": "geo:raster.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "img_may"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n2",
+      "operator": "geo:raster.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "img_nov"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n3",
+      "operator": "geo:raster.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "mask_pair"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n4",
+      "operator": "geo:raster.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "dsm_nj"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n17",
+      "operator": "geo:raster.select:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "names": [
+          "B8"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n18",
+      "operator": "geo:raster.select:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "names": [
+          "B4"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n5",
+      "operator": "geo:raster.select:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "names": [
+          "B8"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n6",
+      "operator": "geo:raster.select:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "names": [
+          "B4"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n11",
+      "operator": "geo:raster.select:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "names": [
+          "B8"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n12",
+      "operator": "geo:raster.select:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "names": [
+          "B4"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n20",
+      "operator": "geo:raster.select:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "names": [
+          "B8"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n21",
+      "operator": "geo:raster.select:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "names": [
+          "B4"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n29",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "scalar": 1,
+        "predicate": "eq"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n44",
+      "operator": "geo:raster.reclassify:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n4"
+        }
+      },
+      "params": {
+        "breaks": [
+          50.0,
+          100.0,
+          150.0
+        ],
+        "values": [
+          1.0,
+          2.0,
+          3.0,
+          4.0
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n19",
+      "operator": "geo:raster.add:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n17"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n18"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n7",
+      "operator": "geo:raster.subtract:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n5"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n6"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n8",
+      "operator": "geo:raster.add:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n5"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n6"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n13",
+      "operator": "geo:raster.subtract:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n11"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n12"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n14",
+      "operator": "geo:raster.add:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n11"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n12"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n22",
+      "operator": "geo:raster.add:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n20"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n21"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n30",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n29"
+        }
+      },
+      "params": {
+        "names": [
+          "cond"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n45",
+      "operator": "geo:raster.polygonize:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n44"
+        }
+      },
+      "params": {
+        "band": "Elevation",
+        "code_field": "elev_band",
+        "mean_field": "mean_value",
+        "area_field": "area"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n23",
+      "operator": "geo:raster.abs:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n19"
+        }
+      },
+      "params": {},
+      "output_type": "Raster"
+    },
+    {
+      "id": "n9",
+      "operator": "geo:raster.divide:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n7"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n8"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n15",
+      "operator": "geo:raster.divide:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n13"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n14"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n26",
+      "operator": "geo:raster.abs:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n22"
+        }
+      },
+      "params": {},
+      "output_type": "Raster"
+    },
+    {
+      "id": "n46",
+      "operator": "geo:vector.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n45"
+        }
+      },
+      "params": {
+        "old": [
+          "pixel_count"
+        ],
+        "new": [
+          "n_dsm"
+        ]
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n24",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n23"
+        }
+      },
+      "params": {
+        "scalar": 1e-06,
+        "predicate": "gt"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n10",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n9"
+        }
+      },
+      "params": {
+        "names": [
+          "ndvi_may"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n16",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n15"
+        }
+      },
+      "params": {
+        "names": [
+          "ndvi_nov"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n27",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n26"
+        }
+      },
+      "params": {
+        "scalar": 1e-06,
+        "predicate": "gt"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n47",
+      "operator": "geo:vector.select:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n46"
+        }
+      },
+      "params": {
+        "names": [
+          "elev_band",
+          "n_dsm"
+        ]
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n25",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n24"
+        }
+      },
+      "params": {
+        "names": [
+          "cond"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n28",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n27"
+        }
+      },
+      "params": {
+        "names": [
+          "cond"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n48",
+      "operator": "geo:vector.complete:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n47"
+        }
+      },
+      "params": {
+        "field": "elev_band",
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "zero_fields": [
+          "n_dsm"
+        ]
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n31",
+      "operator": "geo:raster.multiply:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n25"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n28"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n32",
+      "operator": "geo:raster.multiply:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n31"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n30"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n33",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n32"
+        }
+      },
+      "params": {
+        "names": [
+          "common_ok"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n34",
+      "operator": "geo:raster.mask:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n10"
+        },
+        "condition": {
+          "kind": "node",
+          "ref": "n33"
+        }
+      },
+      "params": {},
+      "output_type": "Raster"
+    },
+    {
+      "id": "n36",
+      "operator": "geo:raster.mask:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n16"
+        },
+        "condition": {
+          "kind": "node",
+          "ref": "n33"
+        }
+      },
+      "params": {},
+      "output_type": "Raster"
+    },
+    {
+      "id": "n35",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n34"
+        }
+      },
+      "params": {
+        "names": [
+          "ndvi_may"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n37",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n36"
+        }
+      },
+      "params": {
+        "names": [
+          "ndvi_nov"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n38",
+      "operator": "geo:raster.aggregate:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n35"
+        }
+      },
+      "params": {
+        "factor": 3,
+        "min_valid": 5
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n40",
+      "operator": "geo:raster.aggregate:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n37"
+        }
+      },
+      "params": {
+        "factor": 3,
+        "min_valid": 5
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n39",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n38"
+        }
+      },
+      "params": {
+        "names": [
+          "ndvi_may30"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n41",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n40"
+        }
+      },
+      "params": {
+        "names": [
+          "ndvi_nov30"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n49",
+      "operator": "geo:statistics.zonal:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n39"
+        },
+        "zones": {
+          "kind": "node",
+          "ref": "n48"
+        }
+      },
+      "params": {
+        "band": "ndvi_may30",
+        "statistics": [
+          "count",
+          "mean"
+        ],
+        "prefix": "may",
+        "all_touched": false
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n42",
+      "operator": "geo:raster.subtract:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n41"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n39"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n50",
+      "operator": "geo:statistics.zonal:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n41"
+        },
+        "zones": {
+          "kind": "node",
+          "ref": "n49"
+        }
+      },
+      "params": {
+        "band": "ndvi_nov30",
+        "statistics": [
+          "mean"
+        ],
+        "prefix": "nov",
+        "all_touched": false
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n43",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n42"
+        }
+      },
+      "params": {
+        "names": [
+          "delta_ndvi30"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n51",
+      "operator": "geo:statistics.zonal:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n43"
+        },
+        "zones": {
+          "kind": "node",
+          "ref": "n50"
+        }
+      },
+      "params": {
+        "band": "delta_ndvi30",
+        "statistics": [
+          "mean"
+        ],
+        "prefix": "delta",
+        "all_touched": false
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n52",
+      "operator": "geo:vector.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n51"
+        }
+      },
+      "params": {
+        "old": [
+          "may_count",
+          "may_mean",
+          "nov_mean",
+          "delta_mean"
+        ],
+        "new": [
+          "n_pair30",
+          "may_ndvi_mean",
+          "nov_ndvi_mean",
+          "delta_ndvi_mean"
+        ]
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n53",
+      "operator": "geo:vector.select:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n52"
+        }
+      },
+      "params": {
+        "names": [
+          "elev_band",
+          "n_dsm",
+          "n_pair30",
+          "may_ndvi_mean",
+          "nov_ndvi_mean",
+          "delta_ndvi_mean"
+        ]
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n54",
+      "operator": "geo:vector.reproject:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n53"
+        }
+      },
+      "params": {
+        "crs": "EPSG:32650"
+      },
+      "output_type": "Vector"
+    }
+  ],
+  "outputs": {
+    "result": {
+      "kind": "node",
+      "ref": "n54"
+    }
+  }
+}

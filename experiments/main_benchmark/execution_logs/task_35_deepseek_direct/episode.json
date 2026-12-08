@@ -1,0 +1,99 @@
+{
+  "id": "R05-python-r01",
+  "task_id": "R05",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/R05-python-r01.json",
+  "context_sha256": "70d7ac54e298c7658682e6c6e3481daf887f5e1aa742014da85f87cc0ec7110c",
+  "model_requests": 1,
+  "elapsed_s": 173.57891460000246,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.2248601999999664,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 9,
+      "reference_rows": 9,
+      "fields": {
+        "pair_valid_ratio": true,
+        "may_valid_ratio": true,
+        "n_index_pair": true,
+        "may_pair_mean": true,
+        "paired_difference": true,
+        "nov_valid_ratio": true,
+        "n_total": true,
+        "grid_id": true,
+        "may_own_mean": true,
+        "nov_own_mean": true,
+        "own_difference": true,
+        "nov_pair_mean": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 1.1641532182693481e-10,
+      "max_geometry_difference_area": 3.9581209421157837e-07
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.2248601999999664,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 9,
+      "reference_rows": 9,
+      "fields": {
+        "pair_valid_ratio": true,
+        "may_valid_ratio": true,
+        "n_index_pair": true,
+        "may_pair_mean": true,
+        "paired_difference": true,
+        "nov_valid_ratio": true,
+        "n_total": true,
+        "grid_id": true,
+        "may_own_mean": true,
+        "nov_own_mean": true,
+        "own_difference": true,
+        "nov_pair_mean": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 1.1641532182693481e-10,
+      "max_geometry_difference_area": 3.9581209421157837e-07
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 170.26031379999768,
+  "provider_reported_usage": {
+    "prompt_tokens": 10825,
+    "completion_tokens": 18688,
+    "total_tokens": 29513
+  },
+  "requests_with_usage": 1
+}

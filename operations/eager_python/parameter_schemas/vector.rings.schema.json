@@ -1,0 +1,19 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "radii": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 32,
+      "minItems": 1,
+      "title": "Radii",
+      "type": "array"
+    }
+  },
+  "required": [
+    "radii"
+  ],
+  "title": "RingsParams",
+  "type": "object"
+}

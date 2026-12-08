@@ -1,0 +1,22 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "factor": {
+      "maximum": 100,
+      "minimum": 1,
+      "title": "Factor",
+      "type": "integer"
+    },
+    "min_valid": {
+      "minimum": 1,
+      "title": "Min Valid",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "factor",
+    "min_valid"
+  ],
+  "title": "AggregateParams",
+  "type": "object"
+}

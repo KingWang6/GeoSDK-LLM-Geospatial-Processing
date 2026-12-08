@@ -1,0 +1,32 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": null,
+  "execution_success": true,
+  "output_success": true,
+  "correct": false,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 1.0896183000004385,
+    "infrastructure_error": false,
+    "diagnostic": ""
+  },
+  "evaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 154,
+    "reference_rows": 154,
+    "fields": {
+      "source_id": true,
+      "near_sport_length_m": true,
+      "near_ratio": true,
+      "inside_length_m": true
+    },
+    "geometry_equal": false,
+    "max_geometry_distance": 320.1684241747817,
+    "max_geometry_difference_area": 0.0
+  }
+}

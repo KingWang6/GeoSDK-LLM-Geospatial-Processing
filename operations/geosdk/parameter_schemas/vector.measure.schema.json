@@ -1,0 +1,24 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "field": {
+      "minLength": 1,
+      "title": "Field",
+      "type": "string"
+    },
+    "metric": {
+      "enum": [
+        "area",
+        "length"
+      ],
+      "title": "Metric",
+      "type": "string"
+    }
+  },
+  "required": [
+    "field",
+    "metric"
+  ],
+  "title": "MeasureParams",
+  "type": "object"
+}

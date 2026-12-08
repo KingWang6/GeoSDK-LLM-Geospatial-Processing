@@ -1,0 +1,83 @@
+{
+  "id": "08-eager-r01",
+  "task_id": "08",
+  "arm": "eager",
+  "repetition": 1,
+  "context": "contexts/08-eager-r01.json",
+  "context_sha256": "e626776d15d7cfe7a20af77dba0d34cc5e687cc4c85482cf26998015d402c3a6",
+  "model_requests": 1,
+  "elapsed_s": 2.607841399993049,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.3540888999996241,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 3,
+      "reference_rows": 3,
+      "fields": {
+        "new_unique_xy": true,
+        "bus_records": true,
+        "bus_unique_xy": true,
+        "minutes": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.3540888999996241,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 3,
+      "reference_rows": 3,
+      "fields": {
+        "new_unique_xy": true,
+        "bus_records": true,
+        "bus_unique_xy": true,
+        "minutes": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 143.33561390000978,
+  "provider_reported_usage": {
+    "prompt_tokens": 14319,
+    "completion_tokens": 9612,
+    "total_tokens": 23931
+  },
+  "requests_with_usage": 1
+}

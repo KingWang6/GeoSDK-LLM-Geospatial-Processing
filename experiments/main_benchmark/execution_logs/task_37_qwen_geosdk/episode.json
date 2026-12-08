@@ -1,0 +1,91 @@
+{
+  "id": "R08-sdk-r01",
+  "task_id": "R08",
+  "arm": "sdk",
+  "repetition": 1,
+  "context": "contexts/R08-sdk-r01.json",
+  "context_sha256": "5365891d44971c898f1c32341f1786f47d4d4010c9a78336fcf600d1129ef71f",
+  "model_requests": 1,
+  "elapsed_s": 14.851403200000277,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.0572849999989558,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "results": {
+        "jiangning": {
+          "passed": true,
+          "grid_and_bands_equal": true,
+          "mask_equal": true,
+          "values_equal": true,
+          "max_abs_error": 0.0
+        },
+        "huangshan": {
+          "passed": true,
+          "grid_and_bands_equal": true,
+          "mask_equal": true,
+          "values_equal": true,
+          "max_abs_error": 0.0
+        }
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.0572849999989558,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "results": {
+        "jiangning": {
+          "passed": true,
+          "grid_and_bands_equal": true,
+          "mask_equal": true,
+          "values_equal": true,
+          "max_abs_error": 0.0
+        },
+        "huangshan": {
+          "passed": true,
+          "grid_and_bands_equal": true,
+          "mask_equal": true,
+          "values_equal": true,
+          "max_abs_error": 0.0
+        }
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 11.724687100000665,
+  "provider_reported_usage": {
+    "prompt_tokens": 10609,
+    "completion_tokens": 1752,
+    "total_tokens": 12361
+  },
+  "requests_with_usage": 1
+}

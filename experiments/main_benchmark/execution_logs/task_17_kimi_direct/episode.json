@@ -1,0 +1,71 @@
+{
+  "id": "N05-python-r01",
+  "task_id": "N05",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/N05-python-r01.json",
+  "context_sha256": "fb699e61f959ba1825f3e200eed34f3249b6b8fbe0ed7849420a07ee30d682c7",
+  "model_requests": 1,
+  "elapsed_s": 602.1109518000012,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.5059447000021464,
+      "infrastructure_error": false,
+      "diagnostic": "<PROJECT_ROOT>\\runtime\\experiment-new20-kimi-r1-v1\\episodes\\N05-python-r01\\attempt-00\\request\\program.py:119: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.\r\n  aoi_union = aoi_t.unary_union\r\n"
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": false,
+      "rows": 25308,
+      "reference_rows": 2039,
+      "error": "OUTPUT_STRUCTURE",
+      "missing_fields": [],
+      "extra_fields": []
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.5059447000021464,
+      "infrastructure_error": false,
+      "diagnostic": "<PROJECT_ROOT>\\runtime\\experiment-new20-kimi-r1-v1\\episodes\\N05-python-r01\\attempt-00\\request\\program.py:119: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.\r\n  aoi_union = aoi_t.unary_union\r\n"
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": false,
+      "rows": 25308,
+      "reference_rows": 2039,
+      "error": "OUTPUT_STRUCTURE",
+      "missing_fields": [],
+      "extra_fields": []
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 600.0514603000047,
+  "provider_reported_usage": {
+    "prompt_tokens": 9690,
+    "completion_tokens": 19470,
+    "total_tokens": 29160
+  },
+  "requests_with_usage": 1
+}

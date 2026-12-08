@@ -1,0 +1,27 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "old": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Old",
+      "type": "array"
+    },
+    "new": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "New",
+      "type": "array"
+    }
+  },
+  "required": [
+    "old",
+    "new"
+  ],
+  "title": "RenameParams",
+  "type": "object"
+}

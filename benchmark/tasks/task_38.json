@@ -1,0 +1,92 @@
+{
+  "task_id": "38",
+  "original_task_id": "R09",
+  "category": "Raster",
+  "task_description": "输入标识：dsm_nj、dsm_hs。\r\n\r\n分别输出江宁与黄山DSM的有效高程像元数、均值、P5/P50/P95，以及按规定Horn公式生成的有效坡度像元数、均值、[0,5)、[5,15)、[15,30)、[30,90]度四类像元比例。高程使用原有有效支持，坡度使用自己的有效支持；分位数用线性插值。结果为两行JSON表，region取jiangning和huangshan。\r\n\r\n公开计算口径（两组相同）：\r\n高程输入是Copernicus DSM，包含地物表面影响，水平和高程单位均为米，保留负高程；不可直接解释为裸地地形或工程道路高程。江宁和黄山是不同地点，不能按数组位置逐像元相减。\r\n坡度/坡向固定使用30米DSM的3×3 Horn加权梯度，不启用边缘插值。设z1..z9按从北到南、从西到东排列，gx=(z3+2z6+z9−z1−2z4−z7)/240，gy=(z1+2z2+z3−z7−2z8−z9)/240。坡度=atan(sqrt(gx²+gy²))转角度；下坡坡向=(atan2(−gx,−gy)转角度+360)%360，0为北、90为东。任意邻域输入无效则输出无效，最外一圈不计算。\r\n输出必须保留规定CRS、网格、波段/字段及无效掩膜。NoData的实际数值编码可不同，但有效位置须一致。面积按任务定义的平面几何或像元数×像元面积计算，不能混用；空类别是否保留按任务约定。表格输出采用JSON对象或记录数组；多产物输出使用具名结果清单。\r\n\r\n\r\n输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"Table\",\r\n  \"container\": \"JSON\",\r\n  \"required_fields\": [\r\n    \"region\",\r\n    \"n_elevation\",\r\n    \"elev_mean\",\r\n    \"elev_p5\",\r\n    \"elev_p50\",\r\n    \"elev_p95\",\r\n    \"n_slope\",\r\n    \"slope_mean\",\r\n    \"slope_ratio_1\",\r\n    \"slope_ratio_2\",\r\n    \"slope_ratio_3\",\r\n    \"slope_ratio_4\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"region\"\r\n  ],\r\n  \"crs\": null,\r\n  \"exact_fields\": [\r\n    \"n_elevation\",\r\n    \"n_slope\"\r\n  ],\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-06,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"null_statistics\": \"empty count=0; missing means and undefined differences=null; retain empty classes when requested\",\r\n  \"layer_policy\": \"one GeoPackage layer; layer name unrestricted\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "dsm_nj",
+      "type": "Raster",
+      "revision": "candidate-f8abfc608741ac60",
+      "path": "inputs/resource_000.tif",
+      "title": "dsm_nj",
+      "sha256": "f8abfc608741ac60849cc5dbd7b2cb9884af7e5087e237d3a06d172400d28722",
+      "raster": {
+        "bands": [
+          "Elevation"
+        ],
+        "crs": "EPSG:32650",
+        "width": 340,
+        "height": 340,
+        "transform": [
+          30.0,
+          0.0,
+          665100.0,
+          0.0,
+          -30.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    },
+    {
+      "id": "dsm_hs",
+      "type": "Raster",
+      "revision": "candidate-fc2b0b11fc11a45e",
+      "path": "inputs/resource_001.tif",
+      "title": "dsm_hs",
+      "sha256": "fc2b0b11fc11a45e1d984b06d94cfe1a408b2ed8a88a9aa472e919dfab18bc72",
+      "raster": {
+        "bands": [
+          "Elevation"
+        ],
+        "crs": "EPSG:32650",
+        "width": 340,
+        "height": 340,
+        "transform": [
+          30.0,
+          0.0,
+          607560.0,
+          0.0,
+          -30.0,
+          3337800.0
+        ]
+      },
+      "vector": null
+    }
+  ],
+  "output_contract": {
+    "type": "Table",
+    "container": "JSON",
+    "required_fields": [
+      "region",
+      "n_elevation",
+      "elev_mean",
+      "elev_p5",
+      "elev_p50",
+      "elev_p95",
+      "n_slope",
+      "slope_mean",
+      "slope_ratio_1",
+      "slope_ratio_2",
+      "slope_ratio_3",
+      "slope_ratio_4"
+    ],
+    "key_fields": [
+      "region"
+    ],
+    "crs": null,
+    "exact_fields": [
+      "n_elevation",
+      "n_slope"
+    ],
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-06,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+    "layer_policy": "one GeoPackage layer; layer name unrestricted"
+  },
+  "reference_path": "private/38/result.json"
+}

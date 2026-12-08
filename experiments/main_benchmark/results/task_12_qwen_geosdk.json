@@ -1,0 +1,35 @@
+{
+  "task_number": "12",
+  "original_task_id": "K04",
+  "model": "qwen",
+  "arm": "sdk",
+  "episode_id": "K04-sdk-r01",
+  "primary_correct": true,
+  "raw_correct": true,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 8,
+    "reference_rows": 8,
+    "fields": {
+      "source_id": true,
+      "nearest_water_id": true,
+      "water_dist_m": true,
+      "green50_m2": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/12/qwen/sdk/result.gpkg",
+  "file_sha256": {
+    "program.py": "64eaf7b2b8fff61dd9d3c2030542bde8c8fcc032036ee5d9d54bb490bfd72041",
+    "graph.json": "dc852c49dfa029f5685417bf19bfa30aee2c352ebd23868a9e9a11ad66d53b24",
+    "result.gpkg": "fa8fa5c5957611a45b12d39737bd75e70c1a87cf3af427e5447786b7b6b11ba1"
+  },
+  "archived_outcome_sha256": "5510cda48ce80dc29506f9bd9689f77176be9dcf74dbef1314551a6d249bab6c"
+}

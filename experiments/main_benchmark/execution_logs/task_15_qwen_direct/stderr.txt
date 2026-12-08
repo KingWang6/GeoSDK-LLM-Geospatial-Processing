@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-new20-qwen_local-r1-v1\episodes\N03-python-r01\attempt-00\request\program.py", line 4, in <module>
+    from scipy import ndimage
+ModuleNotFoundError: No module named 'scipy'

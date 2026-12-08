@@ -1,0 +1,116 @@
+{
+  "schema_version": "geosdk.graph/1",
+  "operator_set": "geosdk.ops/1",
+  "resources": [
+    {
+      "id": "blocks",
+      "type": "Vector",
+      "revision": "source-33ffebd6a808961e",
+      "sha256": "33ffebd6a808961ebd29d878738ff9ce6bd9c4bb6dda5b853ac5d2bc275e8d7b"
+    },
+    {
+      "id": "parcels",
+      "type": "Vector",
+      "revision": "source-70f484e6730b5297",
+      "sha256": "70f484e6730b5297283389b876125e2b0a098e7c413be71873a89db8a0a307ab"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "parcels"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n2",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "blocks"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n3",
+      "operator": "geo:vector.filter:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "field": "landuse",
+        "predicate": "eq",
+        "value": 0
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n4",
+      "operator": "geo:vector.measure:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "field": "parcel_area_m2",
+        "metric": "area"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n5",
+      "operator": "geo:vector.nearest:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n4"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "k": 1,
+        "id_field": "source_id",
+        "exclude_self": false,
+        "prefix": "nearest",
+        "connections": false
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n6",
+      "operator": "geo:vector.select:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n5"
+        }
+      },
+      "params": {
+        "names": [
+          "source_id",
+          "parcel_area_m2",
+          "nearest_id",
+          "nearest_distance"
+        ]
+      },
+      "output_type": "Vector"
+    }
+  ],
+  "outputs": {
+    "result": {
+      "kind": "node",
+      "ref": "n6"
+    }
+  }
+}

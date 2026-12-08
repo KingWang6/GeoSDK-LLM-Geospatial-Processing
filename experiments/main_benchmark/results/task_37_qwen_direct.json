@@ -1,0 +1,40 @@
+{
+  "task_number": "37",
+  "original_task_id": "R08",
+  "model": "qwen",
+  "arm": "python",
+  "episode_id": "R08-python-r01",
+  "primary_correct": true,
+  "raw_correct": true,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": true,
+    "results": {
+      "jiangning": {
+        "passed": true,
+        "grid_and_bands_equal": true,
+        "mask_equal": true,
+        "values_equal": true,
+        "max_abs_error": 0.0
+      },
+      "huangshan": {
+        "passed": true,
+        "grid_and_bands_equal": true,
+        "mask_equal": true,
+        "values_equal": true,
+        "max_abs_error": 0.0
+      }
+    }
+  },
+  "result_path": "outputs/experiment50-records/artifacts/37/qwen/python/result.json",
+  "file_sha256": {
+    "program.py": "1c5e849bcb6bd31bb74487e68d383e4b8f3d572856a7bcebbdc7e5d1fb7004f4",
+    "result.json": "369732777a13f713917caadfbef17ee60177191fb0a49815f94c64ad43226d1f",
+    "jiangning.tif": "518d5fb6a58b379c0d5d7c85283f1fc6eaffb8648f6560eb2f43a81739714663",
+    "huangshan.tif": "be564f87a0330900035c4a04640bd1a40177d073afe568ca7673f2f69cb50b0b"
+  },
+  "archived_outcome_sha256": "e9103ab4487a4b1327a9094b7163728e2e9b4f8e9c84b25609bcfc7ebf1d49bf"
+}

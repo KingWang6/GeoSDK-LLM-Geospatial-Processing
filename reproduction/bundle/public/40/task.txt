@@ -1,0 +1,44 @@
+输入标识：dsm_nj、img_may、img_nov、mask_pair。
+
+按江宁30米DSM的高程分成<50、[50,100)、[100,150)、≥150米四带。10米影像与30米DSM范围对齐，每个30米块包含3×3个10米像元。仅当块内至少5个像元的两期NDVI都有效时，分别以完全相同的这些子像元平均得到两期30米NDVI，否则该块影像结果无效。每个高程带输出融合面、高程带DSM像元总数、有效影像块数、两期均值及差值均值；四带都保留，原DSM分带几何不随影像支持缩小。
+
+公开计算口径（两组相同）：
+影像使用 prepared 反射率版本，波段名 B3/B4/B8。它已完成 DN×0.0001−0.1 与 SCL 处理，不能重复缩放或偏移。保留有限的负反射率及大于1的值，不自动截断。NDVI=(B8−B4)/(B8+B4)，NDWI=(B3−B8)/(B3+B8)。相关分母绝对值≤1e-6或输入无效时，该指数无效；指数不截断到[−1,1]。
+跨期计算在相同地理像元上进行。除任务另有明确要求，使用两期输入均有效且本任务所需指数均有限的共同支持；单期无效不能当作0或变化。两期是2024-05-10和2024-11-06，差值统一为11月减5月，仅描述季节差异，不归因为建设或退化。
+高程输入是Copernicus DSM，包含地物表面影响，水平和高程单位均为米，保留负高程；不可直接解释为裸地地形或工程道路高程。江宁和黄山是不同地点，不能按数组位置逐像元相减。
+输出必须保留规定CRS、网格、波段/字段及无效掩膜。NoData的实际数值编码可不同，但有效位置须一致。面积按任务定义的平面几何或像元数×像元面积计算，不能混用；空类别是否保留按任务约定。表格输出采用JSON对象或记录数组；多产物输出使用具名结果清单。
+
+
+输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。
+
+稳定编号与类别约定：elev_band=1/2/3/4。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "elev_band",
+    "n_dsm",
+    "n_pair30",
+    "may_ndvi_mean",
+    "nov_ndvi_mean",
+    "delta_ndvi_mean"
+  ],
+  "key_fields": [
+    "elev_band"
+  ],
+  "crs": "EPSG:32650",
+  "exact_fields": [
+    "elev_band",
+    "n_dsm",
+    "n_pair30"
+  ],
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+  "layer_policy": "one GeoPackage layer; layer name unrestricted"
+}

@@ -1,0 +1,26 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "breaks": {
+      "items": {
+        "type": "number"
+      },
+      "title": "Breaks",
+      "type": "array"
+    },
+    "values": {
+      "items": {
+        "type": "number"
+      },
+      "minItems": 1,
+      "title": "Values",
+      "type": "array"
+    }
+  },
+  "required": [
+    "breaks",
+    "values"
+  ],
+  "title": "ReclassifyParams",
+  "type": "object"
+}

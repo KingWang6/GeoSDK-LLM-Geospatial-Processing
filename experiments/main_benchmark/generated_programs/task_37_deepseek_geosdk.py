@@ -1,0 +1,22 @@
+nj = geo.raster('dsm_nj')
+hs = geo.raster('dsm_hs')
+
+nj_max = nj.focal('max', 11)
+nj_min = nj.focal('min', 11)
+nj_mean = nj.focal('mean', 11)
+nj_relief_raw = nj_max.subtract(nj_min)
+nj_relief = nj_relief_raw.rename('relief_11')
+nj_deviation_raw = nj.subtract(nj_mean)
+nj_deviation = nj_deviation_raw.rename('local_deviation_11')
+nj_out = nj_relief.stack(nj_deviation)
+
+hs_max = hs.focal('max', 11)
+hs_min = hs.focal('min', 11)
+hs_mean = hs.focal('mean', 11)
+hs_relief_raw = hs_max.subtract(hs_min)
+hs_relief = hs_relief_raw.rename('relief_11')
+hs_deviation_raw = hs.subtract(hs_mean)
+hs_deviation = hs_deviation_raw.rename('local_deviation_11')
+hs_out = hs_relief.stack(hs_deviation)
+
+result = geo.outputs(['jiangning', 'huangshan'], [nj_out, hs_out])

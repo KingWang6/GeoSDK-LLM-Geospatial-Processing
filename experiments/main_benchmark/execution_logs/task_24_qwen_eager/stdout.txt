@@ -1,0 +1,1 @@
+{"execution_mode": "functional_python", "execution_elapsed_s": 0.24454010001500137, "operation_count": 11}

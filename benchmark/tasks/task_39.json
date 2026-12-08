@@ -1,0 +1,98 @@
+{
+  "task_id": "39",
+  "original_task_id": "R10",
+  "category": "Integrated",
+  "task_description": "输入标识：bus_routes、aoi_nj、dsm_nj。\r\n\r\n对AOI内具有非零长度的公交线路部分，在EPSG:32650下分别按原始线坐标顺序每30米取样，保留原始行进顺序和重复经过，自交处不拆分，仅离开AOI后再进入时拆分。包含每个裁剪部件起点及终点，终点不重复。输出采样点，含source_id、part_id、chainage_m、DSM高程和与同部件前一个点的高程差。用所在像元的值作最近像元采样；第一点或相邻任一点无效时高程差为null，不跨部件求差。部件按有向起终点坐标字典序排列，端点相同按原始部件顺序和原始链距排序，part_id从0开始；chainage_m从裁剪部件起点重置。\r\n\r\n公开计算口径（两组相同）：\r\n高程输入是Copernicus DSM，包含地物表面影响，水平和高程单位均为米，保留负高程；不可直接解释为裸地地形或工程道路高程。江宁和黄山是不同地点，不能按数组位置逐像元相减。\r\n本组局地几何运算明确使用EPSG:32650；这是题目约定，不是系统预审策略。稳定source_id在正式实验输入准备时固定。所有像元空间统计按像元中心，不以all_touched选取；空统计count=0、均值等=null。仅在输入影像/DSM的实际范围内有栅格支持，不补零或外推。\r\n输出必须保留规定CRS、网格、波段/字段及无效掩膜。NoData的实际数值编码可不同，但有效位置须一致。面积按任务定义的平面几何或像元数×像元面积计算，不能混用；空类别是否保留按任务约定。表格输出采用JSON对象或记录数组；多产物输出使用具名结果清单。\r\n\r\n\r\n输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。\r\n\r\n稳定编号与类别约定：保留原始行进顺序和重复经过，自交处不拆部件，仅离开AOI后再进入时拆分；part_id 按有向起终点坐标字典序从0开始，端点相同按原始部件顺序与原始链距排序，chainage_m 从裁剪部件起点重置。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"source_id\",\r\n    \"part_id\",\r\n    \"chainage_m\",\r\n    \"height_m\",\r\n    \"delta_height_m\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"source_id\",\r\n    \"part_id\",\r\n    \"chainage_m\"\r\n  ],\r\n  \"crs\": \"EPSG:32650\",\r\n  \"exact_fields\": [\r\n    \"source_id\",\r\n    \"part_id\"\r\n  ],\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-06,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"null_statistics\": \"empty count=0; missing means and undefined differences=null; retain empty classes when requested\",\r\n  \"layer_policy\": \"one GeoPackage layer; layer name unrestricted\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "bus_routes",
+      "type": "Vector",
+      "revision": "candidate-25d276eca71cb7de",
+      "path": "inputs/resource_000.gpkg",
+      "title": "bus_routes",
+      "sha256": "25d276eca71cb7de4346e7aa26f68c7165a1220e25fe59664342467754ce81ee",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "LineString"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "dsm_nj",
+      "type": "Raster",
+      "revision": "candidate-f8abfc608741ac60",
+      "path": "inputs/resource_001.tif",
+      "title": "dsm_nj",
+      "sha256": "f8abfc608741ac60849cc5dbd7b2cb9884af7e5087e237d3a06d172400d28722",
+      "raster": {
+        "bands": [
+          "Elevation"
+        ],
+        "crs": "EPSG:32650",
+        "width": 340,
+        "height": 340,
+        "transform": [
+          30.0,
+          0.0,
+          665100.0,
+          0.0,
+          -30.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    },
+    {
+      "id": "aoi_nj",
+      "type": "Vector",
+      "revision": "candidate-7c9175b56ccd3ad2",
+      "path": "inputs/resource_002.gpkg",
+      "title": "aoi_nj",
+      "sha256": "7c9175b56ccd3ad20f7733ec3d532ce049eef84199d1f2e2bd3e7e8b48623afd",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "source_id",
+      "part_id",
+      "chainage_m",
+      "height_m",
+      "delta_height_m"
+    ],
+    "key_fields": [
+      "source_id",
+      "part_id",
+      "chainage_m"
+    ],
+    "crs": "EPSG:32650",
+    "exact_fields": [
+      "source_id",
+      "part_id"
+    ],
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-06,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+    "layer_policy": "one GeoPackage layer; layer name unrestricted"
+  },
+  "reference_path": "private/39/result.gpkg"
+}

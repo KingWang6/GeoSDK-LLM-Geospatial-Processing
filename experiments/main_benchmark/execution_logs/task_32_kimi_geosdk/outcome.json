@@ -1,0 +1,27 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": false,
+  "execution_success": false,
+  "output_success": false,
+  "correct": false,
+  "infrastructure_error": false,
+  "error": {
+    "code": "PARAMETER",
+    "message": "Invalid operation parameters",
+    "details": {
+      "errors": [
+        {
+          "type": "string_type",
+          "loc": [
+            "names",
+            0
+          ],
+          "msg": "Input should be a valid string"
+        }
+      ],
+      "line": 18
+    }
+  }
+}

@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\controller\sdk\geosdk\runtime.py", line 212, in execute
+    value = self._operation(node, {k: values[v.ref] for k, v in node.inputs.items()})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\controller\sdk\geosdk\runtime.py", line 183, in _operation
+    extended = execute_extended(name, inputs, p)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\controller\sdk\geosdk\extended_operations.py", line 412, in execute_extended
+    return _raster_operation(method, inputs.get("image"), inputs, p)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\controller\sdk\geosdk\extended_operations.py", line 307, in _raster_operation
+    raise ValueError("Stack requires unique band names")
+ValueError: Stack requires unique band names
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\controller\sdk_worker.py", line 44, in <module>
+    main()
+  File "<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\controller\sdk_worker.py", line 20, in main
+    report = Executor(catalog).execute(graph, output / "sdk-results")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\controller\sdk\geosdk\runtime.py", line 220, in execute
+    raise GeoError(
+geosdk.errors.GeoError: GIS operation failed

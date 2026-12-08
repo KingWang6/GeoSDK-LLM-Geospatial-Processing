@@ -1,0 +1,85 @@
+{
+  "id": "R10-python-r01",
+  "task_id": "R10",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/R10-python-r01.json",
+  "context_sha256": "054bf240408b890803471bf888607b6ec7e3f2820e15b9a898e50e6384c49387",
+  "model_requests": 1,
+  "elapsed_s": 340.8084299999973,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 2.287316900001315,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": true,
+      "rows": 16555,
+      "reference_rows": 16555,
+      "fields": {
+        "delta_height_m": true,
+        "chainage_m": true,
+        "height_m": true,
+        "source_id": true,
+        "part_id": false
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 4.799926683327254e-10,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 2.287316900001315,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": true,
+      "rows": 16555,
+      "reference_rows": 16555,
+      "fields": {
+        "delta_height_m": true,
+        "chainage_m": true,
+        "height_m": true,
+        "source_id": true,
+        "part_id": false
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 4.799926683327254e-10,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 335.8270092999992,
+  "provider_reported_usage": {
+    "prompt_tokens": 10099,
+    "completion_tokens": 33751,
+    "total_tokens": 43850
+  },
+  "requests_with_usage": 1
+}

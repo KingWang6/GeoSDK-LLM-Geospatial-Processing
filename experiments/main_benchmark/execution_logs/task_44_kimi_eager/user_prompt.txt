@@ -1,0 +1,30 @@
+44｜道路到最近服务点的距离与道路长度
+
+输入资源：streets, offices。矢量输入按源行号写入source_id；输入已统一到公开资源目录中的投影坐标系。最近服务点按整条道路几何最短距离选取，平局选较小source_id。
+距离、长度、面积均按EPSG:32651投影平面单位计算。仅输出契约指定字段，不输出额外字段。交付单个GeoPackage图层或GeoTIFF，保持输入几何/栅格网格；不使用源目录已有Result/result作为答案。
+
+输出契约：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "source_id",
+    "length_m",
+    "nearest_id",
+    "nearest_distance"
+  ],
+  "key_fields": [
+    "source_id"
+  ],
+  "exact_fields": [
+    "source_id",
+    "nearest_id"
+  ],
+  "crs": "EPSG:32651",
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-05,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "layer_policy": "one GeoPackage layer"
+}

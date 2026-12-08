@@ -1,0 +1,517 @@
+{
+  "schema_version": "geosdk.graph/1",
+  "operator_set": "geosdk.ops/1",
+  "resources": [
+    {
+      "id": "bus_stops",
+      "type": "Vector",
+      "revision": "candidate-a37bce80da8b3aac",
+      "sha256": "a37bce80da8b3aac1b52738b1aeb65048acaead335af8ee5e7cfbf1cbb155ffb"
+    },
+    {
+      "id": "district",
+      "type": "Vector",
+      "revision": "candidate-cf99c7b4f387d44b",
+      "sha256": "cf99c7b4f387d44bc7446403573b3ab0f364c377858570aaed2dabf780dc55c7"
+    },
+    {
+      "id": "metro",
+      "type": "Vector",
+      "revision": "candidate-21d858ef40e8002f",
+      "sha256": "21d858ef40e8002fd3cd2c0af1203f1a6d23a52b0722aec170ae0224ef14693b"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "district"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n2",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "metro"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n3",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "bus_stops"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n4",
+      "operator": "geo:vector.reproject:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "crs": "EPSG:32650"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n5",
+      "operator": "geo:vector.reproject:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "crs": "EPSG:32650"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n6",
+      "operator": "geo:vector.reproject:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "crs": "EPSG:32650"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n7",
+      "operator": "geo:vector.dissolve:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n4"
+        }
+      },
+      "params": {
+        "by": []
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n9",
+      "operator": "geo:vector.buffer:v2",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n5"
+        }
+      },
+      "params": {
+        "distance": 800.0
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n8",
+      "operator": "geo:vector.buffer:v2",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n6"
+        }
+      },
+      "params": {
+        "distance": 300.0
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n28",
+      "operator": "geo:vector.measure:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n7"
+        }
+      },
+      "params": {
+        "field": "district_area",
+        "metric": "area"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n11",
+      "operator": "geo:vector.dissolve:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n9"
+        }
+      },
+      "params": {
+        "by": []
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n10",
+      "operator": "geo:vector.dissolve:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n8"
+        }
+      },
+      "params": {
+        "by": []
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n12",
+      "operator": "geo:vector.difference:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n10"
+        },
+        "zones": {
+          "kind": "node",
+          "ref": "n11"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n14",
+      "operator": "geo:vector.difference:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n11"
+        },
+        "zones": {
+          "kind": "node",
+          "ref": "n10"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n16",
+      "operator": "geo:vector.clip:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n10"
+        },
+        "zones": {
+          "kind": "node",
+          "ref": "n11"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n18",
+      "operator": "geo:vector.concat:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n10"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n11"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n13",
+      "operator": "geo:vector.clip:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n12"
+        },
+        "zones": {
+          "kind": "node",
+          "ref": "n7"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n15",
+      "operator": "geo:vector.clip:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n14"
+        },
+        "zones": {
+          "kind": "node",
+          "ref": "n7"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n17",
+      "operator": "geo:vector.clip:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n16"
+        },
+        "zones": {
+          "kind": "node",
+          "ref": "n7"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n19",
+      "operator": "geo:vector.difference:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n7"
+        },
+        "zones": {
+          "kind": "node",
+          "ref": "n18"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n20",
+      "operator": "geo:vector.set_property:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n13"
+        }
+      },
+      "params": {
+        "field": "category",
+        "value": "bus_only"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n21",
+      "operator": "geo:vector.set_property:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n15"
+        }
+      },
+      "params": {
+        "field": "category",
+        "value": "metro_only"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n22",
+      "operator": "geo:vector.set_property:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n17"
+        }
+      },
+      "params": {
+        "field": "category",
+        "value": "both"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n23",
+      "operator": "geo:vector.set_property:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n19"
+        }
+      },
+      "params": {
+        "field": "category",
+        "value": "neither"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n24",
+      "operator": "geo:vector.concat:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n20"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n21"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n25",
+      "operator": "geo:vector.concat:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n24"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n22"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n26",
+      "operator": "geo:vector.concat:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n25"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n23"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n27",
+      "operator": "geo:vector.measure:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n26"
+        }
+      },
+      "params": {
+        "field": "area_m2",
+        "metric": "area"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n29",
+      "operator": "geo:vector.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n27"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n28"
+        }
+      },
+      "params": {
+        "on": [],
+        "fields": [
+          "district_area"
+        ]
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n30",
+      "operator": "geo:vector.calculate:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n29"
+        }
+      },
+      "params": {
+        "field": "district_ratio",
+        "operation": "divide",
+        "left": "area_m2",
+        "right": "district_area"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n31",
+      "operator": "geo:vector.complete:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n30"
+        }
+      },
+      "params": {
+        "field": "category",
+        "values": [
+          "bus_only",
+          "metro_only",
+          "both",
+          "neither"
+        ],
+        "zero_fields": [
+          "area_m2",
+          "district_ratio"
+        ]
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n32",
+      "operator": "geo:vector.select:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n31"
+        }
+      },
+      "params": {
+        "names": [
+          "category",
+          "area_m2",
+          "district_ratio"
+        ]
+      },
+      "output_type": "Vector"
+    }
+  ],
+  "outputs": {
+    "result": {
+      "kind": "node",
+      "ref": "n32"
+    }
+  }
+}

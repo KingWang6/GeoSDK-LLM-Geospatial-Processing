@@ -1,0 +1,8 @@
+/.venv/
+/.env
+__pycache__/
+*.py[cod]
+/runs/
+/recomputed_statistics/
+/reproduction/bundle/public/*/inputs/
+/reproduction/bundle/private/

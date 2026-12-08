@@ -1,0 +1,19 @@
+{
+  "task_number": "32",
+  "original_task_id": "N20",
+  "model": "kimi",
+  "arm": "sdk",
+  "episode_id": "N20-sdk-r01",
+  "primary_correct": false,
+  "raw_correct": false,
+  "failure_stage": "sdk_compile",
+  "execution_success": false,
+  "output_success": false,
+  "raw_error_code": "PARAMETER",
+  "raw_evaluation": null,
+  "result_path": null,
+  "file_sha256": {
+    "program.py": "8f258d4aec1233631b88b2b517d06e10939decabedc91869a89c0172c5583222"
+  },
+  "archived_outcome_sha256": "4460fc0f4531609858e47f06ade8def0207aa654459939d90014577cf95ed423"
+}

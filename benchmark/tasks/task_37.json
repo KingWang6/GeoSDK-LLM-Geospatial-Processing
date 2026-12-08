@@ -1,0 +1,87 @@
+{
+  "task_id": "37",
+  "original_task_id": "R08",
+  "category": "Raster",
+  "task_description": "输入标识：dsm_nj、dsm_hs。\r\n\r\n分别对江宁和黄山DSM，以包含中心的11×11完整窗口计算两项指标：窗口最大高程减最小高程，以及中心高程减窗口121个像元的均值。每地输出一个双波段GeoTIFF，波段命名relief_11和local_deviation_11，保留各自原网格；最外5圈和窗口含任何无效值的位置均为NoData。两个地区分别计算，不做两地逐像元相减。\r\n\r\n公开计算口径（两组相同）：\r\n高程输入是Copernicus DSM，包含地物表面影响，水平和高程单位均为米，保留负高程；不可直接解释为裸地地形或工程道路高程。江宁和黄山是不同地点，不能按数组位置逐像元相减。\r\n输出必须保留规定CRS、网格、波段/字段及无效掩膜。NoData的实际数值编码可不同，但有效位置须一致。面积按任务定义的平面几何或像元数×像元面积计算，不能混用；空类别是否保留按任务约定。表格输出采用JSON对象或记录数组；多产物输出使用具名结果清单。\r\n\r\n\r\n输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"NamedResults\",\r\n  \"results\": {\r\n    \"jiangning\": {\r\n      \"type\": \"Raster\",\r\n      \"grid\": \"dsm_nj\",\r\n      \"bands\": [\r\n        \"relief_11\",\r\n        \"local_deviation_11\"\r\n      ],\r\n      \"crs\": \"EPSG:32650\",\r\n      \"numeric_atol\": 1e-08,\r\n      \"numeric_rtol\": 1e-09\r\n    },\r\n    \"huangshan\": {\r\n      \"type\": \"Raster\",\r\n      \"grid\": \"dsm_hs\",\r\n      \"bands\": [\r\n        \"relief_11\",\r\n        \"local_deviation_11\"\r\n      ],\r\n      \"crs\": \"EPSG:32650\",\r\n      \"numeric_atol\": 1e-08,\r\n      \"numeric_rtol\": 1e-09\r\n    }\r\n  },\r\n  \"manifest\": \"result.json is an object mapping each result name to a relative TIFF path\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "dsm_nj",
+      "type": "Raster",
+      "revision": "candidate-f8abfc608741ac60",
+      "path": "inputs/resource_000.tif",
+      "title": "dsm_nj",
+      "sha256": "f8abfc608741ac60849cc5dbd7b2cb9884af7e5087e237d3a06d172400d28722",
+      "raster": {
+        "bands": [
+          "Elevation"
+        ],
+        "crs": "EPSG:32650",
+        "width": 340,
+        "height": 340,
+        "transform": [
+          30.0,
+          0.0,
+          665100.0,
+          0.0,
+          -30.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    },
+    {
+      "id": "dsm_hs",
+      "type": "Raster",
+      "revision": "candidate-fc2b0b11fc11a45e",
+      "path": "inputs/resource_001.tif",
+      "title": "dsm_hs",
+      "sha256": "fc2b0b11fc11a45e1d984b06d94cfe1a408b2ed8a88a9aa472e919dfab18bc72",
+      "raster": {
+        "bands": [
+          "Elevation"
+        ],
+        "crs": "EPSG:32650",
+        "width": 340,
+        "height": 340,
+        "transform": [
+          30.0,
+          0.0,
+          607560.0,
+          0.0,
+          -30.0,
+          3337800.0
+        ]
+      },
+      "vector": null
+    }
+  ],
+  "output_contract": {
+    "type": "NamedResults",
+    "results": {
+      "jiangning": {
+        "type": "Raster",
+        "grid": "dsm_nj",
+        "bands": [
+          "relief_11",
+          "local_deviation_11"
+        ],
+        "crs": "EPSG:32650",
+        "numeric_atol": 1e-08,
+        "numeric_rtol": 1e-09
+      },
+      "huangshan": {
+        "type": "Raster",
+        "grid": "dsm_hs",
+        "bands": [
+          "relief_11",
+          "local_deviation_11"
+        ],
+        "crs": "EPSG:32650",
+        "numeric_atol": 1e-08,
+        "numeric_rtol": 1e-09
+      }
+    },
+    "manifest": "result.json is an object mapping each result name to a relative TIFF path"
+  },
+  "reference_path": "private/37/result.json"
+}

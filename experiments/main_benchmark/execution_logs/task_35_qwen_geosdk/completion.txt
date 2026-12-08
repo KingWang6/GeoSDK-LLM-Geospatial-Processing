@@ -1,0 +1,63 @@
+```python
+aoi = geo.vector("aoi_nj")
+aoi_utm = aoi.reproject("EPSG:32650")
+grid = aoi_utm.grid(3, 3)
+
+img_may = geo.raster("img_may")
+img_nov = geo.raster("img_nov")
+mask_may = geo.raster("mask_may")
+mask_nov = geo.raster("mask_nov")
+mask_pair = geo.raster("mask_pair")
+
+b4_may = img_may.select("B4")
+b8_may = img_may.select("B8")
+sum_may = b8_may.add(b4_may)
+diff_may = b8_may.subtract(b4_may)
+ndvi_may = diff_may.divide(sum_may)
+abs_sum_may = sum_may.abs()
+denom_ok_may = abs_sum_may.compare("gt", 1e-6)
+ndvi_may = ndvi_may.mask(mask_may)
+ndvi_may = ndvi_may.mask(denom_ok_may)
+ndvi_may = ndvi_may.rename("ndvi")
+
+b4_nov = img_nov.select("B4")
+b8_nov = img_nov.select("B8")
+sum_nov = b8_nov.add(b4_nov)
+diff_nov = b8_nov.subtract(b4_nov)
+ndvi_nov = diff_nov.divide(sum_nov)
+abs_sum_nov = sum_nov.abs()
+denom_ok_nov = abs_sum_nov.compare("gt", 1e-6)
+ndvi_nov = ndvi_nov.mask(mask_nov)
+ndvi_nov = ndvi_nov.mask(denom_ok_nov)
+ndvi_nov = ndvi_nov.rename("ndvi")
+
+ndvi_nov_valid = ndvi_nov.compare("ge", 0).add(ndvi_nov.compare("lt", 0))
+ndvi_may_valid = ndvi_may.compare("ge", 0).add(ndvi_may.compare("lt", 0))
+ndvi_may_pair = ndvi_may.mask(ndvi_nov_valid)
+ndvi_nov_pair = ndvi_nov.mask(ndvi_may_valid)
+
+stats_may = geo.zonal_statistics_centers(mask_may, grid, "valid_1_invalid_0", ["count", "sum"], prefix="may")
+stats_nov = geo.zonal_statistics_centers(mask_nov, grid, "valid_1_invalid_0", ["sum"], prefix="nov")
+stats_pair = geo.zonal_statistics_centers(mask_pair, grid, "both_dates_valid_1", ["sum"], prefix="pair")
+stats_ndvi_may_own = geo.zonal_statistics_centers(ndvi_may, grid, "ndvi", ["mean"], prefix="may_own")
+stats_ndvi_nov_own = geo.zonal_statistics_centers(ndvi_nov, grid, "ndvi", ["mean"], prefix="nov_own")
+stats_ndvi_may_pair = geo.zonal_statistics_centers(ndvi_may_pair, grid, "ndvi", ["mean", "count"], prefix="may_pair")
+stats_ndvi_nov_pair = geo.zonal_statistics_centers(ndvi_nov_pair, grid, "ndvi", ["mean"], prefix="nov_pair")
+
+result = stats_may
+result = result.join(stats_nov, ["grid_id"], ["nov_sum"])
+result = result.join(stats_pair, ["grid_id"], ["pair_sum"])
+result = result.join(stats_ndvi_may_own, ["grid_id"], ["may_own_mean"])
+result = result.join(stats_ndvi_nov_own, ["grid_id"], ["nov_own_mean"])
+result = result.join(stats_ndvi_may_pair, ["grid_id"], ["may_pair_mean", "may_pair_count"])
+result = result.join(stats_ndvi_nov_pair, ["grid_id"], ["nov_pair_mean"])
+
+result = result.rename_properties(["may_count", "may_pair_count"], ["n_total", "n_index_pair"])
+result = result.calculate("may_valid_ratio", "divide", "may_sum", "n_total")
+result = result.calculate("nov_valid_ratio", "divide", "nov_sum", "n_total")
+result = result.calculate("pair_valid_ratio", "divide", "pair_sum", "n_total")
+result = result.calculate("own_difference", "subtract", "nov_own_mean", "may_own_mean")
+result = result.calculate("paired_difference", "subtract", "nov_pair_mean", "may_pair_mean")
+
+result = result.select_properties("grid_id", "n_total", "may_valid_ratio", "nov_valid_ratio", "pair_valid_ratio", "may_own_mean", "nov_own_mean", "may_pair_mean", "nov_pair_mean", "own_difference", "paired_difference", "n_index_pair")
+```

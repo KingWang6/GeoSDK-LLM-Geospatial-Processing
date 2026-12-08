@@ -1,0 +1,62 @@
+{
+  "eager-deepseek": {
+    "controller_snapshot": "3e3757907d30b47f",
+    "python_files": 45,
+    "plan_schema": "geosdk.experiment-plan/2"
+  },
+  "eager-kimi": {
+    "controller_snapshot": "3e3757907d30b47f",
+    "python_files": 45,
+    "plan_schema": "geosdk.experiment-plan/2"
+  },
+  "eager-qwen": {
+    "controller_snapshot": "3e3757907d30b47f",
+    "python_files": 45,
+    "plan_schema": "geosdk.experiment-plan/2"
+  },
+  "experiment-extra10-deepseek-r1-v1": {
+    "controller_snapshot": "0b69aa6b61c3a676",
+    "python_files": 30,
+    "plan_schema": "geosdk.experiment-plan/1"
+  },
+  "experiment-extra10-kimi-r1-v1": {
+    "controller_snapshot": "0b69aa6b61c3a676",
+    "python_files": 30,
+    "plan_schema": "geosdk.experiment-plan/1"
+  },
+  "experiment-extra10-qwen-r1-v1": {
+    "controller_snapshot": "0b69aa6b61c3a676",
+    "python_files": 30,
+    "plan_schema": "geosdk.experiment-plan/1"
+  },
+  "experiment-formal20-qwen38-low-128k-r3-v1": {
+    "controller_snapshot": "59907fb90baefe5d",
+    "python_files": 28,
+    "plan_schema": "geosdk.experiment-plan/1"
+  },
+  "experiment-new20-deepseek_thinking32768-r1-v1": {
+    "controller_snapshot": "0b69aa6b61c3a676",
+    "python_files": 30,
+    "plan_schema": "geosdk.experiment-plan/1"
+  },
+  "experiment-new20-kimi-r1-v1": {
+    "controller_snapshot": "0b69aa6b61c3a676",
+    "python_files": 30,
+    "plan_schema": "geosdk.experiment-plan/1"
+  },
+  "experiment-new20-qwen_local-r1-v1": {
+    "controller_snapshot": "d9c54502ac78461f",
+    "python_files": 30,
+    "plan_schema": "geosdk.experiment-plan/1"
+  },
+  "experiment-old20-deepseek-r1-v2-network": {
+    "controller_snapshot": "0b69aa6b61c3a676",
+    "python_files": 30,
+    "plan_schema": "geosdk.experiment-plan/1"
+  },
+  "experiment-old20-kimi-r1-v1": {
+    "controller_snapshot": "0b69aa6b61c3a676",
+    "python_files": 30,
+    "plan_schema": "geosdk.experiment-plan/1"
+  }
+}

@@ -1,0 +1,8 @@
+[
+  "<PROJECT_ROOT>\\.venv-geosdk\\Scripts\\python.exe",
+  "-I",
+  "<PROJECT_ROOT>\\runtime\\experiment-new20-kimi-r1-v1\\controller\\sdk_worker.py",
+  "<PROJECT_ROOT>\\runtime\\experiment-new20-kimi-r1-v1\\episodes\\N13-sdk-r01\\attempt-00\\request",
+  "<PROJECT_ROOT>\\runtime\\experiment-new20-kimi-r1-v1\\episodes\\N13-sdk-r01\\attempt-00\\outputs",
+  "<PROJECT_ROOT>\\runtime\\experiment-new20-kimi-r1-v1\\controller\\sdk"
+]

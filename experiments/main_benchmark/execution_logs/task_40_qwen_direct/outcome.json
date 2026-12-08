@@ -1,0 +1,34 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": null,
+  "execution_success": true,
+  "output_success": true,
+  "correct": true,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 1.1543108000005304,
+    "infrastructure_error": false,
+    "diagnostic": "<PROJECT_ROOT>\\runtime\\experiment-formal20-qwen38-low-128k-r3-v1\\episodes\\R11-python-r01\\attempt-00\\request\\program.py:82: RuntimeWarning: Mean of empty slice\r\n  may_mean_blocks = np.nanmean(ndvi_may_masked, axis=(1, 3))\r\n<PROJECT_ROOT>\\runtime\\experiment-formal20-qwen38-low-128k-r3-v1\\episodes\\R11-python-r01\\attempt-00\\request\\program.py:83: RuntimeWarning: Mean of empty slice\r\n  nov_mean_blocks = np.nanmean(ndvi_nov_masked, axis=(1, 3))\r\n"
+  },
+  "evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 4,
+    "reference_rows": 4,
+    "fields": {
+      "delta_ndvi_mean": true,
+      "elev_band": true,
+      "nov_ndvi_mean": true,
+      "may_ndvi_mean": true,
+      "n_dsm": true,
+      "n_pair30": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  }
+}

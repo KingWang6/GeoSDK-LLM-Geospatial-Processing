@@ -1,0 +1,587 @@
+{
+  "schema_version": "geosdk.graph/1",
+  "operator_set": "geosdk.ops/1",
+  "resources": [
+    {
+      "id": "bus_stops",
+      "type": "Vector",
+      "revision": "candidate-a37bce80da8b3aac",
+      "sha256": "a37bce80da8b3aac1b52738b1aeb65048acaead335af8ee5e7cfbf1cbb155ffb"
+    },
+    {
+      "id": "reach15",
+      "type": "Vector",
+      "revision": "candidate-964513d6257c9576",
+      "sha256": "964513d6257c9576d30bb32965b12f677c1d064e6c1884d5614f6cc1a8d7ba30"
+    },
+    {
+      "id": "reach30",
+      "type": "Vector",
+      "revision": "candidate-d059a860076d024b",
+      "sha256": "d059a860076d024bf503ab6090cfb8ee897b253da8c0f85f4bbf15c9e18f431e"
+    },
+    {
+      "id": "reach45",
+      "type": "Vector",
+      "revision": "candidate-e8872d2266b278b9",
+      "sha256": "e8872d2266b278b9489cafa9827ee26da52782ffca8fce51a7f9790faa85cc26"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "reach15"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n9",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "reach45"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n13",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "bus_stops"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n5",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "reach30"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n2",
+      "operator": "geo:vector.reproject:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "crs": "EPSG:32650"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n10",
+      "operator": "geo:vector.reproject:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n9"
+        }
+      },
+      "params": {
+        "crs": "EPSG:32650"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n14",
+      "operator": "geo:vector.reproject:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n13"
+        }
+      },
+      "params": {
+        "crs": "EPSG:32650"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n6",
+      "operator": "geo:vector.reproject:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n5"
+        }
+      },
+      "params": {
+        "crs": "EPSG:32650"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n3",
+      "operator": "geo:vector.dissolve:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "by": []
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n11",
+      "operator": "geo:vector.dissolve:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n10"
+        }
+      },
+      "params": {
+        "by": []
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n7",
+      "operator": "geo:vector.dissolve:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n6"
+        }
+      },
+      "params": {
+        "by": []
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n4",
+      "operator": "geo:vector.set_property:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "field": "minutes",
+        "value": 15
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n12",
+      "operator": "geo:vector.set_property:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n11"
+        }
+      },
+      "params": {
+        "field": "minutes",
+        "value": 45
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n8",
+      "operator": "geo:vector.set_property:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n7"
+        }
+      },
+      "params": {
+        "field": "minutes",
+        "value": 30
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n17",
+      "operator": "geo:vector.spatial_count:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n4"
+        },
+        "points": {
+          "kind": "node",
+          "ref": "n14"
+        }
+      },
+      "params": {
+        "field": "bus_records",
+        "unique_by": null,
+        "distance": null
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n26",
+      "operator": "geo:vector.spatial_count:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n12"
+        },
+        "points": {
+          "kind": "node",
+          "ref": "n14"
+        }
+      },
+      "params": {
+        "field": "bus_records",
+        "unique_by": null,
+        "distance": null
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n15",
+      "operator": "geo:vector.concat:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n4"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n8"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n20",
+      "operator": "geo:vector.spatial_count:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n8"
+        },
+        "points": {
+          "kind": "node",
+          "ref": "n14"
+        }
+      },
+      "params": {
+        "field": "bus_records",
+        "unique_by": null,
+        "distance": null
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n18",
+      "operator": "geo:vector.spatial_count:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n17"
+        },
+        "points": {
+          "kind": "node",
+          "ref": "n14"
+        }
+      },
+      "params": {
+        "field": "bus_unique_xy",
+        "unique_by": "xy_id",
+        "distance": null
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n27",
+      "operator": "geo:vector.spatial_count:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n26"
+        },
+        "points": {
+          "kind": "node",
+          "ref": "n14"
+        }
+      },
+      "params": {
+        "field": "bus_unique_xy",
+        "unique_by": "xy_id",
+        "distance": null
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n16",
+      "operator": "geo:vector.dissolve:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n15"
+        }
+      },
+      "params": {
+        "by": []
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n21",
+      "operator": "geo:vector.spatial_count:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n20"
+        },
+        "points": {
+          "kind": "node",
+          "ref": "n14"
+        }
+      },
+      "params": {
+        "field": "bus_unique_xy",
+        "unique_by": "xy_id",
+        "distance": null
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n19",
+      "operator": "geo:vector.calculate:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n18"
+        }
+      },
+      "params": {
+        "field": "new_unique_xy",
+        "operation": "subtract",
+        "left": "bus_unique_xy",
+        "right": 0
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n28",
+      "operator": "geo:vector.clip:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n27"
+        },
+        "zones": {
+          "kind": "node",
+          "ref": "n16"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n22",
+      "operator": "geo:vector.clip:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n21"
+        },
+        "zones": {
+          "kind": "node",
+          "ref": "n4"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n29",
+      "operator": "geo:vector.spatial_count:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n28"
+        },
+        "points": {
+          "kind": "node",
+          "ref": "n14"
+        }
+      },
+      "params": {
+        "field": "overlap_unique_xy",
+        "unique_by": "xy_id",
+        "distance": null
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n23",
+      "operator": "geo:vector.spatial_count:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n22"
+        },
+        "points": {
+          "kind": "node",
+          "ref": "n14"
+        }
+      },
+      "params": {
+        "field": "overlap_unique_xy",
+        "unique_by": "xy_id",
+        "distance": null
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n30",
+      "operator": "geo:vector.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n27"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n29"
+        }
+      },
+      "params": {
+        "on": [
+          "minutes"
+        ],
+        "fields": [
+          "overlap_unique_xy"
+        ]
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n24",
+      "operator": "geo:vector.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n21"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n23"
+        }
+      },
+      "params": {
+        "on": [
+          "minutes"
+        ],
+        "fields": [
+          "overlap_unique_xy"
+        ]
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n31",
+      "operator": "geo:vector.calculate:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n30"
+        }
+      },
+      "params": {
+        "field": "new_unique_xy",
+        "operation": "subtract",
+        "left": "bus_unique_xy",
+        "right": "overlap_unique_xy"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n25",
+      "operator": "geo:vector.calculate:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n24"
+        }
+      },
+      "params": {
+        "field": "new_unique_xy",
+        "operation": "subtract",
+        "left": "bus_unique_xy",
+        "right": "overlap_unique_xy"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n32",
+      "operator": "geo:vector.concat:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n19"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n25"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n33",
+      "operator": "geo:vector.concat:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n32"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n31"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n34",
+      "operator": "geo:vector.select:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n33"
+        }
+      },
+      "params": {
+        "names": [
+          "minutes",
+          "bus_records",
+          "bus_unique_xy",
+          "new_unique_xy"
+        ]
+      },
+      "output_type": "Vector"
+    }
+  ],
+  "outputs": {
+    "result": {
+      "kind": "node",
+      "ref": "n34"
+    }
+  }
+}

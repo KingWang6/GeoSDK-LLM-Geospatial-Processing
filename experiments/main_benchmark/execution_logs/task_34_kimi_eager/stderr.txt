@@ -1,0 +1,34 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment50-functional-baseline-v1\kimi\controller\functional\functional_gis_baseline\api.py", line 170, in _apply
+    value = execute(operation_name, inputs, normalized, self.catalog, self._max_cells)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\runtime\experiment50-functional-baseline-v1\kimi\controller\functional\functional_gis_baseline\kernels.py", line 164, in execute
+    result = execute_extended(name, inputs, params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\runtime\experiment50-functional-baseline-v1\kimi\controller\functional\functional_gis_baseline\analysis_kernels.py", line 420, in execute_extended
+    return _vector(method, frame, inputs, p)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\runtime\experiment50-functional-baseline-v1\kimi\controller\functional\functional_gis_baseline\analysis_kernels.py", line 225, in _vector
+    raise ValueError("Complete requires unique keys from specified values")
+ValueError: Complete requires unique keys from specified values
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment50-functional-baseline-v1\kimi\controller\functional\functional_gis_baseline\worker.py", line 34, in <module>
+    main()
+  File "<PROJECT_ROOT>\runtime\experiment50-functional-baseline-v1\kimi\controller\functional\functional_gis_baseline\worker.py", line 17, in main
+    namespace = runpy.run_path(str(request / "program.py"), init_globals=gis.namespace())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "<PROJECT_ROOT>\runtime\experiment50-functional-baseline-v1\kimi\episodes\34-eager-r01\attempt-00\request\program.py", line 55, in <module>
+    combined = vector_complete(
+               ^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\runtime\experiment50-functional-baseline-v1\kimi\controller\functional\functional_gis_baseline\api.py", line 107, in operation_function
+    return self._apply(operation_name, inputs, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\runtime\experiment50-functional-baseline-v1\kimi\controller\functional\functional_gis_baseline\api.py", line 182, in _apply
+    raise BaselineError(
+functional_gis_baseline.errors.BaselineError: GIS operation failed during immediate execution

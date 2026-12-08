@@ -1,0 +1,15 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "crs": {
+      "minLength": 1,
+      "title": "Crs",
+      "type": "string"
+    }
+  },
+  "required": [
+    "crs"
+  ],
+  "title": "ReprojectParams",
+  "type": "object"
+}

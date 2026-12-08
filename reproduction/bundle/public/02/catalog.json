@@ -1,0 +1,42 @@
+{
+  "schema_version": "geosdk.catalog/1",
+  "resources": [
+    {
+      "id": "metro",
+      "type": "Vector",
+      "revision": "candidate-21d858ef40e8002f",
+      "path": "inputs/resource_000.gpkg",
+      "title": "metro",
+      "sha256": "21d858ef40e8002fd3cd2c0af1203f1a6d23a52b0722aec170ae0224ef14693b",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Point"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "bus_stops",
+      "type": "Vector",
+      "revision": "candidate-a37bce80da8b3aac",
+      "path": "inputs/resource_001.gpkg",
+      "title": "bus_stops",
+      "sha256": "a37bce80da8b3aac1b52738b1aeb65048acaead335af8ee5e7cfbf1cbb155ffb",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Point"
+        ],
+        "fields": [
+          "source_id",
+          "xy_id"
+        ]
+      }
+    }
+  ]
+}

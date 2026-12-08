@@ -1,0 +1,5 @@
+metro = geo.vector("metro")
+metro = metro.reproject("EPSG:32650")
+result = metro.nearest(metro, k=3, id_field="source_id", exclude_self=True, prefix="nearest", connections=True)
+result = result.rename_properties(["source_id", "nearest_id", "nearest_distance", "nearest_rank"], ["from_id", "to_id", "distance_m", "rank"])
+result = result.select_properties("from_id", "to_id", "rank", "distance_m")

@@ -1,0 +1,35 @@
+输入标识：campus, sports, green。
+
+输入：`campus,sports,green`。用校园外包框构造从北到南、西到东编号1–4的2×2网格，各格与校园求交；分别计算与运动设施联合面、绿地联合面的交集面积。输出GeoPackage面：`grid_id,campus_area_m2,sport_area_m2,green_area_m2`，保留全部四格。
+
+公开计算口径（两组相同）：
+影像是prepared反射率，B3/B4/B8；NDVI=(B8−B4)/(B8+B4)，NDWI=(B3−B8)/(B3+B8)。输入无效或分母绝对值≤1e−6时指数无效。两期比较只在所需指数均有效且mask_pair=1的像元上进行；差值为11月减5月。掩膜0是有效标记值，不是NoData。
+距离、长度和面积使用EPSG:32650。10米像元面积100平方米，30米像元面积900平方米；仅按几何内像元中心统计。source_id为原始零起始行号。空统计计数为0，未定义均值或差值为null。
+斑块题使用四邻域，保留孔洞；先排除小斑块，再按最北、最西首个像元排序，patch_id自1开始，不输出背景。
+沿线采样题保留原始线坐标方向、重走和自交；只有离开采样区域后再次进入才拆部件。每部件包含起终点，末端不足间距仍加终点且不重复。部件按有向端点、原部件及原链距排序，part_id自0开始，chainage_m在各部件重置；第一点或相邻值无效时相邻差为null。
+输出仅保留规定字段、CRS和几何/栅格网格；交付为单图层GeoPackage或指定GeoTIFF。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "grid_id",
+    "campus_area_m2",
+    "sport_area_m2",
+    "green_area_m2"
+  ],
+  "key_fields": [
+    "grid_id"
+  ],
+  "exact_fields": [
+    "grid_id"
+  ],
+  "crs": "EPSG:32650",
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "layer_policy": "one GeoPackage layer"
+}

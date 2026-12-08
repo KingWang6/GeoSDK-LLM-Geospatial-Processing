@@ -1,0 +1,37 @@
+{
+  "task_number": "36",
+  "original_task_id": "R06",
+  "model": "qwen",
+  "arm": "python",
+  "episode_id": "R06-python-r01",
+  "primary_correct": true,
+  "raw_correct": true,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 65,
+    "reference_rows": 65,
+    "fields": {
+      "source_id": true,
+      "corridor_m2": true,
+      "n_pair": true,
+      "nov_mean": true,
+      "may_mean": true,
+      "delta_mean": true,
+      "inside_length_m": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/36/qwen/python/result.gpkg",
+  "file_sha256": {
+    "program.py": "81cbec15788b5de07844fac996d546fd4c59c284cc0bfada12076d94245e5ee3",
+    "result.gpkg": "76d675b0b53f1614cd394982837434c99c792889c90dcb2f9f60ef252b08148a"
+  },
+  "archived_outcome_sha256": "53f6a1cc51f9da81f1b109fec75bf615d87eb2bd60750689ab487c424d6bcee1"
+}

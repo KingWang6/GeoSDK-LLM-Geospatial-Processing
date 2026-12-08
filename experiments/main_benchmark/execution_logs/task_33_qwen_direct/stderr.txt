@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-formal20-qwen38-low-128k-r3-v1\episodes\R02-python-r01\attempt-00\request\program.py", line 3, in <module>
+    from rasterio.features import polygonize
+ImportError: cannot import name 'polygonize' from 'rasterio.features' (<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\rasterio\features.py)

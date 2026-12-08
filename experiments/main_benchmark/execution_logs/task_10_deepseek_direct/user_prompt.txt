@@ -1,0 +1,33 @@
+输入标识：campus、campus_roads、green。
+
+对校园边界内每条道路，统计其在绿地 50 米平面缓冲范围内的长度、范围外的长度及邻近比例。道路和绿地均只考虑校界内部分，重叠的绿地缓冲不得重复计算长度。保留有校内部分的道路 source_id 和校内道路几何，按 EPSG:32650 计算。
+
+
+输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "source_id",
+    "total_m",
+    "near_green_m",
+    "outside_m",
+    "near_ratio"
+  ],
+  "key_fields": [
+    "source_id"
+  ],
+  "crs": "EPSG:32650",
+  "exact_fields": [
+    "source_id"
+  ],
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+  "layer_policy": "one GeoPackage layer; layer name unrestricted"
+}

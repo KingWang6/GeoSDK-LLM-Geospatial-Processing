@@ -1,0 +1,97 @@
+{
+  "schema_version": "geosdk.graph/1",
+  "operator_set": "geosdk.ops/1",
+  "resources": [
+    {
+      "id": "districts",
+      "type": "Vector",
+      "revision": "source-272c84ee4136d9c0",
+      "sha256": "272c84ee4136d9c0aa09fc0c899ee30c7011453a8aaaeea8b3aa7f46a93012cd"
+    },
+    {
+      "id": "offices",
+      "type": "Vector",
+      "revision": "source-278bc852e8ee1c7e",
+      "sha256": "278bc852e8ee1c7e6d190441a202b07c8074b11fc9dc07a4ebcbef6bf5f007ad"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "districts"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n2",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "offices"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n3",
+      "operator": "geo:vector.spatial_count:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n1"
+        },
+        "points": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "field": "office_count",
+        "unique_by": null,
+        "distance": null
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n4",
+      "operator": "geo:vector.measure:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "field": "area_m2",
+        "metric": "area"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n5",
+      "operator": "geo:vector.select:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n4"
+        }
+      },
+      "params": {
+        "names": [
+          "source_id",
+          "area_m2",
+          "office_count"
+        ]
+      },
+      "output_type": "Vector"
+    }
+  ],
+  "outputs": {
+    "result": {
+      "kind": "node",
+      "ref": "n5"
+    }
+  }
+}

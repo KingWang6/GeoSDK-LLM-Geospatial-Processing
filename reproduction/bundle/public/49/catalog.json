@@ -1,0 +1,30 @@
+{
+  "schema_version": "geosdk.catalog/1",
+  "resources": [
+    {
+      "id": "terrain_dem",
+      "type": "Raster",
+      "revision": "source-bf888e37a35ad8c7",
+      "path": "inputs/resource_000.tif",
+      "title": "terrain_dem",
+      "sha256": "bf888e37a35ad8c7f223ed39d2796d0cd6a06772bc9a87df999109d00c271a40",
+      "raster": {
+        "bands": [
+          "Elevation"
+        ],
+        "crs": "EPSG:32649",
+        "width": 498,
+        "height": 504,
+        "transform": [
+          24.938532193519666,
+          0.0,
+          353161.32894666505,
+          0.0,
+          -24.938532193519666,
+          4203472.188775915
+        ]
+      },
+      "vector": null
+    }
+  ]
+}

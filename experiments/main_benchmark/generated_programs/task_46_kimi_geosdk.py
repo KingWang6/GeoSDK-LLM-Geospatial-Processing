@@ -1,0 +1,5 @@
+landuse = geo.vector('landuse')
+dem = geo.raster('landuse_dem')
+stats = geo.zonal_statistics_centers(dem, landuse, 'Elevation', ['count', 'mean'], prefix='stat')
+stats = stats.rename_properties(['stat_count', 'stat_mean'], ['cell_count', 'mean_elevation'])
+result = stats.select_properties('source_id', 'landuse', 'cell_count', 'mean_elevation')

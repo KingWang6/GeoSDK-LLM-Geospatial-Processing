@@ -1,0 +1,432 @@
+{
+  "schema": "geosdk.experiment-plan/1",
+  "scope": "verified unpiloted candidates; formal protocol not yet frozen",
+  "created_utc": "2026-11-06T17:12:23.317012+00:00",
+  "bundle": "<PROJECT_ROOT>\\runtime\\experiment-bundle-new20-v1",
+  "bundle_sha256": "9bea7732b48bb7b6c7d624e80d3a165d06a7ed86c00ee918f798e27aa81509e3",
+  "config": {
+    "base_url": "https://api.siliconflow.cn/v1",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "key_env": "SILICONFLOW_API_KEY",
+    "repetitions": 1,
+    "max_repairs": 0,
+    "max_tokens": 16384,
+    "reasoning_effort": null,
+    "enable_thinking": true,
+    "thinking_budget": 32768,
+    "model_timeout_s": 1800.0,
+    "execution_timeout_s": 180,
+    "order_seed": 20261109,
+    "execution_backend": "local",
+    "python_executable": "<PROJECT_ROOT>\\.venv-geosdk\\Scripts\\python.exe",
+    "image": "geosdk-experiment:1",
+    "memory": "2g",
+    "cpus": 2.0,
+    "arms": [
+      "python",
+      "sdk"
+    ]
+  },
+  "episodes": [
+    {
+      "id": "N12-sdk-r01",
+      "task_id": "N12",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N12-sdk-r01.json",
+      "context_sha256": "d4c9eb51e686fa1447d4d039551f47c27e13ad8a507ca43c527b481d42b3108b"
+    },
+    {
+      "id": "N12-python-r01",
+      "task_id": "N12",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N12-python-r01.json",
+      "context_sha256": "125f60925a36e416a15edd5a10b7ccf7f0bf5e327d923cfb5e4b948e61905b1c"
+    },
+    {
+      "id": "N18-python-r01",
+      "task_id": "N18",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N18-python-r01.json",
+      "context_sha256": "525d52a4ad04bad1d640ee9cbe24a2a604e8535d0222ba292420ed0d5e13575d"
+    },
+    {
+      "id": "N18-sdk-r01",
+      "task_id": "N18",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N18-sdk-r01.json",
+      "context_sha256": "8a91da65cb3b3010a70f155356dd44930d114397e2740cf1aba354ea28df4051"
+    },
+    {
+      "id": "N09-python-r01",
+      "task_id": "N09",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N09-python-r01.json",
+      "context_sha256": "eacadc0bd9d0618fdd9617ef7ce8eccb657ce5c89634c07bd0eac9fa2596a614"
+    },
+    {
+      "id": "N09-sdk-r01",
+      "task_id": "N09",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N09-sdk-r01.json",
+      "context_sha256": "0305c95d5b8721a0c3a2e38f0b8861beae54ae60037ec7c35c9cc87ec4e85aa0"
+    },
+    {
+      "id": "N14-python-r01",
+      "task_id": "N14",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N14-python-r01.json",
+      "context_sha256": "ab23dc0122bef33f615e65bcdb5f01033ab681b1ad7db65ee0a6f30b9da4be5c"
+    },
+    {
+      "id": "N14-sdk-r01",
+      "task_id": "N14",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N14-sdk-r01.json",
+      "context_sha256": "038196c7ba8577f1dbb88315c75e6e6f8b74f60a2edf1bb7cad7ae5277dc2bb5"
+    },
+    {
+      "id": "N15-sdk-r01",
+      "task_id": "N15",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N15-sdk-r01.json",
+      "context_sha256": "df9a998e5381d8e3d00e9c2b742bc2c81333138f73f6cad261898f1f9730b91d"
+    },
+    {
+      "id": "N15-python-r01",
+      "task_id": "N15",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N15-python-r01.json",
+      "context_sha256": "3901273aade14cd7013bd1b4389911a4f9fa5ad3de63d947856b9907eefe8829"
+    },
+    {
+      "id": "N13-python-r01",
+      "task_id": "N13",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N13-python-r01.json",
+      "context_sha256": "8d692d3a4bc2fb42abb980691451bee98fa001e069c6e4fefa8ed55ea8f7d3d6"
+    },
+    {
+      "id": "N13-sdk-r01",
+      "task_id": "N13",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N13-sdk-r01.json",
+      "context_sha256": "9206f99a6cccc998d5f2527f792121d88639c801db48c671ea8f60384d6216d2"
+    },
+    {
+      "id": "N17-sdk-r01",
+      "task_id": "N17",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N17-sdk-r01.json",
+      "context_sha256": "4e13a3654c16af5e989de8110c1327cc8a2e398143729440d982b29942e35304"
+    },
+    {
+      "id": "N17-python-r01",
+      "task_id": "N17",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N17-python-r01.json",
+      "context_sha256": "594d2ccf2c1465c55aa825a1aa2480de53e32b117c352048f64560221ede2e7f"
+    },
+    {
+      "id": "N11-sdk-r01",
+      "task_id": "N11",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N11-sdk-r01.json",
+      "context_sha256": "b591cf153f62e91438e28623ac225a3aebd5d234ee8a773f8079b25988cd0ff7"
+    },
+    {
+      "id": "N11-python-r01",
+      "task_id": "N11",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N11-python-r01.json",
+      "context_sha256": "aca317dc2103f0e5f1f7969cc89126a74b83361d5f55d5c0be7718390f6dd293"
+    },
+    {
+      "id": "N04-sdk-r01",
+      "task_id": "N04",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N04-sdk-r01.json",
+      "context_sha256": "02ca21216b0e4d3d318d77536e53af988322dd00330bf7cbd42e7d2cb22fe174"
+    },
+    {
+      "id": "N04-python-r01",
+      "task_id": "N04",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N04-python-r01.json",
+      "context_sha256": "749e3db19e324c0afcdf61764002a290163e84b88def37a5df094db0cef0f14c"
+    },
+    {
+      "id": "N19-python-r01",
+      "task_id": "N19",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N19-python-r01.json",
+      "context_sha256": "bcd1be62f1266931bf2cd4b8704e761cec11f55c2f47d9d5fd4cba6b09b790d7"
+    },
+    {
+      "id": "N19-sdk-r01",
+      "task_id": "N19",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N19-sdk-r01.json",
+      "context_sha256": "1161fe6d67eec1fbf1738a8d766bc3dcb4eb78b1b8c1f91f2343c04833cc47a3"
+    },
+    {
+      "id": "N08-sdk-r01",
+      "task_id": "N08",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N08-sdk-r01.json",
+      "context_sha256": "10bc4a942f24c349ca09c56c23e02dbabded3166049afff94dd9a043878b2343"
+    },
+    {
+      "id": "N08-python-r01",
+      "task_id": "N08",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N08-python-r01.json",
+      "context_sha256": "c5c7a536a7e8eaa9695b9facffb51f5ef6a30c5d0889a5e0299afbf84b88e3fa"
+    },
+    {
+      "id": "N01-python-r01",
+      "task_id": "N01",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N01-python-r01.json",
+      "context_sha256": "b184cec47334d7be08de9e86e8dcc5cfda86e80453473ba340925731ba1ae9b4"
+    },
+    {
+      "id": "N01-sdk-r01",
+      "task_id": "N01",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N01-sdk-r01.json",
+      "context_sha256": "6f02a13004dcbe7731f2f0ce2b6b3d30afd7d60e7a2ae003ed7cc7711cb99916"
+    },
+    {
+      "id": "N03-sdk-r01",
+      "task_id": "N03",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N03-sdk-r01.json",
+      "context_sha256": "0e631f2d368458afe223a7667ba4782d8d5e4255478189c7d54d05285f6b1a66"
+    },
+    {
+      "id": "N03-python-r01",
+      "task_id": "N03",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N03-python-r01.json",
+      "context_sha256": "34dcb9292bfab9583ca7c7bff24a89859b3ae77d1890fd29f16f2e962490586b"
+    },
+    {
+      "id": "N20-python-r01",
+      "task_id": "N20",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N20-python-r01.json",
+      "context_sha256": "171acd3a0b1eb705cb76f4982cf6b78a3efb2af3bacc6502d36ae8a50149154c"
+    },
+    {
+      "id": "N20-sdk-r01",
+      "task_id": "N20",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N20-sdk-r01.json",
+      "context_sha256": "e31dd1f18dfb7cbdb57fd41a757104a17dbae6a135b01acf7723d20a99a24d7b"
+    },
+    {
+      "id": "N07-python-r01",
+      "task_id": "N07",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N07-python-r01.json",
+      "context_sha256": "cc606c72cf47c4e9c33894d357a907920687cd5eb83fa48869ea80b01437053c"
+    },
+    {
+      "id": "N07-sdk-r01",
+      "task_id": "N07",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N07-sdk-r01.json",
+      "context_sha256": "b483ce6e08d908e4d22166bc02a3e7a85b128043ae50bb4473a2cb6eaedddccd"
+    },
+    {
+      "id": "N05-python-r01",
+      "task_id": "N05",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N05-python-r01.json",
+      "context_sha256": "fb699e61f959ba1825f3e200eed34f3249b6b8fbe0ed7849420a07ee30d682c7"
+    },
+    {
+      "id": "N05-sdk-r01",
+      "task_id": "N05",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N05-sdk-r01.json",
+      "context_sha256": "ca85d6b084b0f83ce26facccf1c219da3f57370cd713c7a970032405fb3f4e00"
+    },
+    {
+      "id": "N10-python-r01",
+      "task_id": "N10",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N10-python-r01.json",
+      "context_sha256": "4d74397e3c047cabdb711975165683eac7aa4a6904ce330d58cc4363703f20b2"
+    },
+    {
+      "id": "N10-sdk-r01",
+      "task_id": "N10",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N10-sdk-r01.json",
+      "context_sha256": "a0da5475213c26c9f6d0320e2a3566ae39ccfcf7e3d68c3d0660fda974ba7c9e"
+    },
+    {
+      "id": "N16-sdk-r01",
+      "task_id": "N16",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N16-sdk-r01.json",
+      "context_sha256": "e385e141ac9a8822a66822262365f34ea894b0f0a94b6fb984be6365079e7380"
+    },
+    {
+      "id": "N16-python-r01",
+      "task_id": "N16",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N16-python-r01.json",
+      "context_sha256": "bdf88a9f00401203ca1614bc991269c4042f447ad7cb581792585cc7f7ea2d81"
+    },
+    {
+      "id": "N02-python-r01",
+      "task_id": "N02",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N02-python-r01.json",
+      "context_sha256": "456f6c67e1ef9ad70ee08180004b84b10665af83b2c409c700053c99213828b7"
+    },
+    {
+      "id": "N02-sdk-r01",
+      "task_id": "N02",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N02-sdk-r01.json",
+      "context_sha256": "392b87f5b33a4dbf87c236cf9ec174dd42925425c0ab8892923f21ba81fc0888"
+    },
+    {
+      "id": "N06-sdk-r01",
+      "task_id": "N06",
+      "arm": "sdk",
+      "repetition": 1,
+      "context": "contexts/N06-sdk-r01.json",
+      "context_sha256": "bfb0d68e6343399f4ae6b36e5c67151ac6802e0821a97b27d8ff0adf703ace8a"
+    },
+    {
+      "id": "N06-python-r01",
+      "task_id": "N06",
+      "arm": "python",
+      "repetition": 1,
+      "context": "contexts/N06-python-r01.json",
+      "context_sha256": "bb9bf28d84b2ecbb2f5aa210ec5129bbbc790eedfd8bad7c30c9d8199f2838fd"
+    }
+  ],
+  "planned_episodes": 40,
+  "max_model_requests": 40,
+  "controller_files": {
+    "controller/sdk/geosdk/__init__.py": "9db59c1b98cd43030d8af5b5fe6f1b4cf676d48b5a56e2ab4e59ca3e72ece5aa",
+    "controller/sdk/geosdk/benchmark_bundle.py": "21aea1344d14a97df35de27094936aa7d003706159c15e41e51f0d64a1471256",
+    "controller/sdk/geosdk/benchmark_evaluation.py": "5fef87ff795369522963822e15852fd921706dfec20a20f376261a1284edac66",
+    "controller/sdk/geosdk/catalog.py": "480ead0c69b033162f64255577e9eeee809a25e32613093500bd5a82b0558960",
+    "controller/sdk/geosdk/cli.py": "8ce54d285dd5d41a292c731e2817ba7ac61d4aeac4efca64da1859fa7b461158",
+    "controller/sdk/geosdk/demo.py": "6dd6c504bc249cc8dac5929749808926e3a2dc0126ca8c4543a815d5748c4ea9",
+    "controller/sdk/geosdk/errors.py": "ecf3afc9dfe2618dbe66dd187d86b7f246f2870c0250d15c05f54a76c6e59e3f",
+    "controller/sdk/geosdk/evaluation.py": "86f84622c492affd54c350c136370e4a8725af2c4a50d132f43df976f6a3c28e",
+    "controller/sdk/geosdk/experiment.py": "433046feaeff4323f840795b95a849b8af55829a127d6648f221a212a11e03bc",
+    "controller/sdk/geosdk/experiment_bundle.py": "059f3c6ddb23bc5bc55b5f43c421f2b40120ea7f8815caa6790ac9ff6862463c",
+    "controller/sdk/geosdk/experiment_evaluation.py": "9017eb0d51def01b12bb3298dddf4288f5daa76c3649e84a1495f14759751bb3",
+    "controller/sdk/geosdk/experiment_execution.py": "180c8e25d6d7854c48831cb0b356809d40b679bda0e413d44e9f76c0b466cf81",
+    "controller/sdk/geosdk/experiment_worker.py": "42f461c48bfc5afc19d46ceb31f881c80a0628352fb1faf9e89e002feb9cb26c",
+    "controller/sdk/geosdk/extended_contracts.py": "b9c02c6b4ff28f2cd4d7b2d238eb7abb06c52fbc6d0faae07e251d46cf95203b",
+    "controller/sdk/geosdk/extended_operations.py": "f50f11b7600f76db0d89ad4597efa680c535f596cb4bedf2547d51ee9db470a1",
+    "controller/sdk/geosdk/jobs.py": "6a5007b9c714e8305057853c8dbe2f691c2a1a9a9d8ca472f54355acc3aef663",
+    "controller/sdk/geosdk/language.py": "e7ea484bb281f286ea5cf7e09049af613bd52140c1f99f8b76663c813192fd08",
+    "controller/sdk/geosdk/llm.py": "3ec3b71d75165f9ef6999a27fcc6d27bbb377198c319516efeb70dc04d70c689",
+    "controller/sdk/geosdk/models.py": "aab100918cea3f57be010deec14c7e9c91753b72f496f1f609d7f908b77d1e03",
+    "controller/sdk/geosdk/operations.py": "86851672852b3ecc6c1e8538913c7cb438ca228be6dcb947ed8dd39e45216d2d",
+    "controller/sdk/geosdk/preview.py": "e637684b057f7ba56ae411502a3c497e65e3bbc0b48dcbbe480532b59f97e4d4",
+    "controller/sdk/geosdk/registry.py": "15fa9afdd04f73a0f4247794f2dfb018b546e77bfe6c0468051c6baa6fa3e8ec",
+    "controller/sdk/geosdk/runtime.py": "9aadc22a13ee832f04ec58835e07476bdbca67b5aa0cf343119d0c4934df23b3",
+    "controller/sdk/geosdk/sdk.py": "8ea95ca0006f8f3efc3f1118f2d5ddc6481193b08e9bafea431978a8049f9916",
+    "controller/sdk/geosdk/service.py": "335e745eba7ef30eb5b358a3151c55e290a48b5cd9a9e13db51250b8b91df914",
+    "controller/sdk/geosdk/studio.py": "7e1f5e475721e3e694c16f1bd0f2c522402d36455f420352faa4d1cd431a6fdf",
+    "controller/sdk/geosdk/validation.py": "a06f5ad42d324ace8cb696b6d429929696c778aa0e416968baeda66140965e8c",
+    "controller/sdk/geosdk/values.py": "82c5d15756264caa1d09de032aead53d8fff8a9dbad1a58f8eb39a63e07de786",
+    "controller/sdk/geosdk/worker.py": "b03a97b26d5bb960f639eb8c476676a810dd56e7602ee4e7991ec90100a84d8f",
+    "controller/sdk/geosdk_research-0.1.0.dist-info/METADATA": "136701086aeb57d2cc667146fb9b57204aba64fea6324cd9753351ea733254d2",
+    "controller/sdk_worker.py": "42f461c48bfc5afc19d46ceb31f881c80a0628352fb1faf9e89e002feb9cb26c"
+  },
+  "host_source_files": {
+    "__init__.py": "9db59c1b98cd43030d8af5b5fe6f1b4cf676d48b5a56e2ab4e59ca3e72ece5aa",
+    "benchmark_bundle.py": "21aea1344d14a97df35de27094936aa7d003706159c15e41e51f0d64a1471256",
+    "benchmark_evaluation.py": "5fef87ff795369522963822e15852fd921706dfec20a20f376261a1284edac66",
+    "catalog.py": "480ead0c69b033162f64255577e9eeee809a25e32613093500bd5a82b0558960",
+    "cli.py": "8ce54d285dd5d41a292c731e2817ba7ac61d4aeac4efca64da1859fa7b461158",
+    "demo.py": "6dd6c504bc249cc8dac5929749808926e3a2dc0126ca8c4543a815d5748c4ea9",
+    "errors.py": "ecf3afc9dfe2618dbe66dd187d86b7f246f2870c0250d15c05f54a76c6e59e3f",
+    "evaluation.py": "86f84622c492affd54c350c136370e4a8725af2c4a50d132f43df976f6a3c28e",
+    "experiment.py": "433046feaeff4323f840795b95a849b8af55829a127d6648f221a212a11e03bc",
+    "experiment_bundle.py": "059f3c6ddb23bc5bc55b5f43c421f2b40120ea7f8815caa6790ac9ff6862463c",
+    "experiment_evaluation.py": "9017eb0d51def01b12bb3298dddf4288f5daa76c3649e84a1495f14759751bb3",
+    "experiment_execution.py": "180c8e25d6d7854c48831cb0b356809d40b679bda0e413d44e9f76c0b466cf81",
+    "experiment_worker.py": "42f461c48bfc5afc19d46ceb31f881c80a0628352fb1faf9e89e002feb9cb26c",
+    "extended_contracts.py": "b9c02c6b4ff28f2cd4d7b2d238eb7abb06c52fbc6d0faae07e251d46cf95203b",
+    "extended_operations.py": "f50f11b7600f76db0d89ad4597efa680c535f596cb4bedf2547d51ee9db470a1",
+    "jobs.py": "6a5007b9c714e8305057853c8dbe2f691c2a1a9a9d8ca472f54355acc3aef663",
+    "language.py": "e7ea484bb281f286ea5cf7e09049af613bd52140c1f99f8b76663c813192fd08",
+    "llm.py": "3ec3b71d75165f9ef6999a27fcc6d27bbb377198c319516efeb70dc04d70c689",
+    "models.py": "aab100918cea3f57be010deec14c7e9c91753b72f496f1f609d7f908b77d1e03",
+    "operations.py": "86851672852b3ecc6c1e8538913c7cb438ca228be6dcb947ed8dd39e45216d2d",
+    "preview.py": "e637684b057f7ba56ae411502a3c497e65e3bbc0b48dcbbe480532b59f97e4d4",
+    "registry.py": "15fa9afdd04f73a0f4247794f2dfb018b546e77bfe6c0468051c6baa6fa3e8ec",
+    "runtime.py": "9aadc22a13ee832f04ec58835e07476bdbca67b5aa0cf343119d0c4934df23b3",
+    "sdk.py": "8ea95ca0006f8f3efc3f1118f2d5ddc6481193b08e9bafea431978a8049f9916",
+    "service.py": "335e745eba7ef30eb5b358a3151c55e290a48b5cd9a9e13db51250b8b91df914",
+    "studio.py": "7e1f5e475721e3e694c16f1bd0f2c522402d36455f420352faa4d1cd431a6fdf",
+    "validation.py": "a06f5ad42d324ace8cb696b6d429929696c778aa0e416968baeda66140965e8c",
+    "values.py": "82c5d15756264caa1d09de032aead53d8fff8a9dbad1a58f8eb39a63e07de786",
+    "worker.py": "b03a97b26d5bb960f639eb8c476676a810dd56e7602ee4e7991ec90100a84d8f"
+  },
+  "policy": {
+    "temperature": 0,
+    "repair_on": [
+      "generation_format",
+      "syntax_or_compile",
+      "execution_error",
+      "output_contract"
+    ],
+    "repair_on_wrong_result": false,
+    "offline_evaluation_feedback": false,
+    "endpoint_retries": 0,
+    "execution_backend": "local",
+    "generated_python_host_execution": true
+  }
+}

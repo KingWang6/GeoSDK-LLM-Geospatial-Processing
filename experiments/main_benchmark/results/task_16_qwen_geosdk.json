@@ -1,0 +1,19 @@
+{
+  "task_number": "16",
+  "original_task_id": "N04",
+  "model": "qwen",
+  "arm": "sdk",
+  "episode_id": "N04-sdk-r01",
+  "primary_correct": false,
+  "raw_correct": false,
+  "failure_stage": "sdk_compile",
+  "execution_success": false,
+  "output_success": false,
+  "raw_error_code": "CALL_ARGUMENTS",
+  "raw_evaluation": null,
+  "result_path": null,
+  "file_sha256": {
+    "program.py": "f438059174422dff639f60c96689727ad325916e0e4672a487a4694b3ad5303e"
+  },
+  "archived_outcome_sha256": "f75968b70a58019671595930a63a9db11b1cc4dc6d1a45502b3e69f592c66891"
+}

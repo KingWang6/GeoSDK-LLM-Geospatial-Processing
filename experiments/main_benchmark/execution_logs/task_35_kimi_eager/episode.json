@@ -1,0 +1,99 @@
+{
+  "id": "35-eager-r01",
+  "task_id": "35",
+  "arm": "eager",
+  "repetition": 1,
+  "context": "contexts/35-eager-r01.json",
+  "context_sha256": "3b211ccb475e9b3d30b0d660bc4291175710ac504962a5f9a82bd5acaacb7d4b",
+  "model_requests": 1,
+  "elapsed_s": 4.0255023000063375,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 2.7429151000105776,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 9,
+      "reference_rows": 9,
+      "fields": {
+        "nov_pair_mean": true,
+        "own_difference": true,
+        "n_index_pair": true,
+        "n_total": true,
+        "nov_valid_ratio": true,
+        "pair_valid_ratio": true,
+        "paired_difference": true,
+        "may_own_mean": true,
+        "may_pair_mean": true,
+        "may_valid_ratio": true,
+        "grid_id": true,
+        "nov_own_mean": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 2.7429151000105776,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 9,
+      "reference_rows": 9,
+      "fields": {
+        "nov_pair_mean": true,
+        "own_difference": true,
+        "n_index_pair": true,
+        "n_total": true,
+        "nov_valid_ratio": true,
+        "pair_valid_ratio": true,
+        "paired_difference": true,
+        "may_own_mean": true,
+        "may_pair_mean": true,
+        "may_valid_ratio": true,
+        "grid_id": true,
+        "nov_own_mean": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 685.1093801999814,
+  "provider_reported_usage": {
+    "prompt_tokens": 14585,
+    "completion_tokens": 15773,
+    "total_tokens": 30358
+  },
+  "requests_with_usage": 1
+}

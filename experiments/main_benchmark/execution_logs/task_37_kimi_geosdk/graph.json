@@ -1,0 +1,276 @@
+{
+  "schema_version": "geosdk.graph/1",
+  "operator_set": "geosdk.ops/1",
+  "resources": [
+    {
+      "id": "dsm_hs",
+      "type": "Raster",
+      "revision": "candidate-fc2b0b11fc11a45e",
+      "sha256": "fc2b0b11fc11a45e1d984b06d94cfe1a408b2ed8a88a9aa472e919dfab18bc72"
+    },
+    {
+      "id": "dsm_nj",
+      "type": "Raster",
+      "revision": "candidate-f8abfc608741ac60",
+      "sha256": "f8abfc608741ac60849cc5dbd7b2cb9884af7e5087e237d3a06d172400d28722"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "operator": "geo:raster.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "dsm_nj"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n9",
+      "operator": "geo:raster.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "dsm_hs"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n2",
+      "operator": "geo:raster.focal:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "statistic": "max",
+        "size": 11
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n3",
+      "operator": "geo:raster.focal:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "statistic": "min",
+        "size": 11
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n5",
+      "operator": "geo:raster.focal:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "statistic": "mean",
+        "size": 11
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n10",
+      "operator": "geo:raster.focal:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n9"
+        }
+      },
+      "params": {
+        "statistic": "max",
+        "size": 11
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n11",
+      "operator": "geo:raster.focal:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n9"
+        }
+      },
+      "params": {
+        "statistic": "min",
+        "size": 11
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n13",
+      "operator": "geo:raster.focal:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n9"
+        }
+      },
+      "params": {
+        "statistic": "mean",
+        "size": 11
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n4",
+      "operator": "geo:raster.subtract:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n2"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n6",
+      "operator": "geo:raster.subtract:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n1"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n5"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n12",
+      "operator": "geo:raster.subtract:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n10"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n11"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n14",
+      "operator": "geo:raster.subtract:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n9"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n13"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n7",
+      "operator": "geo:raster.stack:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n4"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n6"
+        }
+      },
+      "params": {},
+      "output_type": "Raster"
+    },
+    {
+      "id": "n15",
+      "operator": "geo:raster.stack:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n12"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n14"
+        }
+      },
+      "params": {},
+      "output_type": "Raster"
+    },
+    {
+      "id": "n8",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n7"
+        }
+      },
+      "params": {
+        "names": [
+          "relief_11",
+          "local_deviation_11"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n16",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n15"
+        }
+      },
+      "params": {
+        "names": [
+          "relief_11",
+          "local_deviation_11"
+        ]
+      },
+      "output_type": "Raster"
+    }
+  ],
+  "outputs": {
+    "jiangning": {
+      "kind": "node",
+      "ref": "n8"
+    },
+    "huangshan": {
+      "kind": "node",
+      "ref": "n16"
+    }
+  }
+}

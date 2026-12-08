@@ -1,0 +1,33 @@
+bus = geo.vector("bus_routes")
+bus = bus.reproject("EPSG:32650")
+bus = bus.rename_properties(["source_id"], ["input_source_id"])
+aoi = geo.vector("aoi_nj")
+aoi = aoi.reproject("EPSG:32650")
+points = bus.sample_lines(aoi, 80.0, id_field="source_id")
+
+may = geo.raster("img_may")
+may_b8 = may.select("B8")
+may_b4 = may.select("B4")
+may_num = may_b8.subtract(may_b4)
+may_den = may_b8.add(may_b4)
+may_den_ok = may_den.abs().compare("gt", 0.000001)
+may_ndvi = may_num.divide(may_den).mask(may_den_ok).rename("index")
+
+nov = geo.raster("img_nov")
+nov_b8 = nov.select("B8")
+nov_b4 = nov.select("B4")
+nov_num = nov_b8.subtract(nov_b4)
+nov_den = nov_b8.add(nov_b4)
+nov_den_ok = nov_den.abs().compare("gt", 0.000001)
+nov_ndvi = nov_num.divide(nov_den).mask(nov_den_ok).rename("index")
+
+mask = geo.raster("mask_pair")
+mask_band = mask.select("both_dates_valid_1")
+mask_ok = mask_band.compare("eq", 1)
+delta = nov_ndvi.subtract(may_ndvi).mask(mask_ok).rename("index")
+
+points = may_ndvi.sample(points, "index", "ndvi_may")
+points = nov_ndvi.sample(points, "index", "ndvi_nov")
+points = delta.sample(points, "index", "delta_ndvi")
+
+result = points.select_properties("source_id", "part_id", "chainage_m", "ndvi_may", "ndvi_nov", "delta_ndvi")

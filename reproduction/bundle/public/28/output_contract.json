@@ -1,0 +1,26 @@
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "grid_id",
+    "n_ndwi10",
+    "ndwi_mean",
+    "n_dsm30",
+    "elevation_mean"
+  ],
+  "key_fields": [
+    "grid_id"
+  ],
+  "exact_fields": [
+    "grid_id",
+    "n_ndwi10",
+    "n_dsm30"
+  ],
+  "crs": "EPSG:32650",
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "layer_policy": "one GeoPackage layer"
+}

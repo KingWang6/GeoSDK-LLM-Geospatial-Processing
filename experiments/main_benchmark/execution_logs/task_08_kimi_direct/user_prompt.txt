@@ -1,0 +1,35 @@
+输入标识：reach15、reach30、reach45、bus_stops。
+
+对 15、30、45 分钟公交+地铁面集分别统计其覆盖的公交记录数及不同坐标位置数，并统计相对于全部更早标签所覆盖的位置集合的新增位置数。边界点计入，面片重叠不重复匹配同一条公交记录。输出每个标签的融合几何及三项计数。
+
+
+输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "minutes",
+    "bus_records",
+    "bus_unique_xy",
+    "new_unique_xy"
+  ],
+  "key_fields": [
+    "minutes"
+  ],
+  "crs": "EPSG:32650",
+  "exact_fields": [
+    "minutes",
+    "bus_records",
+    "bus_unique_xy",
+    "new_unique_xy"
+  ],
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+  "layer_policy": "one GeoPackage layer; layer name unrestricted"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "K03-sdk-r01",
+  "task_id": "K03",
+  "arm": "sdk",
+  "repetition": 1,
+  "context": "contexts/K03-sdk-r01.json",
+  "context_sha256": "f8545b81bd865ac5cdaae94876fa37b8a39a3ba556eecb440c785850c9e6cb8a",
+  "model_requests": 1,
+  "elapsed_s": 24.592627600000924,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.9988554999999906,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": true,
+      "rows": 1,
+      "reference_rows": 1,
+      "fields": {
+        "covered_ratio": true,
+        "campus_m2": true,
+        "uncovered_total_m2": true,
+        "patch_m2": true,
+        "patch_id": true
+      },
+      "geometry_equal": false,
+      "max_geometry_distance": 118.35402807902591,
+      "max_geometry_difference_area": 2.5280076606859015e-08
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.9988554999999906,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": true,
+      "rows": 1,
+      "reference_rows": 1,
+      "fields": {
+        "covered_ratio": true,
+        "campus_m2": true,
+        "uncovered_total_m2": true,
+        "patch_m2": true,
+        "patch_id": true
+      },
+      "geometry_equal": false,
+      "max_geometry_distance": 118.35402807902591,
+      "max_geometry_difference_area": 2.5280076606859015e-08
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 21.665685099998882,
+  "provider_reported_usage": {
+    "prompt_tokens": 10349,
+    "completion_tokens": 3799,
+    "total_tokens": 14148
+  },
+  "requests_with_usage": 1
+}

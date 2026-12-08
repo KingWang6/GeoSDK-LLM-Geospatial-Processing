@@ -1,0 +1,71 @@
+{
+  "id": "36-eager-r01",
+  "task_id": "36",
+  "arm": "eager",
+  "repetition": 1,
+  "context": "contexts/36-eager-r01.json",
+  "context_sha256": "8bf365cb8d6307e3469d5c54f2cbae622acefe71b0fbc07ce34b2fb434264807",
+  "model_requests": 1,
+  "elapsed_s": 6.534355100011453,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 5.171951099997386,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "error": "OUTPUT_MISSING_OR_UNSUPPORTED"
+    },
+    "error": {
+      "code": "OUTPUT_CONTRACT",
+      "message": "Write the documented self-contained GeoTIFF/GeoPackage/JSON output at the output target; named manifests must reference existing relative artifacts; maximum 250MB",
+      "details": {}
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 5.171951099997386,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "error": "OUTPUT_MISSING_OR_UNSUPPORTED"
+    },
+    "error": {
+      "code": "OUTPUT_CONTRACT",
+      "message": "Write the documented self-contained GeoTIFF/GeoPackage/JSON output at the output target; named manifests must reference existing relative artifacts; maximum 250MB",
+      "details": {}
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 366.7729859999963,
+  "provider_reported_usage": {
+    "prompt_tokens": 14315,
+    "completion_tokens": 8791,
+    "total_tokens": 23106
+  },
+  "requests_with_usage": 1
+}

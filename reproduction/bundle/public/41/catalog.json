@@ -1,0 +1,42 @@
+{
+  "schema_version": "geosdk.catalog/1",
+  "resources": [
+    {
+      "id": "blocks",
+      "type": "Vector",
+      "revision": "source-33ffebd6a808961e",
+      "path": "inputs/resource_000.gpkg",
+      "title": "blocks",
+      "sha256": "33ffebd6a808961ebd29d878738ff9ce6bd9c4bb6dda5b853ac5d2bc275e8d7b",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32616",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "parcels",
+      "type": "Vector",
+      "revision": "source-70f484e6730b5297",
+      "path": "inputs/resource_001.gpkg",
+      "title": "parcels",
+      "sha256": "70f484e6730b5297283389b876125e2b0a098e7c413be71873a89db8a0a307ab",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32616",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id",
+          "landuse"
+        ]
+      }
+    }
+  ]
+}

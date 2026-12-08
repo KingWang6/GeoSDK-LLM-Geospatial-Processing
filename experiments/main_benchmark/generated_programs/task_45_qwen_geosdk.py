@@ -1,0 +1,5 @@
+north = geo.vector("north_roads")
+south = geo.vector("south_roads")
+north = north.measure("length_m", "length")
+north = north.nearest(south, k=1, id_field="source_id", prefix="nearest")
+result = north.select_properties("source_id", "length_m", "nearest_id", "nearest_distance")

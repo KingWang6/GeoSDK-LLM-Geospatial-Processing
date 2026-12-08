@@ -1,0 +1,113 @@
+{
+  "episode_id": "46-eager-r01",
+  "task_id": "46",
+  "arm": "eager",
+  "repetition": 1,
+  "raw_correct": true,
+  "reevaluated_correct": true,
+  "changed": false,
+  "infrastructure_error": false,
+  "original_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 11,
+    "reference_rows": 11,
+    "fields": {
+      "mean_elevation": true,
+      "landuse": true,
+      "source_id": true,
+      "cell_count": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "reevaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 11,
+    "reference_rows": 11,
+    "fields": {
+      "source_id": true,
+      "landuse": true,
+      "cell_count": true,
+      "mean_elevation": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0,
+    "raw_geometry_equal": true,
+    "geometry_correction": "fixed_precision_boundary_band_v2",
+    "coordinate_distance_limit_unchanged": 1e-07,
+    "comparison_precision": 1e-08,
+    "normalization": "Both valid geometries normalized in memory; files and attributes unchanged",
+    "geometry_pairs": [
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.012997180261421555,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.03818455761155122,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.034125660140955874,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.02320353243720776,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.006419717280272346,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.02590512855311205,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.012102999811473949,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.02946211546645355,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00678679836429304,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.02917423486055793,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0365967714256839,
+        "passed": true
+      }
+    ]
+  }
+}

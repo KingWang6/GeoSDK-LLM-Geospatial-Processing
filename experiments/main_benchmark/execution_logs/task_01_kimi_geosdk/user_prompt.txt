@@ -1,0 +1,35 @@
+输入标识：district、metro、bus_stops。
+
+对每个江宁边界面，分别统计其覆盖的地铁站点记录数、公交站点记录数以及公交不同坐标位置数。边界上的点计入，公交重合位置按转换前的精确坐标对区分，记录数不去重。保留区界几何和 source_id，未匹配到点时填 0。
+
+
+输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "source_id",
+    "metro_records",
+    "bus_records",
+    "bus_unique_xy"
+  ],
+  "key_fields": [
+    "source_id"
+  ],
+  "crs": "EPSG:32650",
+  "exact_fields": [
+    "source_id",
+    "metro_records",
+    "bus_records",
+    "bus_unique_xy"
+  ],
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+  "layer_policy": "one GeoPackage layer; layer name unrestricted"
+}

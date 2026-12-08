@@ -1,0 +1,78 @@
+{
+  "task_id": "47",
+  "original_task_id": "T07",
+  "category": "Integrated",
+  "task_description": "47｜土地利用单元的3×3局部起伏均值\r\n\r\n输入资源：landuse, landuse_dem。矢量输入按源行号写入source_id；输入已统一到公开资源目录中的投影坐标系。起伏=有效完整3×3窗口最大高程减最小高程；边缘及任何含NoData窗口为无效；再按有效像元中心分区统计。\r\n距离、长度、面积均按EPSG:32649投影平面单位计算。仅输出契约指定字段，不输出额外字段。交付单个GeoPackage图层或GeoTIFF，保持输入几何/栅格网格；不使用源目录已有Result/result作为答案。\r\n\r\n输出契约：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"source_id\",\r\n    \"landuse\",\r\n    \"relief_count\",\r\n    \"mean_relief_m\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"source_id\"\r\n  ],\r\n  \"exact_fields\": [\r\n    \"source_id\",\r\n    \"landuse\",\r\n    \"relief_count\"\r\n  ],\r\n  \"crs\": \"EPSG:32649\",\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-05,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"layer_policy\": \"one GeoPackage layer\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "landuse",
+      "type": "Vector",
+      "revision": "source-e4445caa5cb99854",
+      "path": "inputs/resource_000.gpkg",
+      "title": "landuse",
+      "sha256": "e4445caa5cb998543806462d92b4d2f5adb9b82f30f10f4eadd279122cf98bb9",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32649",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id",
+          "landuse"
+        ]
+      }
+    },
+    {
+      "id": "landuse_dem",
+      "type": "Raster",
+      "revision": "source-cca9eb9bb0ac9f20",
+      "path": "inputs/resource_001.tif",
+      "title": "landuse_dem",
+      "sha256": "cca9eb9bb0ac9f20a3fe595ce2fe48b80b200122e8f924021e09126046358888",
+      "raster": {
+        "bands": [
+          "Elevation"
+        ],
+        "crs": "EPSG:32649",
+        "width": 606,
+        "height": 668,
+        "transform": [
+          99.95828723193962,
+          0.0,
+          422346.8923584613,
+          0.0,
+          -99.95828723193962,
+          3856716.4890210386
+        ]
+      },
+      "vector": null
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "source_id",
+      "landuse",
+      "relief_count",
+      "mean_relief_m"
+    ],
+    "key_fields": [
+      "source_id"
+    ],
+    "exact_fields": [
+      "source_id",
+      "landuse",
+      "relief_count"
+    ],
+    "crs": "EPSG:32649",
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-05,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "layer_policy": "one GeoPackage layer"
+  },
+  "reference_path": "private/47/result.gpkg"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "N03-sdk-r01",
+  "task_id": "N03",
+  "arm": "sdk",
+  "repetition": 1,
+  "context": "contexts/N03-sdk-r01.json",
+  "context_sha256": "0e631f2d368458afe223a7667ba4782d8d5e4255478189c7d54d05285f6b1a66",
+  "model_requests": 1,
+  "elapsed_s": 168.815680300002,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.662169300019741,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 101,
+      "reference_rows": 101,
+      "fields": {
+        "mean_delta_ndwi": true,
+        "pixel_count": true,
+        "patch_id": true,
+        "area_m2": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.662169300019741,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 101,
+      "reference_rows": 101,
+      "fields": {
+        "mean_delta_ndwi": true,
+        "pixel_count": true,
+        "patch_id": true,
+        "area_m2": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 166.55430699998396,
+  "provider_reported_usage": {
+    "prompt_tokens": 11146,
+    "completion_tokens": 18243,
+    "total_tokens": 29389
+  },
+  "requests_with_usage": 1
+}

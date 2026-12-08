@@ -1,0 +1,34 @@
+{
+  "task_number": "47",
+  "original_task_id": "T07",
+  "model": "kimi",
+  "arm": "python",
+  "episode_id": "T07-python-r01",
+  "primary_correct": false,
+  "raw_correct": false,
+  "failure_stage": "analytical_result",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 11,
+    "reference_rows": 11,
+    "fields": {
+      "landuse": true,
+      "mean_relief_m": false,
+      "source_id": true,
+      "relief_count": false
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/47/kimi/python/result.gpkg",
+  "file_sha256": {
+    "program.py": "3df57d797a18cc86acc3c7a42ef8a1a93236dc7bbe37e6bd1451e1b030c7926e",
+    "result.gpkg": "c8c36239e1e656ca3c6a71731392f35b414223833303fba6735c5e45b98985be"
+  },
+  "archived_outcome_sha256": "90aa64b8b471d9514ef4e8dafc0c39eaf30707534b7b885ba2ac9da95d619daa"
+}

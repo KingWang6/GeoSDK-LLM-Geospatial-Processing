@@ -1,0 +1,227 @@
+{
+  "episode_id": "16-eager-r01",
+  "task_id": "16",
+  "arm": "eager",
+  "repetition": 1,
+  "raw_correct": true,
+  "reevaluated_correct": true,
+  "changed": false,
+  "infrastructure_error": false,
+  "original_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 30,
+    "reference_rows": 30,
+    "fields": {
+      "mean_slope_deg": true,
+      "pixel_count": true,
+      "area_m2": true,
+      "patch_id": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "reevaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 30,
+    "reference_rows": 30,
+    "fields": {
+      "mean_slope_deg": true,
+      "area_m2": true,
+      "patch_id": true,
+      "pixel_count": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0,
+    "raw_geometry_equal": true,
+    "geometry_correction": "fixed_precision_boundary_band_v2",
+    "coordinate_distance_limit_unchanged": 1e-07,
+    "comparison_precision": 1e-08,
+    "normalization": "Both valid geometries normalized in memory; files and attributes unchanged",
+    "geometry_pairs": [
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.15004900000006283,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00021700000006283184,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0023170000000628317,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0005530000000628319,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00024100000006283182,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00030100000006283184,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00015700000006283184,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00024100000006283182,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0009370000000628319,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00019300000006283185,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00042100000006283183,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00022900000006283183,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0010570000000628317,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.011137000000062831,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00048100000006283183,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00020500000006283184,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0038650000000628316,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00026500000006283184,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00027700000006283186,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00020500000006283184,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0024970000000628318,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00040900000006283187,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0015010000000628318,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0006370000000628319,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0006850000000628319,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00030100000006283184,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00033700000006283185,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0003490000000628319,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011050000000628318,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00021700000006283184,
+        "passed": true
+      }
+    ]
+  }
+}

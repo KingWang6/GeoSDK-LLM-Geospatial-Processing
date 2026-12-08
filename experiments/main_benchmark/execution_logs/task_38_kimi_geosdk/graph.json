@@ -1,0 +1,1087 @@
+{
+  "schema_version": "geosdk.graph/1",
+  "operator_set": "geosdk.ops/1",
+  "resources": [
+    {
+      "id": "dsm_hs",
+      "type": "Raster",
+      "revision": "candidate-fc2b0b11fc11a45e",
+      "sha256": "fc2b0b11fc11a45e1d984b06d94cfe1a408b2ed8a88a9aa472e919dfab18bc72"
+    },
+    {
+      "id": "dsm_nj",
+      "type": "Raster",
+      "revision": "candidate-f8abfc608741ac60",
+      "sha256": "f8abfc608741ac60849cc5dbd7b2cb9884af7e5087e237d3a06d172400d28722"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "operator": "geo:raster.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "dsm_nj"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n29",
+      "operator": "geo:raster.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "dsm_hs"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n2",
+      "operator": "geo:raster.statistics:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "band": "Elevation",
+        "statistics": [
+          "count",
+          "mean",
+          "p5",
+          "p50",
+          "p95"
+        ],
+        "prefix": "stat"
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n3",
+      "operator": "geo:raster.terrain:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "metric": "slope",
+        "band": "Elevation",
+        "z_factor": 1.0
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n30",
+      "operator": "geo:raster.statistics:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n29"
+        }
+      },
+      "params": {
+        "band": "Elevation",
+        "statistics": [
+          "count",
+          "mean",
+          "p5",
+          "p50",
+          "p95"
+        ],
+        "prefix": "stat"
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n31",
+      "operator": "geo:raster.terrain:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n29"
+        }
+      },
+      "params": {
+        "metric": "slope",
+        "band": "Elevation",
+        "z_factor": 1.0
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n17",
+      "operator": "geo:table.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "old": [
+          "stat_count",
+          "stat_mean",
+          "stat_p5",
+          "stat_p50",
+          "stat_p95"
+        ],
+        "new": [
+          "n_elevation",
+          "elev_mean",
+          "elev_p5",
+          "elev_p50",
+          "elev_p95"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n11",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "scalar": 15,
+        "predicate": "ge"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n12",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "scalar": 30,
+        "predicate": "lt"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n15",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "scalar": 30,
+        "predicate": "ge"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n4",
+      "operator": "geo:raster.statistics:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "band": "slope",
+        "statistics": [
+          "count",
+          "mean"
+        ],
+        "prefix": "stat"
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n5",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "scalar": 5,
+        "predicate": "lt"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n7",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "scalar": 5,
+        "predicate": "ge"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n8",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "scalar": 15,
+        "predicate": "lt"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n45",
+      "operator": "geo:table.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n30"
+        }
+      },
+      "params": {
+        "old": [
+          "stat_count",
+          "stat_mean",
+          "stat_p5",
+          "stat_p50",
+          "stat_p95"
+        ],
+        "new": [
+          "n_elevation",
+          "elev_mean",
+          "elev_p5",
+          "elev_p50",
+          "elev_p95"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n32",
+      "operator": "geo:raster.statistics:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n31"
+        }
+      },
+      "params": {
+        "band": "slope",
+        "statistics": [
+          "count",
+          "mean"
+        ],
+        "prefix": "stat"
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n33",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n31"
+        }
+      },
+      "params": {
+        "scalar": 5,
+        "predicate": "lt"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n35",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n31"
+        }
+      },
+      "params": {
+        "scalar": 5,
+        "predicate": "ge"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n36",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n31"
+        }
+      },
+      "params": {
+        "scalar": 15,
+        "predicate": "lt"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n39",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n31"
+        }
+      },
+      "params": {
+        "scalar": 15,
+        "predicate": "ge"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n40",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n31"
+        }
+      },
+      "params": {
+        "scalar": 30,
+        "predicate": "lt"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n43",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n31"
+        }
+      },
+      "params": {
+        "scalar": 30,
+        "predicate": "ge"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n23",
+      "operator": "geo:table.set_property:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n17"
+        }
+      },
+      "params": {
+        "field": "region",
+        "value": "jiangning"
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n13",
+      "operator": "geo:raster.multiply:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n11"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n12"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n16",
+      "operator": "geo:raster.statistics:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n15"
+        }
+      },
+      "params": {
+        "band": "slope",
+        "statistics": [
+          "mean"
+        ],
+        "prefix": "stat"
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n18",
+      "operator": "geo:table.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n4"
+        }
+      },
+      "params": {
+        "old": [
+          "stat_count",
+          "stat_mean"
+        ],
+        "new": [
+          "n_slope",
+          "slope_mean"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n6",
+      "operator": "geo:raster.statistics:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n5"
+        }
+      },
+      "params": {
+        "band": "slope",
+        "statistics": [
+          "mean"
+        ],
+        "prefix": "stat"
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n9",
+      "operator": "geo:raster.multiply:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n7"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n8"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n51",
+      "operator": "geo:table.set_property:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n45"
+        }
+      },
+      "params": {
+        "field": "region",
+        "value": "huangshan"
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n46",
+      "operator": "geo:table.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n32"
+        }
+      },
+      "params": {
+        "old": [
+          "stat_count",
+          "stat_mean"
+        ],
+        "new": [
+          "n_slope",
+          "slope_mean"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n34",
+      "operator": "geo:raster.statistics:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n33"
+        }
+      },
+      "params": {
+        "band": "slope",
+        "statistics": [
+          "mean"
+        ],
+        "prefix": "stat"
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n37",
+      "operator": "geo:raster.multiply:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n35"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n36"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n41",
+      "operator": "geo:raster.multiply:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n39"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n40"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n44",
+      "operator": "geo:raster.statistics:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n43"
+        }
+      },
+      "params": {
+        "band": "slope",
+        "statistics": [
+          "mean"
+        ],
+        "prefix": "stat"
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n14",
+      "operator": "geo:raster.statistics:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n13"
+        }
+      },
+      "params": {
+        "band": "slope",
+        "statistics": [
+          "mean"
+        ],
+        "prefix": "stat"
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n22",
+      "operator": "geo:table.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n16"
+        }
+      },
+      "params": {
+        "old": [
+          "stat_mean"
+        ],
+        "new": [
+          "slope_ratio_4"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n24",
+      "operator": "geo:table.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n23"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n18"
+        }
+      },
+      "params": {
+        "on": [],
+        "fields": [
+          "n_slope",
+          "slope_mean"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n19",
+      "operator": "geo:table.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n6"
+        }
+      },
+      "params": {
+        "old": [
+          "stat_mean"
+        ],
+        "new": [
+          "slope_ratio_1"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n10",
+      "operator": "geo:raster.statistics:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n9"
+        }
+      },
+      "params": {
+        "band": "slope",
+        "statistics": [
+          "mean"
+        ],
+        "prefix": "stat"
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n52",
+      "operator": "geo:table.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n51"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n46"
+        }
+      },
+      "params": {
+        "on": [],
+        "fields": [
+          "n_slope",
+          "slope_mean"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n47",
+      "operator": "geo:table.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n34"
+        }
+      },
+      "params": {
+        "old": [
+          "stat_mean"
+        ],
+        "new": [
+          "slope_ratio_1"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n38",
+      "operator": "geo:raster.statistics:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n37"
+        }
+      },
+      "params": {
+        "band": "slope",
+        "statistics": [
+          "mean"
+        ],
+        "prefix": "stat"
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n42",
+      "operator": "geo:raster.statistics:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n41"
+        }
+      },
+      "params": {
+        "band": "slope",
+        "statistics": [
+          "mean"
+        ],
+        "prefix": "stat"
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n50",
+      "operator": "geo:table.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n44"
+        }
+      },
+      "params": {
+        "old": [
+          "stat_mean"
+        ],
+        "new": [
+          "slope_ratio_4"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n21",
+      "operator": "geo:table.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n14"
+        }
+      },
+      "params": {
+        "old": [
+          "stat_mean"
+        ],
+        "new": [
+          "slope_ratio_3"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n25",
+      "operator": "geo:table.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n24"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n19"
+        }
+      },
+      "params": {
+        "on": [],
+        "fields": [
+          "slope_ratio_1"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n20",
+      "operator": "geo:table.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n10"
+        }
+      },
+      "params": {
+        "old": [
+          "stat_mean"
+        ],
+        "new": [
+          "slope_ratio_2"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n53",
+      "operator": "geo:table.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n52"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n47"
+        }
+      },
+      "params": {
+        "on": [],
+        "fields": [
+          "slope_ratio_1"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n48",
+      "operator": "geo:table.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n38"
+        }
+      },
+      "params": {
+        "old": [
+          "stat_mean"
+        ],
+        "new": [
+          "slope_ratio_2"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n49",
+      "operator": "geo:table.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n42"
+        }
+      },
+      "params": {
+        "old": [
+          "stat_mean"
+        ],
+        "new": [
+          "slope_ratio_3"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n26",
+      "operator": "geo:table.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n25"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n20"
+        }
+      },
+      "params": {
+        "on": [],
+        "fields": [
+          "slope_ratio_2"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n54",
+      "operator": "geo:table.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n53"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n48"
+        }
+      },
+      "params": {
+        "on": [],
+        "fields": [
+          "slope_ratio_2"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n27",
+      "operator": "geo:table.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n26"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n21"
+        }
+      },
+      "params": {
+        "on": [],
+        "fields": [
+          "slope_ratio_3"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n55",
+      "operator": "geo:table.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n54"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n49"
+        }
+      },
+      "params": {
+        "on": [],
+        "fields": [
+          "slope_ratio_3"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n28",
+      "operator": "geo:table.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n27"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n22"
+        }
+      },
+      "params": {
+        "on": [],
+        "fields": [
+          "slope_ratio_4"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n56",
+      "operator": "geo:table.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n55"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n50"
+        }
+      },
+      "params": {
+        "on": [],
+        "fields": [
+          "slope_ratio_4"
+        ]
+      },
+      "output_type": "Table"
+    },
+    {
+      "id": "n57",
+      "operator": "geo:table.concat:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n28"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n56"
+        }
+      },
+      "params": {},
+      "output_type": "Table"
+    },
+    {
+      "id": "n58",
+      "operator": "geo:table.select:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n57"
+        }
+      },
+      "params": {
+        "by": [
+          "region",
+          "n_elevation",
+          "elev_mean",
+          "elev_p5",
+          "elev_p50",
+          "elev_p95",
+          "n_slope",
+          "slope_mean",
+          "slope_ratio_1",
+          "slope_ratio_2",
+          "slope_ratio_3",
+          "slope_ratio_4"
+        ]
+      },
+      "output_type": "Table"
+    }
+  ],
+  "outputs": {
+    "result": {
+      "kind": "node",
+      "ref": "n58"
+    }
+  }
+}

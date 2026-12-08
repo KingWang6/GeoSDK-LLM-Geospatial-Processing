@@ -1,0 +1,5 @@
+[
+  "<PROJECT_ROOT>\\.venv-geosdk\\Scripts\\python.exe",
+  "-I",
+  "<PROJECT_ROOT>\\runtime\\experiment-new20-deepseek_thinking32768-r1-v1\\episodes\\N20-python-r01\\attempt-00\\request\\program.py"
+]

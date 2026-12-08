@@ -1,0 +1,43 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "band": {
+      "minLength": 1,
+      "title": "Band",
+      "type": "string"
+    },
+    "statistics": {
+      "items": {
+        "enum": [
+          "count",
+          "sum",
+          "mean",
+          "min",
+          "max"
+        ],
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Statistics",
+      "type": "array"
+    },
+    "prefix": {
+      "default": "stat",
+      "minLength": 1,
+      "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+      "title": "Prefix",
+      "type": "string"
+    },
+    "all_touched": {
+      "default": false,
+      "title": "All Touched",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "band",
+    "statistics"
+  ],
+  "title": "ZonalParams",
+  "type": "object"
+}

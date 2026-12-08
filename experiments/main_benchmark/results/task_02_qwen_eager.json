@@ -1,0 +1,223 @@
+{
+  "episode_id": "02-eager-r01",
+  "task_id": "02",
+  "arm": "eager",
+  "repetition": 1,
+  "raw_correct": true,
+  "reevaluated_correct": true,
+  "changed": false,
+  "infrastructure_error": false,
+  "original_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 29,
+    "reference_rows": 29,
+    "fields": {
+      "source_id": true,
+      "nearest_bus_id": true,
+      "nearest_bus_m": true,
+      "bus500_records": true,
+      "bus500_unique_xy": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "reevaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 29,
+    "reference_rows": 29,
+    "fields": {
+      "source_id": true,
+      "bus500_records": true,
+      "bus500_unique_xy": true,
+      "nearest_bus_id": true,
+      "nearest_bus_m": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0,
+    "raw_geometry_equal": true,
+    "geometry_correction": "fixed_precision_boundary_band_v2",
+    "coordinate_distance_limit_unchanged": 1e-07,
+    "comparison_precision": 1e-08,
+    "normalization": "Both valid geometries normalized in memory; files and attributes unchanged",
+    "geometry_pairs": [
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 1.000000062831853e-06,
+        "passed": true
+      }
+    ]
+  }
+}

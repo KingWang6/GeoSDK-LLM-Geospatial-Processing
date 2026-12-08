@@ -1,0 +1,5 @@
+streets = geo.vector('streets')
+offices = geo.vector('offices')
+nearest_streets = streets.nearest(offices, k=1, id_field='source_id', prefix='nearest')
+measured = nearest_streets.measure(field='length_m', metric='length')
+result = measured.select_properties('source_id', 'length_m', 'nearest_id', 'nearest_distance')

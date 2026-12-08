@@ -1,0 +1,17 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": false,
+  "graph_success": null,
+  "execution_success": false,
+  "output_success": false,
+  "correct": false,
+  "infrastructure_error": false,
+  "error": {
+    "code": "SYNTAX",
+    "message": "Python syntax parsing failed",
+    "details": {
+      "reason": "invalid character '−' (U+2212) (program.py, line 42)"
+    }
+  }
+}

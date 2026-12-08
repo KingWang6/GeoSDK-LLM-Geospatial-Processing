@@ -1,0 +1,86 @@
+{
+  "task_id": "24",
+  "original_task_id": "N12",
+  "category": "Vector",
+  "task_description": "输入标识：district, bus_routes, metro。\r\n\r\n输入：`district,bus_routes,metro`。把公交线路裁到江宁区界，按原线路`source_id`汇总区内长度；统计距离该区内线路几何≤400米的不同地铁站`source_id`数，保留裁后线几何。输出GeoPackage线：`source_id,inside_length_m,near_metro_count`。\r\n\r\n公开计算口径（两组相同）：\r\n影像是prepared反射率，B3/B4/B8；NDVI=(B8−B4)/(B8+B4)，NDWI=(B3−B8)/(B3+B8)。输入无效或分母绝对值≤1e−6时指数无效。两期比较只在所需指数均有效且mask_pair=1的像元上进行；差值为11月减5月。掩膜0是有效标记值，不是NoData。\r\n距离、长度和面积使用EPSG:32650。10米像元面积100平方米，30米像元面积900平方米；仅按几何内像元中心统计。source_id为原始零起始行号。空统计计数为0，未定义均值或差值为null。\r\n斑块题使用四邻域，保留孔洞；先排除小斑块，再按最北、最西首个像元排序，patch_id自1开始，不输出背景。\r\n沿线采样题保留原始线坐标方向、重走和自交；只有离开采样区域后再次进入才拆部件。每部件包含起终点，末端不足间距仍加终点且不重复。部件按有向端点、原部件及原链距排序，part_id自0开始，chainage_m在各部件重置；第一点或相邻值无效时相邻差为null。\r\n输出仅保留规定字段、CRS和几何/栅格网格；交付为单图层GeoPackage或指定GeoTIFF。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"source_id\",\r\n    \"inside_length_m\",\r\n    \"near_metro_count\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"source_id\"\r\n  ],\r\n  \"exact_fields\": [\r\n    \"source_id\",\r\n    \"near_metro_count\"\r\n  ],\r\n  \"crs\": \"EPSG:32650\",\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-06,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"layer_policy\": \"one GeoPackage layer\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "district",
+      "type": "Vector",
+      "revision": "candidate-cf99c7b4f387d44b",
+      "path": "inputs/resource_000.gpkg",
+      "title": "district",
+      "sha256": "cf99c7b4f387d44bc7446403573b3ab0f364c377858570aaed2dabf780dc55c7",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "bus_routes",
+      "type": "Vector",
+      "revision": "candidate-25d276eca71cb7de",
+      "path": "inputs/resource_001.gpkg",
+      "title": "bus_routes",
+      "sha256": "25d276eca71cb7de4346e7aa26f68c7165a1220e25fe59664342467754ce81ee",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "LineString"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "metro",
+      "type": "Vector",
+      "revision": "candidate-21d858ef40e8002f",
+      "path": "inputs/resource_002.gpkg",
+      "title": "metro",
+      "sha256": "21d858ef40e8002fd3cd2c0af1203f1a6d23a52b0722aec170ae0224ef14693b",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Point"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "source_id",
+      "inside_length_m",
+      "near_metro_count"
+    ],
+    "key_fields": [
+      "source_id"
+    ],
+    "exact_fields": [
+      "source_id",
+      "near_metro_count"
+    ],
+    "crs": "EPSG:32650",
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-06,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "layer_policy": "one GeoPackage layer"
+  },
+  "reference_path": "private/24/result.gpkg"
+}

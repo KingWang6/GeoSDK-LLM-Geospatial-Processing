@@ -1,0 +1,10 @@
+{
+  "type": "Raster",
+  "container": "GeoTIFF",
+  "bands": [
+    "slope_class"
+  ],
+  "crs": "EPSG:32649",
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09
+}

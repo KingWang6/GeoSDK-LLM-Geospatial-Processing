@@ -1,0 +1,32 @@
+输入标识：district、metro。
+
+在 EPSG:32650 下，对每个地铁站生成 1000 米平面缓冲并限定到江宁边界。为每站计算该范围面积、与其他站范围并集重叠的面积，以及仅属于本站的独有面积。输出每站限定后的范围几何和三项面积；未相交区界的站点仍保留空结果记录。
+
+
+输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "source_id",
+    "total_m2",
+    "overlap_m2",
+    "exclusive_m2"
+  ],
+  "key_fields": [
+    "source_id"
+  ],
+  "crs": "EPSG:32650",
+  "exact_fields": [
+    "source_id"
+  ],
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+  "layer_policy": "one GeoPackage layer; layer name unrestricted"
+}

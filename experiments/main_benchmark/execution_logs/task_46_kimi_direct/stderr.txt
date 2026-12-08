@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-extra10-kimi-r1-v1\episodes\T06-python-r01\attempt-00\request\program.py", line 82, in <module>
+    main()
+  File "<PROJECT_ROOT>\runtime\experiment-extra10-kimi-r1-v1\episodes\T06-python-r01\attempt-00\request\program.py", line 48, in main
+    features.geometry_mask(
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\rasterio\env.py", line 414, in wrapper
+    return f(*args, **kwds)
+           ^^^^^^^^^^^^^^^^
+TypeError: geometry_mask() got an unexpected keyword argument 'out'

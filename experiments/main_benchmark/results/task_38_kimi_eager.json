@@ -1,0 +1,50 @@
+{
+  "episode_id": "38-eager-r01",
+  "task_id": "38",
+  "arm": "eager",
+  "repetition": 1,
+  "raw_correct": false,
+  "reevaluated_correct": false,
+  "changed": false,
+  "infrastructure_error": false,
+  "original_evaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 2,
+    "reference_rows": 2,
+    "fields": {
+      "n_elevation": true,
+      "elev_p95": true,
+      "slope_ratio_4": false,
+      "slope_ratio_3": false,
+      "n_slope": true,
+      "slope_ratio_1": false,
+      "elev_p50": true,
+      "region": true,
+      "slope_mean": true,
+      "slope_ratio_2": false,
+      "elev_mean": true,
+      "elev_p5": true
+    }
+  },
+  "reevaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 2,
+    "reference_rows": 2,
+    "fields": {
+      "elev_p95": true,
+      "slope_ratio_1": false,
+      "elev_p5": true,
+      "n_slope": true,
+      "slope_ratio_2": false,
+      "elev_p50": true,
+      "slope_ratio_4": false,
+      "slope_mean": true,
+      "slope_ratio_3": false,
+      "n_elevation": true,
+      "region": true,
+      "elev_mean": true
+    }
+  }
+}

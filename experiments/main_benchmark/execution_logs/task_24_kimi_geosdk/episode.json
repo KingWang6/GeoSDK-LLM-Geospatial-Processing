@@ -1,0 +1,71 @@
+{
+  "id": "N12-sdk-r01",
+  "task_id": "N12",
+  "arm": "sdk",
+  "repetition": 1,
+  "context": "contexts/N12-sdk-r01.json",
+  "context_sha256": "d4c9eb51e686fa1447d4d039551f47c27e13ad8a507ca43c527b481d42b3108b",
+  "model_requests": 1,
+  "elapsed_s": 72.97691979999945,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.3641281999953208,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": false,
+      "rows": 728,
+      "reference_rows": 216,
+      "error": "OUTPUT_STRUCTURE",
+      "missing_fields": [],
+      "extra_fields": []
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.3641281999953208,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": false,
+      "rows": 728,
+      "reference_rows": 216,
+      "error": "OUTPUT_STRUCTURE",
+      "missing_fields": [],
+      "extra_fields": []
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 71.07800470000075,
+  "provider_reported_usage": {
+    "prompt_tokens": 10487,
+    "completion_tokens": 2141,
+    "total_tokens": 12628
+  },
+  "requests_with_usage": 1
+}

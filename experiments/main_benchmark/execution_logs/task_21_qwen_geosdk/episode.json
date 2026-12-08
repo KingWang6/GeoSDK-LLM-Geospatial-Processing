@@ -1,0 +1,85 @@
+{
+  "id": "N09-sdk-r01",
+  "task_id": "N09",
+  "arm": "sdk",
+  "repetition": 1,
+  "context": "contexts/N09-sdk-r01.json",
+  "context_sha256": "0305c95d5b8721a0c3a2e38f0b8861beae54ae60037ec7c35c9cc87ec4e85aa0",
+  "model_requests": 1,
+  "elapsed_s": 19.96629799999937,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.0252648000023328,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 12,
+      "reference_rows": 12,
+      "fields": {
+        "source_id": true,
+        "near_sport_area_m2": true,
+        "near_ratio": true,
+        "green_area_m2": true,
+        "nearest_sport_m": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.0252648000023328,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 12,
+      "reference_rows": 12,
+      "fields": {
+        "source_id": true,
+        "near_sport_area_m2": true,
+        "near_ratio": true,
+        "green_area_m2": true,
+        "nearest_sport_m": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 18.414412999991328,
+  "provider_reported_usage": {
+    "prompt_tokens": 10731,
+    "completion_tokens": 3171,
+    "total_tokens": 13902
+  },
+  "requests_with_usage": 1
+}

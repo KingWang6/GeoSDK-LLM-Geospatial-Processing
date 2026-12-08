@@ -1,0 +1,57 @@
+{
+  "id": "N04-sdk-r01",
+  "task_id": "N04",
+  "arm": "sdk",
+  "repetition": 1,
+  "context": "contexts/N04-sdk-r01.json",
+  "context_sha256": "02ca21216b0e4d3d318d77536e53af988322dd00330bf7cbd42e7d2cb22fe174",
+  "model_requests": 1,
+  "elapsed_s": 13.25958779999928,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": false,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "error": {
+      "code": "CALL_ARGUMENTS",
+      "message": "Invalid SDK call arguments",
+      "details": {
+        "method": "compare",
+        "line": 3,
+        "reason": "RasterExpr.compare() got an unexpected keyword argument 'scalar'"
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": false,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "error": {
+      "code": "CALL_ARGUMENTS",
+      "message": "Invalid SDK call arguments",
+      "details": {
+        "method": "compare",
+        "line": 3,
+        "reason": "RasterExpr.compare() got an unexpected keyword argument 'scalar'"
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 13.207893099999637,
+  "provider_reported_usage": {
+    "prompt_tokens": 10547,
+    "completion_tokens": 1941,
+    "total_tokens": 12488
+  },
+  "requests_with_usage": 1
+}

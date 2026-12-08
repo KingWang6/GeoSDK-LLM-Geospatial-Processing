@@ -1,0 +1,93 @@
+{
+  "id": "38-eager-r01",
+  "task_id": "38",
+  "arm": "eager",
+  "repetition": 1,
+  "context": "contexts/38-eager-r01.json",
+  "context_sha256": "09d9d268daccc9dff1bebe0aa211a7ce161a19d5de49e47bd11fa921559b0569",
+  "model_requests": 1,
+  "elapsed_s": 2.3456740000110585,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.1267536999948788,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": true,
+      "rows": 2,
+      "reference_rows": 2,
+      "fields": {
+        "n_elevation": true,
+        "elev_p95": true,
+        "slope_ratio_4": false,
+        "slope_ratio_3": false,
+        "n_slope": true,
+        "slope_ratio_1": false,
+        "elev_p50": true,
+        "region": true,
+        "slope_mean": true,
+        "slope_ratio_2": false,
+        "elev_mean": true,
+        "elev_p5": true
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.1267536999948788,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": true,
+      "rows": 2,
+      "reference_rows": 2,
+      "fields": {
+        "n_elevation": true,
+        "elev_p95": true,
+        "slope_ratio_4": false,
+        "slope_ratio_3": false,
+        "n_slope": true,
+        "slope_ratio_1": false,
+        "elev_p50": true,
+        "region": true,
+        "slope_mean": true,
+        "slope_ratio_2": false,
+        "elev_mean": true,
+        "elev_p5": true
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 262.138222700014,
+  "provider_reported_usage": {
+    "prompt_tokens": 13757,
+    "completion_tokens": 6694,
+    "total_tokens": 20451
+  },
+  "requests_with_usage": 1
+}

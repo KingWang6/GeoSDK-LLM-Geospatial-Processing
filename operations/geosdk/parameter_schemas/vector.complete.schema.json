@@ -1,0 +1,40 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "field": {
+      "title": "Field",
+      "type": "string"
+    },
+    "values": {
+      "items": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "integer"
+          },
+          {
+            "type": "number"
+          }
+        ]
+      },
+      "minItems": 1,
+      "title": "Values",
+      "type": "array"
+    },
+    "zero_fields": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Zero Fields",
+      "type": "array"
+    }
+  },
+  "required": [
+    "field",
+    "values"
+  ],
+  "title": "CompleteParams",
+  "type": "object"
+}

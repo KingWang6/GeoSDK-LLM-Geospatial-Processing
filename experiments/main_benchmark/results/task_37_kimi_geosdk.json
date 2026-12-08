@@ -1,0 +1,20 @@
+{
+  "task_number": "37",
+  "original_task_id": "R08",
+  "model": "kimi",
+  "arm": "sdk",
+  "episode_id": "R08-sdk-r01",
+  "primary_correct": false,
+  "raw_correct": false,
+  "failure_stage": "execution",
+  "execution_success": false,
+  "output_success": false,
+  "raw_error_code": "EXECUTION",
+  "raw_evaluation": null,
+  "result_path": null,
+  "file_sha256": {
+    "program.py": "f881b640a29f6a855f78a0bc77591db3c40c5abf57accdcca25bb4b149fe806c",
+    "graph.json": "e0c568c434e6da80222db287a9e42ad705f821be4c609cc852b68668c1ad97c4"
+  },
+  "archived_outcome_sha256": "f39608ff946adda84df8547908af05af2b9143f89a197a1d7c38442cd9b8ccc6"
+}

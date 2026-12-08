@@ -1,0 +1,35 @@
+{
+  "task_number": "47",
+  "original_task_id": "T07",
+  "model": "kimi",
+  "arm": "sdk",
+  "episode_id": "T07-sdk-r01",
+  "primary_correct": true,
+  "raw_correct": true,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 11,
+    "reference_rows": 11,
+    "fields": {
+      "landuse": true,
+      "mean_relief_m": true,
+      "source_id": true,
+      "relief_count": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/47/kimi/sdk/result.gpkg",
+  "file_sha256": {
+    "program.py": "b38ac416b7f6f5f354c404f9dd405f49610e8d07cee92674a377772128f931ab",
+    "graph.json": "1045a5a4c85898dc6f221ba5493313fa370d8f4f52bc91060280521b1c6f538f",
+    "result.gpkg": "a0cfee31a8f829bf053cf2726e3513f4dc79117cff906c20eed3f74c1992e2e8"
+  },
+  "archived_outcome_sha256": "f14ce1f1773267428b1ca050c262414afb98821f43a2ccdd06f9a16cc7f77675"
+}

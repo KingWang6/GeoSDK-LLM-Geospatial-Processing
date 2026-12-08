@@ -1,0 +1,109 @@
+{
+  "schema_version": "geosdk.graph/1",
+  "operator_set": "geosdk.ops/1",
+  "resources": [
+    {
+      "id": "metro",
+      "type": "Vector",
+      "revision": "candidate-21d858ef40e8002f",
+      "sha256": "21d858ef40e8002fd3cd2c0af1203f1a6d23a52b0722aec170ae0224ef14693b"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "metro"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n2",
+      "operator": "geo:vector.reproject:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "crs": "EPSG:32650"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n3",
+      "operator": "geo:vector.nearest:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n2"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "k": 3,
+        "id_field": "source_id",
+        "exclude_self": true,
+        "prefix": "nearest",
+        "connections": true
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n4",
+      "operator": "geo:vector.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "old": [
+          "source_id",
+          "nearest_id",
+          "nearest_distance",
+          "nearest_rank"
+        ],
+        "new": [
+          "from_id",
+          "to_id",
+          "distance_m",
+          "rank"
+        ]
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n5",
+      "operator": "geo:vector.select:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n4"
+        }
+      },
+      "params": {
+        "names": [
+          "from_id",
+          "to_id",
+          "rank",
+          "distance_m"
+        ]
+      },
+      "output_type": "Vector"
+    }
+  ],
+  "outputs": {
+    "result": {
+      "kind": "node",
+      "ref": "n5"
+    }
+  }
+}

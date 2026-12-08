@@ -1,0 +1,12 @@
+primary_metric: first_generation_correct
+raw_adapter: generic-artifact/1
+primary_geometry_policy: fixed_precision_boundary_band_v2
+geometry_policy: reproduction/protocol/geometry_reevaluation_policy_v2.json
+contract_directory: benchmark/output_contracts
+retain_original_labels: true
+statistics:
+  mcnemar: exact_two_sided_unadjusted
+  interval: percentile_task_cluster_bootstrap
+  resamples: 20000
+  seed: 20261208
+  confidence: 0.95

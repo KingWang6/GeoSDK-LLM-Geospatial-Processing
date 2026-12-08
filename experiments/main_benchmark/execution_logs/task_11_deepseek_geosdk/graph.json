@@ -1,0 +1,361 @@
+{
+  "schema_version": "geosdk.graph/1",
+  "operator_set": "geosdk.ops/1",
+  "resources": [
+    {
+      "id": "campus",
+      "type": "Vector",
+      "revision": "candidate-2c5ec3f35dca3ac2",
+      "sha256": "2c5ec3f35dca3ac2d3c6b35798e1e2a7dde56edd3a7b70381cf33647bc3f8584"
+    },
+    {
+      "id": "sports",
+      "type": "Vector",
+      "revision": "candidate-a8f9bac45c336382",
+      "sha256": "a8f9bac45c3363820b3460855340aa0dee1ae3e0a7a24e5e2dde08173b8112b9"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "campus"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n3",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "sports"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n2",
+      "operator": "geo:vector.reproject:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "crs": "EPSG:32650"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n4",
+      "operator": "geo:vector.reproject:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "crs": "EPSG:32650"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n5",
+      "operator": "geo:vector.dissolve:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "by": []
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n7",
+      "operator": "geo:vector.buffer:v2",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n4"
+        }
+      },
+      "params": {
+        "distance": 150.0
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n6",
+      "operator": "geo:vector.measure:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n5"
+        }
+      },
+      "params": {
+        "field": "campus_m2",
+        "metric": "area"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n8",
+      "operator": "geo:vector.dissolve:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n7"
+        }
+      },
+      "params": {
+        "by": []
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n9",
+      "operator": "geo:vector.clip:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n8"
+        },
+        "zones": {
+          "kind": "node",
+          "ref": "n5"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n10",
+      "operator": "geo:vector.measure:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n9"
+        }
+      },
+      "params": {
+        "field": "covered_m2",
+        "metric": "area"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n13",
+      "operator": "geo:vector.difference:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n5"
+        },
+        "zones": {
+          "kind": "node",
+          "ref": "n9"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n11",
+      "operator": "geo:vector.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n10"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n6"
+        }
+      },
+      "params": {
+        "on": [],
+        "fields": [
+          "campus_m2"
+        ]
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n14",
+      "operator": "geo:vector.explode:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n13"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n12",
+      "operator": "geo:vector.calculate:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n11"
+        }
+      },
+      "params": {
+        "field": "covered_ratio",
+        "operation": "divide",
+        "left": "covered_m2",
+        "right": "campus_m2"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n15",
+      "operator": "geo:vector.dissolve:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n14"
+        }
+      },
+      "params": {
+        "by": []
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n18",
+      "operator": "geo:vector.sort_geometry:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n14"
+        }
+      },
+      "params": {},
+      "output_type": "Vector"
+    },
+    {
+      "id": "n16",
+      "operator": "geo:vector.measure:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n15"
+        }
+      },
+      "params": {
+        "field": "uncovered_total_m2",
+        "metric": "area"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n19",
+      "operator": "geo:vector.row_id:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n18"
+        }
+      },
+      "params": {
+        "field": "patch_id",
+        "start": 1
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n17",
+      "operator": "geo:vector.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n12"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n16"
+        }
+      },
+      "params": {
+        "on": [],
+        "fields": [
+          "uncovered_total_m2"
+        ]
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n20",
+      "operator": "geo:vector.measure:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n19"
+        }
+      },
+      "params": {
+        "field": "patch_m2",
+        "metric": "area"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n21",
+      "operator": "geo:vector.join:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n20"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n17"
+        }
+      },
+      "params": {
+        "on": [],
+        "fields": [
+          "uncovered_total_m2",
+          "campus_m2",
+          "covered_ratio"
+        ]
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n22",
+      "operator": "geo:vector.select:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n21"
+        }
+      },
+      "params": {
+        "names": [
+          "patch_id",
+          "patch_m2",
+          "uncovered_total_m2",
+          "campus_m2",
+          "covered_ratio"
+        ]
+      },
+      "output_type": "Vector"
+    }
+  ],
+  "outputs": {
+    "result": {
+      "kind": "node",
+      "ref": "n22"
+    }
+  }
+}

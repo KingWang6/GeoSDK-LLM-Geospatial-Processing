@@ -1,0 +1,83 @@
+{
+  "id": "J06-sdk-r01",
+  "task_id": "J06",
+  "arm": "sdk",
+  "repetition": 1,
+  "context": "contexts/J06-sdk-r01.json",
+  "context_sha256": "8cd2fd742a2e88e0afa2c121b4fc89f954419fac00e8e7bb527c6de768768304",
+  "model_requests": 1,
+  "elapsed_s": 12.076465299998745,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.9672611000005418,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 87,
+      "reference_rows": 87,
+      "fields": {
+        "from_id": true,
+        "rank": true,
+        "distance_m": true,
+        "to_id": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.9672611000005418,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 87,
+      "reference_rows": 87,
+      "fields": {
+        "from_id": true,
+        "rank": true,
+        "distance_m": true,
+        "to_id": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 9.310777799999414,
+  "provider_reported_usage": {
+    "prompt_tokens": 10170,
+    "completion_tokens": 1314,
+    "total_tokens": 11484
+  },
+  "requests_with_usage": 1
+}

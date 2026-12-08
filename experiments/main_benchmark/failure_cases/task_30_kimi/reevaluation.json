@@ -1,0 +1,242 @@
+{
+  "task_id": "30",
+  "historical_task_id": "N18",
+  "model": "kimi",
+  "episode_id": "N18-sdk-r01",
+  "failure_stage": "analytical_result",
+  "execution_success": true,
+  "output_success": true,
+  "failure_reasons": [
+    "程序第 29–31 行构造 0/1 分类栅格，使用 pair_valid 只掩膜无效配对像元，非本类别的 0 仍是有效值。第 39–41 行的 count 统计所有有效像元（含 0），三个分类计数在全部 4 个网格中都等于 n_pair。",
+    "四个网格的 n_pair 均正确。原始评分中的微小几何差在固定精度复评中通过，最终失败来自三个分类计数字段。"
+  ],
+  "mismatching_rows_by_field": {
+    "n_pair": 0,
+    "n_decrease": 4,
+    "n_stable": 4,
+    "n_increase": 4
+  },
+  "failing_geometry_keys": [],
+  "row_comparison": [
+    {
+      "key": {
+        "grid_id": 1
+      },
+      "fields": {
+        "n_pair": {
+          "reference": 257920,
+          "actual": 257920,
+          "actual_minus_reference": 0
+        },
+        "n_decrease": {
+          "reference": 5895,
+          "actual": 257920,
+          "actual_minus_reference": 252025
+        },
+        "n_stable": {
+          "reference": 245303,
+          "actual": 257920,
+          "actual_minus_reference": 12617
+        },
+        "n_increase": {
+          "reference": 6722,
+          "actual": 257920,
+          "actual_minus_reference": 251198
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.004081000000062831,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "grid_id": 2
+      },
+      "fields": {
+        "n_pair": {
+          "reference": 257376,
+          "actual": 257376,
+          "actual_minus_reference": 0
+        },
+        "n_decrease": {
+          "reference": 18197,
+          "actual": 257376,
+          "actual_minus_reference": 239179
+        },
+        "n_stable": {
+          "reference": 231017,
+          "actual": 257376,
+          "actual_minus_reference": 26359
+        },
+        "n_increase": {
+          "reference": 8162,
+          "actual": 257376,
+          "actual_minus_reference": 249214
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.004081000000062831,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "grid_id": 3
+      },
+      "fields": {
+        "n_pair": {
+          "reference": 258816,
+          "actual": 258816,
+          "actual_minus_reference": 0
+        },
+        "n_decrease": {
+          "reference": 6651,
+          "actual": 258816,
+          "actual_minus_reference": 252165
+        },
+        "n_stable": {
+          "reference": 245422,
+          "actual": 258816,
+          "actual_minus_reference": 13394
+        },
+        "n_increase": {
+          "reference": 6743,
+          "actual": 258816,
+          "actual_minus_reference": 252073
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.004081000000062831,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "grid_id": 4
+      },
+      "fields": {
+        "n_pair": {
+          "reference": 254448,
+          "actual": 254448,
+          "actual_minus_reference": 0
+        },
+        "n_decrease": {
+          "reference": 29337,
+          "actual": 254448,
+          "actual_minus_reference": 225111
+        },
+        "n_stable": {
+          "reference": 216381,
+          "actual": 254448,
+          "actual_minus_reference": 38067
+        },
+        "n_increase": {
+          "reference": 8730,
+          "actual": 254448,
+          "actual_minus_reference": 245718
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.004081000000062831,
+        "passed": true
+      }
+    }
+  ],
+  "original_reevaluation_record": {
+    "episode_id": "N18-sdk-r01",
+    "task_id": "N18",
+    "arm": "sdk",
+    "repetition": 1,
+    "raw_correct": false,
+    "reevaluated_correct": false,
+    "changed": false,
+    "infrastructure_error": false,
+    "original_evaluation": {
+      "passed": false,
+      "structure_equal": true,
+      "rows": 4,
+      "reference_rows": 4,
+      "fields": {
+        "n_increase": false,
+        "grid_id": true,
+        "n_pair": true,
+        "n_decrease": false,
+        "n_stable": false
+      },
+      "geometry_equal": false,
+      "max_geometry_distance": 2.0954757928848267e-09,
+      "max_geometry_difference_area": 8.015194907784462e-06
+    },
+    "reevaluation": {
+      "passed": false,
+      "structure_equal": true,
+      "rows": 4,
+      "reference_rows": 4,
+      "fields": {
+        "n_pair": true,
+        "n_decrease": false,
+        "n_increase": false,
+        "n_stable": false,
+        "grid_id": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 2.0954757928848267e-09,
+      "max_geometry_difference_area": 8.015194907784462e-06,
+      "raw_geometry_equal": false,
+      "geometry_correction": "fixed_precision_boundary_band_v2",
+      "coordinate_distance_limit_unchanged": 1e-07,
+      "comparison_precision": 1e-08,
+      "normalization": "Both valid geometries normalized in memory; files and attributes unchanged",
+      "geometry_pairs": [
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.004081000000062831,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.004081000000062831,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.004081000000062831,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.004081000000062831,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "original_reevaluation_path": "trash/2026-12-05-project-cleanup/original/runtime/experiment-new20-kimi-r1-v1-reeval-v1/details.json",
+  "copied_files": {
+    "program.py": {
+      "sha256": "7ead4f2bf4a08c2fa82660857286dafb1cf15b203297799514eb2306a13ab323",
+      "original_path": "trash/2026-12-05-project-cleanup/original/runtime/experiment-new20-kimi-r1-v1/episodes/N18-sdk-r01/attempt-00/request/program.py"
+    },
+    "reference.gpkg": {
+      "sha256": "647ffa572f8ca4876af5296635d4f3f958dd7340716973e25fc460c77379a8b7",
+      "original_path": "trash/2026-12-05-project-cleanup/original/runtime/experiment-bundle-new20-v1/private/N18/result.gpkg"
+    },
+    "actual.gpkg": {
+      "sha256": "bbf978eaba10e887a2e98ca3c2c8cf1f0b705628e945609a82b11aa389ce74cc",
+      "original_path": "trash/2026-12-05-project-cleanup/original/runtime/experiment-new20-kimi-r1-v1/episodes/N18-sdk-r01/attempt-00/outputs/result.gpkg"
+    }
+  }
+}

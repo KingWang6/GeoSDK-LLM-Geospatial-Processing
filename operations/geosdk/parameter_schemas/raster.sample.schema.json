@@ -1,0 +1,19 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "band": {
+      "title": "Band",
+      "type": "string"
+    },
+    "field": {
+      "default": "value",
+      "title": "Field",
+      "type": "string"
+    }
+  },
+  "required": [
+    "band"
+  ],
+  "title": "SampleParams",
+  "type": "object"
+}

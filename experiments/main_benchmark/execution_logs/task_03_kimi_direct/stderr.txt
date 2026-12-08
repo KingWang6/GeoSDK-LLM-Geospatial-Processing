@@ -1,0 +1,72 @@
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:21: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  district_union = district_32650.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py:32: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  others_union = others.unary_union
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py", line 47, in <module>
+    main()
+  File "<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J03-python-r01\attempt-00\request\program.py", line 43, in main
+    result.to_file("outputs/result.gpkg", driver="GPKG", crs="EPSG:32650")
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\geopandas\geodataframe.py", line 1674, in to_file
+    _to_file(self, filename, driver, schema, index, **kwargs)
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\geopandas\io\file.py", line 737, in _to_file
+    _to_file_pyogrio(df, filename, driver, schema, crs, mode, metadata, **kwargs)
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\geopandas\io\file.py", line 793, in _to_file_pyogrio
+    raise ValueError("Passing 'crs' is not supported with the 'pyogrio' engine.")
+ValueError: Passing 'crs' is not supported with the 'pyogrio' engine.

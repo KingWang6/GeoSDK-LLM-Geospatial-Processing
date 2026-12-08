@@ -1,0 +1,24 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": null,
+  "execution_success": false,
+  "output_success": false,
+  "correct": false,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 1,
+    "timed_out": false,
+    "elapsed_s": 0.9173834000102943,
+    "infrastructure_error": false,
+    "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-extra10-kimi-r1-v1\\episodes\\T06-python-r01\\attempt-00\\request\\program.py\", line 82, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-extra10-kimi-r1-v1\\episodes\\T06-python-r01\\attempt-00\\request\\program.py\", line 48, in main\r\n    features.geometry_mask(\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\rasterio\\env.py\", line 414, in wrapper\r\n    return f(*args, **kwds)\r\n           ^^^^^^^^^^^^^^^^\r\nTypeError: geometry_mask() got an unexpected keyword argument 'out'\r\n"
+  },
+  "error": {
+    "code": "EXECUTION",
+    "message": "Program execution failed",
+    "details": {
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-extra10-kimi-r1-v1\\episodes\\T06-python-r01\\attempt-00\\request\\program.py\", line 82, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-extra10-kimi-r1-v1\\episodes\\T06-python-r01\\attempt-00\\request\\program.py\", line 48, in main\r\n    features.geometry_mask(\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\rasterio\\env.py\", line 414, in wrapper\r\n    return f(*args, **kwds)\r\n           ^^^^^^^^^^^^^^^^\r\nTypeError: geometry_mask() got an unexpected keyword argument 'out'\r\n"
+    }
+  }
+}

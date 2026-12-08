@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-extra10-qwen-r1-v1\episodes\T04-python-r01\attempt-00\request\program.py", line 43, in <module>
+    result.to_file("outputs/result.gpkg", driver="GPKG", layer="result")
+    ^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\core\generic.py", line 6434, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'to_file'. Did you mean: 'to_pickle'?

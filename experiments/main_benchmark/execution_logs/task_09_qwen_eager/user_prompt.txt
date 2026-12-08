@@ -1,0 +1,31 @@
+输入标识：campus、green、water、bare、sports。
+
+在校园边界内，分别计算绿地、水体、裸地和运动设施面的去重覆盖面积及其占校园面积的比例，并输出四类面并集以外的剩余区域。每类输出一条可含多个部分的面记录，剩余区作为第五类；各类之间允许重叠，不把四类面积直接相加作为总覆盖面积。所有面积在 EPSG:32650 下计算。
+
+
+输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。
+
+稳定编号与类别约定：category=green/water/bare/sports/remaining。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "category",
+    "area_m2",
+    "campus_ratio"
+  ],
+  "key_fields": [
+    "category"
+  ],
+  "crs": "EPSG:32650",
+  "exact_fields": [],
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+  "layer_policy": "one GeoPackage layer; layer name unrestricted"
+}

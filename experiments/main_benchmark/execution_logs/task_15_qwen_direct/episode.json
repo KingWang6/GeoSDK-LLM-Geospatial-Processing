@@ -1,0 +1,67 @@
+{
+  "id": "N03-python-r01",
+  "task_id": "N03",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/N03-python-r01.json",
+  "context_sha256": "34dcb9292bfab9583ca7c7bff24a89859b3ae77d1890fd29f16f2e962490586b",
+  "model_requests": 1,
+  "elapsed_s": 24.099174699993455,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 0.4767837999970652,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-new20-qwen_local-r1-v1\\episodes\\N03-python-r01\\attempt-00\\request\\program.py\", line 4, in <module>\r\n    from scipy import ndimage\r\nModuleNotFoundError: No module named 'scipy'\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-new20-qwen_local-r1-v1\\episodes\\N03-python-r01\\attempt-00\\request\\program.py\", line 4, in <module>\r\n    from scipy import ndimage\r\nModuleNotFoundError: No module named 'scipy'\r\n"
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 0.4767837999970652,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-new20-qwen_local-r1-v1\\episodes\\N03-python-r01\\attempt-00\\request\\program.py\", line 4, in <module>\r\n    from scipy import ndimage\r\nModuleNotFoundError: No module named 'scipy'\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-new20-qwen_local-r1-v1\\episodes\\N03-python-r01\\attempt-00\\request\\program.py\", line 4, in <module>\r\n    from scipy import ndimage\r\nModuleNotFoundError: No module named 'scipy'\r\n"
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 21.3808921000018,
+  "provider_reported_usage": {
+    "prompt_tokens": 9931,
+    "completion_tokens": 3822,
+    "total_tokens": 13753
+  },
+  "requests_with_usage": 1
+}

@@ -1,0 +1,7 @@
+```python
+districts = geo.vector("districts")
+offices = geo.vector("offices")
+counted = districts.spatial_count(offices, field="office_count")
+measured = counted.measure("area_m2", "area")
+result = measured.select_properties("source_id", "area_m2", "office_count")
+```

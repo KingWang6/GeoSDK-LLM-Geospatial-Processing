@@ -1,0 +1,32 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": null,
+  "execution_success": true,
+  "output_success": true,
+  "correct": false,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 1.3575178000028245,
+    "infrastructure_error": false,
+    "diagnostic": ""
+  },
+  "evaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 11,
+    "reference_rows": 11,
+    "fields": {
+      "cell_count": true,
+      "landuse": true,
+      "source_id": false,
+      "mean_elevation": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  }
+}

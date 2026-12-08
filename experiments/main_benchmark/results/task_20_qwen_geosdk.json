@@ -1,0 +1,36 @@
+{
+  "task_number": "20",
+  "original_task_id": "N08",
+  "model": "qwen",
+  "arm": "sdk",
+  "episode_id": "N08-sdk-r01",
+  "primary_correct": true,
+  "raw_correct": true,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 1157,
+    "reference_rows": 1157,
+    "fields": {
+      "source_id": true,
+      "sport_id": true,
+      "distance_m": true,
+      "chainage_m": true,
+      "part_id": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/20/qwen/sdk/result.gpkg",
+  "file_sha256": {
+    "program.py": "43a6022c716b8b20d22d5ef80a7f8a3184dd5ba2381e5a0a15305a9c095bebc2",
+    "graph.json": "1d0be77fa361afc44a6890737a6f9cb73cc328dd634908016613618cb1411d78",
+    "result.gpkg": "363f5864e8cdf850ef5f132093fd03bd671731391110f2ab05ca4d1f28e788fc"
+  },
+  "archived_outcome_sha256": "cf48b24c5288b5ea628f0542559a2850db4cf20335a87848f4389e9de9b6deeb"
+}

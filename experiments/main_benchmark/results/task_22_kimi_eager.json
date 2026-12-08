@@ -1,0 +1,40 @@
+{
+  "episode_id": "22-eager-r01",
+  "task_id": "22",
+  "arm": "eager",
+  "repetition": 1,
+  "raw_correct": false,
+  "reevaluated_correct": false,
+  "changed": false,
+  "infrastructure_error": false,
+  "original_evaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 154,
+    "reference_rows": 154,
+    "fields": {
+      "source_id": true,
+      "near_sport_length_m": true,
+      "near_ratio": true,
+      "inside_length_m": true
+    },
+    "geometry_equal": false,
+    "max_geometry_distance": 320.1684241747817,
+    "max_geometry_difference_area": 0.0
+  },
+  "reevaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 154,
+    "reference_rows": 154,
+    "fields": {
+      "inside_length_m": true,
+      "near_ratio": true,
+      "source_id": true,
+      "near_sport_length_m": true
+    },
+    "geometry_equal": false,
+    "max_geometry_distance": 320.1684241747817,
+    "max_geometry_difference_area": 0.0
+  }
+}

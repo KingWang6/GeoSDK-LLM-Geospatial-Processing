@@ -1,0 +1,30 @@
+{
+  "schema_version": "geosdk.catalog/1",
+  "resources": [
+    {
+      "id": "tutorial_dem",
+      "type": "Raster",
+      "revision": "source-d15ed1fb65e710ec",
+      "path": "inputs/resource_000.tif",
+      "title": "tutorial_dem",
+      "sha256": "d15ed1fb65e710ec81370e471dddcd91e239de4606b39b4e1f009e60520353d4",
+      "raster": {
+        "bands": [
+          "Elevation"
+        ],
+        "crs": "EPSG:32649",
+        "width": 220,
+        "height": 198,
+        "transform": [
+          85.68859503325416,
+          0.0,
+          206525.17193603516,
+          0.0,
+          -85.68859503325416,
+          3913676.137776057
+        ]
+      },
+      "vector": null
+    }
+  ]
+}

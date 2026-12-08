@@ -1,0 +1,32 @@
+输入标识：reach15、reach30、reach45。
+
+分别融合 15、30、45 分钟标签下的公交+地铁面集。按 15→30→45 的顺序，为各标签输出原融合几何、其总面积、相对于所有更早面集并集的新增面积，以及前一标签面集中本标签不再覆盖的面积。第一项的新增面积等于自身面积、退出面积为 0。采用 EPSG:32650，不假定三个原始集合严格嵌套。
+
+
+输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "minutes",
+    "area_m2",
+    "new_vs_earlier_m2",
+    "lost_vs_previous_m2"
+  ],
+  "key_fields": [
+    "minutes"
+  ],
+  "crs": "EPSG:32650",
+  "exact_fields": [
+    "minutes"
+  ],
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+  "layer_policy": "one GeoPackage layer; layer name unrestricted"
+}

@@ -1,0 +1,19 @@
+{
+  "task_number": "46",
+  "original_task_id": "T06",
+  "model": "kimi",
+  "arm": "python",
+  "episode_id": "T06-python-r01",
+  "primary_correct": false,
+  "raw_correct": false,
+  "failure_stage": "execution",
+  "execution_success": false,
+  "output_success": false,
+  "raw_error_code": "EXECUTION",
+  "raw_evaluation": null,
+  "result_path": null,
+  "file_sha256": {
+    "program.py": "6fd0d658cec4ed9c2673312adfcc92d797428e68067aa6b90d2a2cba4a512834"
+  },
+  "archived_outcome_sha256": "1fe7061edd72bda1eb6ed8bc5507abef4688f7ae712206dc07718c93dc80a60b"
+}

@@ -1,0 +1,2 @@
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\R10-python-r01\attempt-00\request\program.py:71: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  aoi_union = aoi_utm.geometry.unary_union

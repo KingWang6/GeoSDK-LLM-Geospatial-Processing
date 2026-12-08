@@ -1,0 +1,57 @@
+{
+  "task_id": "50",
+  "original_task_id": "T10",
+  "category": "Raster",
+  "task_description": "50｜高海拔与低海拔像元分区面\r\n\r\n输入资源：tutorial_dem。输入已统一到公开资源目录中的投影坐标系。高程≥1100米编码1，其余有效像元编码0；按四邻域将每类合并为一个多部件面，统计各类像元数及面积；NoData不参与。\r\n距离、长度、面积均按EPSG:32649投影平面单位计算。仅输出契约指定字段，不输出额外字段。交付单个GeoPackage图层或GeoTIFF，保持输入几何/栅格网格；不使用源目录已有Result/result作为答案。\r\n\r\n输出契约：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"elevation_class\",\r\n    \"pixel_count\",\r\n    \"area_m2\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"elevation_class\"\r\n  ],\r\n  \"exact_fields\": [\r\n    \"elevation_class\",\r\n    \"pixel_count\"\r\n  ],\r\n  \"crs\": \"EPSG:32649\",\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-05,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"layer_policy\": \"one GeoPackage layer\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "tutorial_dem",
+      "type": "Raster",
+      "revision": "source-d15ed1fb65e710ec",
+      "path": "inputs/resource_000.tif",
+      "title": "tutorial_dem",
+      "sha256": "d15ed1fb65e710ec81370e471dddcd91e239de4606b39b4e1f009e60520353d4",
+      "raster": {
+        "bands": [
+          "Elevation"
+        ],
+        "crs": "EPSG:32649",
+        "width": 220,
+        "height": 198,
+        "transform": [
+          85.68859503325416,
+          0.0,
+          206525.17193603516,
+          0.0,
+          -85.68859503325416,
+          3913676.137776057
+        ]
+      },
+      "vector": null
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "elevation_class",
+      "pixel_count",
+      "area_m2"
+    ],
+    "key_fields": [
+      "elevation_class"
+    ],
+    "exact_fields": [
+      "elevation_class",
+      "pixel_count"
+    ],
+    "crs": "EPSG:32649",
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-05,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "layer_policy": "one GeoPackage layer"
+  },
+  "reference_path": "private/50/result.gpkg"
+}

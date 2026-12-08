@@ -1,0 +1,77 @@
+{
+  "schema_version": "geosdk.catalog/1",
+  "resources": [
+    {
+      "id": "reach15",
+      "type": "Vector",
+      "revision": "candidate-964513d6257c9576",
+      "path": "inputs/resource_000.gpkg",
+      "title": "reach15",
+      "sha256": "964513d6257c9576d30bb32965b12f677c1d064e6c1884d5614f6cc1a8d7ba30",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "reach30",
+      "type": "Vector",
+      "revision": "candidate-d059a860076d024b",
+      "path": "inputs/resource_001.gpkg",
+      "title": "reach30",
+      "sha256": "d059a860076d024bf503ab6090cfb8ee897b253da8c0f85f4bbf15c9e18f431e",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "reach45",
+      "type": "Vector",
+      "revision": "candidate-e8872d2266b278b9",
+      "path": "inputs/resource_002.gpkg",
+      "title": "reach45",
+      "sha256": "e8872d2266b278b9489cafa9827ee26da52782ffca8fce51a7f9790faa85cc26",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "bus_routes",
+      "type": "Vector",
+      "revision": "candidate-25d276eca71cb7de",
+      "path": "inputs/resource_003.gpkg",
+      "title": "bus_routes",
+      "sha256": "25d276eca71cb7de4346e7aa26f68c7165a1220e25fe59664342467754ce81ee",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "LineString"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ]
+}

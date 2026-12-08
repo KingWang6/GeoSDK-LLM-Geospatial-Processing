@@ -1,0 +1,33 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": true,
+  "execution_success": true,
+  "output_success": true,
+  "correct": true,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 1.5231550999742467,
+    "infrastructure_error": false,
+    "diagnostic": ""
+  },
+  "evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 5591,
+    "reference_rows": 5591,
+    "fields": {
+      "delta_relief_7_m": true,
+      "part_id": true,
+      "source_id": true,
+      "chainage_m": true,
+      "relief_7_m": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 4.799926683327254e-10,
+    "max_geometry_difference_area": 0.0
+  }
+}

@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\shapely\_enum.py", line 16, in get_value
+    return cls[item].value
+           ~~~^^^^^^
+  File "<USER_HOME>\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\enum.py", line 813, in __getitem__
+    return cls._member_map_[name]
+           ~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'nearest'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J02-python-r01\attempt-00\request\program.py", line 104, in <module>
+    main()
+  File "<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\J02-python-r01\attempt-00\request\program.py", line 61, in main
+    nearest_idx_arr = tree.query(pt, predicate="nearest")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\shapely\strtree.py", line 264, in query
+    predicate = BinaryPredicate.get_value(predicate)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\shapely\_enum.py", line 19, in get_value
+    raise ValueError(
+ValueError: 'nearest' is not a valid option, must be one of 'covered_by', 'crosses', 'covers', 'overlaps', 'contains_properly', 'within', 'touches', 'contains', 'intersects'

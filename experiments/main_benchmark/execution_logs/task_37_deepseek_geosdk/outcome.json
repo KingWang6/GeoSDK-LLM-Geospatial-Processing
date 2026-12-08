@@ -1,0 +1,36 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": true,
+  "execution_success": true,
+  "output_success": true,
+  "correct": true,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 1.134724899999128,
+    "infrastructure_error": false,
+    "diagnostic": ""
+  },
+  "evaluation": {
+    "passed": true,
+    "results": {
+      "jiangning": {
+        "passed": true,
+        "grid_and_bands_equal": true,
+        "mask_equal": true,
+        "values_equal": true,
+        "max_abs_error": 0.0
+      },
+      "huangshan": {
+        "passed": true,
+        "grid_and_bands_equal": true,
+        "mask_equal": true,
+        "values_equal": true,
+        "max_abs_error": 0.0
+      }
+    }
+  }
+}

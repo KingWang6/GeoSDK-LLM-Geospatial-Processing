@@ -1,0 +1,33 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "field": {
+      "title": "Field",
+      "type": "string"
+    },
+    "output": {
+      "title": "Output",
+      "type": "string"
+    },
+    "by": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "By",
+      "type": "array"
+    },
+    "order": {
+      "title": "Order",
+      "type": "string"
+    }
+  },
+  "required": [
+    "field",
+    "output",
+    "by",
+    "order"
+  ],
+  "title": "LagParams",
+  "type": "object"
+}

@@ -1,0 +1,45 @@
+{
+  "task_id": "29",
+  "original_task_id": "N17",
+  "category": "Raster",
+  "task_description": "输入标识：dsm_hs。\r\n\r\n输入：`dsm_hs`。用完整7×7窗口求DSM最大值减最小值；有效起伏<100米编码1、100–<200编码2、≥200编码3。输出与DSM同网格单波段GeoTIFF，波段名`relief_class_7`；最外三圈及窗口含NoData的位置无效。\r\n\r\n公开计算口径（两组相同）：\r\n影像是prepared反射率，B3/B4/B8；NDVI=(B8−B4)/(B8+B4)，NDWI=(B3−B8)/(B3+B8)。输入无效或分母绝对值≤1e−6时指数无效。两期比较只在所需指数均有效且mask_pair=1的像元上进行；差值为11月减5月。掩膜0是有效标记值，不是NoData。\r\n距离、长度和面积使用EPSG:32650。10米像元面积100平方米，30米像元面积900平方米；仅按几何内像元中心统计。source_id为原始零起始行号。空统计计数为0，未定义均值或差值为null。\r\n斑块题使用四邻域，保留孔洞；先排除小斑块，再按最北、最西首个像元排序，patch_id自1开始，不输出背景。\r\n沿线采样题保留原始线坐标方向、重走和自交；只有离开采样区域后再次进入才拆部件。每部件包含起终点，末端不足间距仍加终点且不重复。部件按有向端点、原部件及原链距排序，part_id自0开始，chainage_m在各部件重置；第一点或相邻值无效时相邻差为null。\r\n输出仅保留规定字段、CRS和几何/栅格网格；交付为单图层GeoPackage或指定GeoTIFF。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"Raster\",\r\n  \"container\": \"GeoTIFF\",\r\n  \"crs\": \"EPSG:32650\",\r\n  \"bands\": [\r\n    \"relief_class_7\"\r\n  ],\r\n  \"grid\": \"dsm_hs\",\r\n  \"numeric_atol\": 0,\r\n  \"numeric_rtol\": 0\r\n}\r\n",
+  "resources": [
+    {
+      "id": "dsm_hs",
+      "type": "Raster",
+      "revision": "candidate-fc2b0b11fc11a45e",
+      "path": "inputs/resource_000.tif",
+      "title": "dsm_hs",
+      "sha256": "fc2b0b11fc11a45e1d984b06d94cfe1a408b2ed8a88a9aa472e919dfab18bc72",
+      "raster": {
+        "bands": [
+          "Elevation"
+        ],
+        "crs": "EPSG:32650",
+        "width": 340,
+        "height": 340,
+        "transform": [
+          30.0,
+          0.0,
+          607560.0,
+          0.0,
+          -30.0,
+          3337800.0
+        ]
+      },
+      "vector": null
+    }
+  ],
+  "output_contract": {
+    "type": "Raster",
+    "container": "GeoTIFF",
+    "crs": "EPSG:32650",
+    "bands": [
+      "relief_class_7"
+    ],
+    "grid": "dsm_hs",
+    "numeric_atol": 0,
+    "numeric_rtol": 0
+  },
+  "reference_path": "private/29/result.tif"
+}

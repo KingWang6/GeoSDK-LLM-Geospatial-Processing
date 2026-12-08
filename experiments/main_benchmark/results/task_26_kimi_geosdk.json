@@ -1,0 +1,35 @@
+{
+  "task_number": "26",
+  "original_task_id": "N14",
+  "model": "kimi",
+  "arm": "sdk",
+  "episode_id": "N14-sdk-r01",
+  "primary_correct": true,
+  "raw_correct": true,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 4,
+    "reference_rows": 4,
+    "fields": {
+      "green_area_m2": true,
+      "grid_id": true,
+      "sport_area_m2": true,
+      "campus_area_m2": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/26/kimi/sdk/result.gpkg",
+  "file_sha256": {
+    "program.py": "40650870f5916748ad6685fe85a7c5bc84081166c77b77eb1c44907a0ac6ffad",
+    "graph.json": "ae35df4ffe1b5fe524c846dc000ac99feedf39c9ee5c38153cd86c6c3170ec03",
+    "result.gpkg": "7931b684635a50d1d339ec54a08a89140fdf10575b47f73627e6c470dc36a7ac"
+  },
+  "archived_outcome_sha256": "3dda4ea1f1650c4389dbccaf8d368caa08e8a51294ba6ff9f238619e395697f7"
+}

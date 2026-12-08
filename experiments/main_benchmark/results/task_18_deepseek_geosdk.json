@@ -1,0 +1,20 @@
+{
+  "task_number": "18",
+  "original_task_id": "N06",
+  "model": "deepseek",
+  "arm": "sdk",
+  "episode_id": "N06-sdk-r01",
+  "primary_correct": false,
+  "raw_correct": false,
+  "failure_stage": "execution",
+  "execution_success": false,
+  "output_success": false,
+  "raw_error_code": "EXECUTION",
+  "raw_evaluation": null,
+  "result_path": null,
+  "file_sha256": {
+    "program.py": "fb715bf088a2b6fc512eded7127f0d26d1829cf038ec69917432920f0565de0e",
+    "graph.json": "682a1d5e3ee501105ad71ef416a0dc59d7718caa51b25bf4fdf36a0243847b22"
+  },
+  "archived_outcome_sha256": "638beb56e1341ae6a47d242e906fda977b27452577d87fb496ea556b7670f414"
+}

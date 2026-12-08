@@ -1,0 +1,31 @@
+输入标识：district、metro、bus_stops。
+
+在江宁边界内，以公交点 300 米、地铁点 800 米的平面缓冲定义两类邻近范围。输出仅公交、仅地铁、二者重叠、二者皆无四类互斥区域，分别计算面积及占区界面积比例。采用 EPSG:32650，先消除同类缓冲间的重复覆盖；每类保留一条可含多部分的记录，空类别保留零面积。
+
+
+输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。
+
+稳定编号与类别约定：category=bus_only/metro_only/both/neither。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "category",
+    "area_m2",
+    "district_ratio"
+  ],
+  "key_fields": [
+    "category"
+  ],
+  "crs": "EPSG:32650",
+  "exact_fields": [],
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+  "layer_policy": "one GeoPackage layer; layer name unrestricted"
+}

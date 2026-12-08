@@ -1,0 +1,18 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "predicate": {
+      "default": "intersects",
+      "enum": [
+        "intersects",
+        "covered_by",
+        "within",
+        "disjoint"
+      ],
+      "title": "Predicate",
+      "type": "string"
+    }
+  },
+  "title": "SpatialFilterParams",
+  "type": "object"
+}

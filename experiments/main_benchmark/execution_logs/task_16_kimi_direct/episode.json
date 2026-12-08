@@ -1,0 +1,83 @@
+{
+  "id": "N04-python-r01",
+  "task_id": "N04",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/N04-python-r01.json",
+  "context_sha256": "749e3db19e324c0afcdf61764002a290163e84b88def37a5df094db0cef0f14c",
+  "model_requests": 1,
+  "elapsed_s": 316.089644599997,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 7.969960899994476,
+      "infrastructure_error": false,
+      "diagnostic": "<PROJECT_ROOT>\\runtime\\experiment-new20-kimi-r1-v1\\episodes\\N04-python-r01\\attempt-00\\request\\program.py:170: RuntimeWarning: invalid value encountered in divide\r\n  mean_slope = sum_slope / cnt_slope\r\n"
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 30,
+      "reference_rows": 30,
+      "fields": {
+        "pixel_count": true,
+        "mean_slope_deg": true,
+        "patch_id": true,
+        "area_m2": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 7.969960899994476,
+      "infrastructure_error": false,
+      "diagnostic": "<PROJECT_ROOT>\\runtime\\experiment-new20-kimi-r1-v1\\episodes\\N04-python-r01\\attempt-00\\request\\program.py:170: RuntimeWarning: invalid value encountered in divide\r\n  mean_slope = sum_slope / cnt_slope\r\n"
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 30,
+      "reference_rows": 30,
+      "fields": {
+        "pixel_count": true,
+        "mean_slope_deg": true,
+        "patch_id": true,
+        "area_m2": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 306.06148170000233,
+  "provider_reported_usage": {
+    "prompt_tokens": 9368,
+    "completion_tokens": 9222,
+    "total_tokens": 18590
+  },
+  "requests_with_usage": 1
+}

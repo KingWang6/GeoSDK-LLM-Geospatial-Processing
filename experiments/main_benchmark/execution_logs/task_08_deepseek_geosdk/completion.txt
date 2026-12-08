@@ -1,0 +1,25 @@
+reach15 = geo.vector("reach15").reproject("EPSG:32650").dissolve().set_property("minutes", 15)
+reach30 = geo.vector("reach30").reproject("EPSG:32650").dissolve().set_property("minutes", 30)
+reach45 = geo.vector("reach45").reproject("EPSG:32650").dissolve().set_property("minutes", 45)
+bus = geo.vector("bus_stops").reproject("EPSG:32650")
+prior45 = reach15.concat(reach30).dissolve()
+
+label15 = reach15.spatial_count(bus, field="bus_records")
+label15 = label15.spatial_count(bus, field="bus_unique_xy", unique_by="xy_id")
+label15 = label15.calculate("new_unique_xy", "subtract", "bus_unique_xy", 0)
+
+label30 = reach30.spatial_count(bus, field="bus_records")
+label30 = label30.spatial_count(bus, field="bus_unique_xy", unique_by="xy_id")
+label30_overlap = label30.clip(reach15)
+label30_overlap = label30_overlap.spatial_count(bus, field="overlap_unique_xy", unique_by="xy_id")
+label30 = label30.join(label30_overlap, on=["minutes"], fields=["overlap_unique_xy"])
+label30 = label30.calculate("new_unique_xy", "subtract", "bus_unique_xy", "overlap_unique_xy")
+
+label45 = reach45.spatial_count(bus, field="bus_records")
+label45 = label45.spatial_count(bus, field="bus_unique_xy", unique_by="xy_id")
+label45_overlap = label45.clip(prior45)
+label45_overlap = label45_overlap.spatial_count(bus, field="overlap_unique_xy", unique_by="xy_id")
+label45 = label45.join(label45_overlap, on=["minutes"], fields=["overlap_unique_xy"])
+label45 = label45.calculate("new_unique_xy", "subtract", "bus_unique_xy", "overlap_unique_xy")
+
+result = label15.concat(label30).concat(label45).select_properties("minutes", "bus_records", "bus_unique_xy", "new_unique_xy")

@@ -1,0 +1,26 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": null,
+  "execution_success": true,
+  "output_success": true,
+  "correct": false,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 2.2448551999987103,
+    "infrastructure_error": false,
+    "diagnostic": "<PROJECT_ROOT>\\runtime\\experiment-old20-kimi-r1-v1\\episodes\\R10-python-r01\\attempt-00\\request\\program.py:71: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.\r\n  aoi_union = aoi_utm.geometry.unary_union\r\n"
+  },
+  "evaluation": {
+    "passed": false,
+    "structure_equal": false,
+    "rows": 13135,
+    "reference_rows": 16555,
+    "error": "OUTPUT_STRUCTURE",
+    "missing_fields": [],
+    "extra_fields": []
+  }
+}

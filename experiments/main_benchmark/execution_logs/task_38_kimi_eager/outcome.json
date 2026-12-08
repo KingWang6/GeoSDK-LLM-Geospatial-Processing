@@ -1,0 +1,37 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": null,
+  "execution_success": true,
+  "output_success": true,
+  "correct": false,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 1.1267536999948788,
+    "infrastructure_error": false,
+    "diagnostic": ""
+  },
+  "evaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 2,
+    "reference_rows": 2,
+    "fields": {
+      "n_elevation": true,
+      "elev_p95": true,
+      "slope_ratio_4": false,
+      "slope_ratio_3": false,
+      "n_slope": true,
+      "slope_ratio_1": false,
+      "elev_p50": true,
+      "region": true,
+      "slope_mean": true,
+      "slope_ratio_2": false,
+      "elev_mean": true,
+      "elev_p5": true
+    }
+  }
+}

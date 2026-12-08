@@ -1,0 +1,32 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": true,
+  "execution_success": true,
+  "output_success": true,
+  "correct": true,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 2.92592570000852,
+    "infrastructure_error": false,
+    "diagnostic": ""
+  },
+  "evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 626,
+    "reference_rows": 626,
+    "fields": {
+      "area_m2": true,
+      "pixel_count": true,
+      "patch_id": true,
+      "mean_delta_ndvi": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  }
+}

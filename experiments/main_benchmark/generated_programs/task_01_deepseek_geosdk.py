@@ -1,0 +1,8 @@
+district = geo.vector('district')
+metro = geo.vector('metro')
+bus_stops = geo.vector('bus_stops')
+zones = district.select_properties('source_id')
+counts = zones.spatial_count(metro, field='metro_records')
+counts = counts.spatial_count(bus_stops, field='bus_records')
+counts = counts.spatial_count(bus_stops, field='bus_unique_xy', unique_by='xy_id')
+result = counts.reproject('EPSG:32650')

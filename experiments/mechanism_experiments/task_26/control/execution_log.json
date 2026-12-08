@@ -1,0 +1,47 @@
+{
+  "task_id": "26",
+  "case": "control",
+  "sdk": {
+    "completed_operations": [
+      "vector.load",
+      "vector.load",
+      "vector.load",
+      "vector.reproject",
+      "vector.reproject",
+      "vector.reproject",
+      "vector.grid",
+      "vector.dissolve",
+      "vector.dissolve",
+      "vector.clip",
+      "vector.measure",
+      "vector.overlap_area",
+      "vector.overlap_area",
+      "vector.select"
+    ],
+    "phase": "delivered",
+    "graph_nodes": 14,
+    "actual_kernel_calls": 14,
+    "reference_passed": true
+  },
+  "eager": {
+    "phase": "delivered",
+    "completed_operations": [
+      "vector.load",
+      "vector.load",
+      "vector.load",
+      "vector.reproject",
+      "vector.reproject",
+      "vector.reproject",
+      "vector.grid",
+      "vector.clip",
+      "vector.measure",
+      "vector.dissolve",
+      "vector.dissolve",
+      "vector.overlap_area",
+      "vector.overlap_area",
+      "vector.select"
+    ],
+    "actual_kernel_calls": 14,
+    "reference_passed": true
+  }
+}

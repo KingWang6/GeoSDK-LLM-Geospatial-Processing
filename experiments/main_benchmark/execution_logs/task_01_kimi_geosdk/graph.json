@@ -1,0 +1,180 @@
+{
+  "schema_version": "geosdk.graph/1",
+  "operator_set": "geosdk.ops/1",
+  "resources": [
+    {
+      "id": "bus_stops",
+      "type": "Vector",
+      "revision": "candidate-a37bce80da8b3aac",
+      "sha256": "a37bce80da8b3aac1b52738b1aeb65048acaead335af8ee5e7cfbf1cbb155ffb"
+    },
+    {
+      "id": "district",
+      "type": "Vector",
+      "revision": "candidate-cf99c7b4f387d44b",
+      "sha256": "cf99c7b4f387d44bc7446403573b3ab0f364c377858570aaed2dabf780dc55c7"
+    },
+    {
+      "id": "metro",
+      "type": "Vector",
+      "revision": "candidate-21d858ef40e8002f",
+      "sha256": "21d858ef40e8002fd3cd2c0af1203f1a6d23a52b0722aec170ae0224ef14693b"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "district"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n2",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "metro"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n3",
+      "operator": "geo:vector.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "bus_stops"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n4",
+      "operator": "geo:vector.reproject:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "crs": "EPSG:32650"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n5",
+      "operator": "geo:vector.reproject:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "crs": "EPSG:32650"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n6",
+      "operator": "geo:vector.reproject:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "crs": "EPSG:32650"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n7",
+      "operator": "geo:vector.spatial_count:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n4"
+        },
+        "points": {
+          "kind": "node",
+          "ref": "n5"
+        }
+      },
+      "params": {
+        "field": "metro_records",
+        "unique_by": null,
+        "distance": null
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n8",
+      "operator": "geo:vector.spatial_count:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n7"
+        },
+        "points": {
+          "kind": "node",
+          "ref": "n6"
+        }
+      },
+      "params": {
+        "field": "bus_records",
+        "unique_by": null,
+        "distance": null
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n9",
+      "operator": "geo:vector.spatial_count:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n8"
+        },
+        "points": {
+          "kind": "node",
+          "ref": "n6"
+        }
+      },
+      "params": {
+        "field": "bus_unique_xy",
+        "unique_by": "xy_id",
+        "distance": null
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n10",
+      "operator": "geo:vector.select:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n9"
+        }
+      },
+      "params": {
+        "names": [
+          "source_id",
+          "metro_records",
+          "bus_records",
+          "bus_unique_xy"
+        ]
+      },
+      "output_type": "Vector"
+    }
+  ],
+  "outputs": {
+    "result": {
+      "kind": "node",
+      "ref": "n10"
+    }
+  }
+}

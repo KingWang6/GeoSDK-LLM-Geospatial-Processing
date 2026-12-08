@@ -1,0 +1,33 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": null,
+  "execution_success": true,
+  "output_success": true,
+  "correct": true,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 0.874198499994236,
+    "infrastructure_error": false,
+    "diagnostic": "<PROJECT_ROOT>\\runtime\\experiment-new20-kimi-r1-v1\\episodes\\N09-python-r01\\attempt-00\\request\\program.py:25: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.\r\n  campus_union = campus.geometry.unary_union\r\n<PROJECT_ROOT>\\runtime\\experiment-new20-kimi-r1-v1\\episodes\\N09-python-r01\\attempt-00\\request\\program.py:41: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.\r\n  sports_buffer_union = sports.geometry.buffer(buffer_distance).unary_union\r\n"
+  },
+  "evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 12,
+    "reference_rows": 12,
+    "fields": {
+      "nearest_sport_m": true,
+      "near_sport_area_m2": true,
+      "source_id": true,
+      "green_area_m2": true,
+      "near_ratio": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  }
+}

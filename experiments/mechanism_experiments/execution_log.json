@@ -1,0 +1,279 @@
+{
+  "scope": "Two tasks, equivalent known working workflows, two controlled variants and one GeoSDK graph-only diagnostic. Kernel calls include resource loads.",
+  "model_requests": 0,
+  "pairs": [
+    {
+      "task_id": "26",
+      "case": "control",
+      "sdk": {
+        "completed_operations": [
+          "vector.load",
+          "vector.load",
+          "vector.load",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.grid",
+          "vector.dissolve",
+          "vector.dissolve",
+          "vector.clip",
+          "vector.measure",
+          "vector.overlap_area",
+          "vector.overlap_area",
+          "vector.select"
+        ],
+        "phase": "delivered",
+        "graph_nodes": 14,
+        "actual_kernel_calls": 14,
+        "reference_passed": true
+      },
+      "eager": {
+        "phase": "delivered",
+        "completed_operations": [
+          "vector.load",
+          "vector.load",
+          "vector.load",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.grid",
+          "vector.clip",
+          "vector.measure",
+          "vector.dissolve",
+          "vector.dissolve",
+          "vector.overlap_area",
+          "vector.overlap_area",
+          "vector.select"
+        ],
+        "actual_kernel_calls": 14,
+        "reference_passed": true
+      }
+    },
+    {
+      "task_id": "26",
+      "case": "late_type_error",
+      "sdk": {
+        "completed_operations": [],
+        "phase": "source_compilation",
+        "error": {
+          "code": "INPUT_TYPE",
+          "message": "Input has the wrong data type",
+          "details": {
+            "input": "image",
+            "line": 15
+          }
+        },
+        "actual_kernel_calls": 0,
+        "reference_passed": null
+      },
+      "eager": {
+        "phase": "function_execution",
+        "completed_operations": [
+          "vector.load",
+          "vector.load",
+          "vector.load",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.grid",
+          "vector.clip",
+          "vector.measure",
+          "vector.dissolve",
+          "vector.dissolve",
+          "vector.overlap_area",
+          "vector.overlap_area",
+          "vector.select"
+        ],
+        "error": {
+          "code": "INPUT_TYPE",
+          "message": "Input has the wrong data type",
+          "details": {
+            "operation": "statistics.zonal",
+            "input": "image",
+            "expected": "Raster",
+            "actual": "Vector"
+          }
+        },
+        "actual_kernel_calls": 14,
+        "reference_passed": null
+      }
+    },
+    {
+      "task_id": "26",
+      "case": "unused_branch",
+      "sdk": {
+        "completed_operations": [
+          "vector.load",
+          "vector.load",
+          "vector.load",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.grid",
+          "vector.dissolve",
+          "vector.dissolve",
+          "vector.clip",
+          "vector.measure",
+          "vector.overlap_area",
+          "vector.overlap_area",
+          "vector.select"
+        ],
+        "phase": "delivered",
+        "graph_nodes": 14,
+        "actual_kernel_calls": 14,
+        "reference_passed": true
+      },
+      "eager": {
+        "phase": "delivered",
+        "completed_operations": [
+          "vector.load",
+          "vector.load",
+          "vector.load",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.grid",
+          "vector.clip",
+          "vector.measure",
+          "vector.dissolve",
+          "vector.dissolve",
+          "vector.overlap_area",
+          "vector.overlap_area",
+          "vector.select",
+          "vector.buffer",
+          "vector.measure"
+        ],
+        "actual_kernel_calls": 16,
+        "reference_passed": true
+      }
+    },
+    {
+      "task_id": "39",
+      "case": "control",
+      "sdk": {
+        "completed_operations": [
+          "vector.load",
+          "vector.load",
+          "raster.load",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.sample_lines",
+          "raster.sample",
+          "vector.lag_difference"
+        ],
+        "phase": "delivered",
+        "graph_nodes": 8,
+        "actual_kernel_calls": 8,
+        "reference_passed": true
+      },
+      "eager": {
+        "phase": "delivered",
+        "completed_operations": [
+          "vector.load",
+          "vector.load",
+          "raster.load",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.sample_lines",
+          "raster.sample",
+          "vector.lag_difference"
+        ],
+        "actual_kernel_calls": 8,
+        "reference_passed": true
+      }
+    },
+    {
+      "task_id": "39",
+      "case": "late_type_error",
+      "sdk": {
+        "completed_operations": [],
+        "phase": "source_compilation",
+        "error": {
+          "code": "INPUT_TYPE",
+          "message": "Input has the wrong data type",
+          "details": {
+            "input": "image",
+            "line": 10
+          }
+        },
+        "actual_kernel_calls": 0,
+        "reference_passed": null
+      },
+      "eager": {
+        "phase": "function_execution",
+        "completed_operations": [
+          "vector.load",
+          "vector.load",
+          "raster.load",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.sample_lines",
+          "raster.sample",
+          "vector.lag_difference"
+        ],
+        "error": {
+          "code": "INPUT_TYPE",
+          "message": "Input has the wrong data type",
+          "details": {
+            "operation": "statistics.zonal",
+            "input": "image",
+            "expected": "Raster",
+            "actual": "Vector"
+          }
+        },
+        "actual_kernel_calls": 8,
+        "reference_passed": null
+      }
+    },
+    {
+      "task_id": "39",
+      "case": "unused_branch",
+      "sdk": {
+        "completed_operations": [
+          "vector.load",
+          "vector.load",
+          "raster.load",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.sample_lines",
+          "raster.sample",
+          "vector.lag_difference"
+        ],
+        "phase": "delivered",
+        "graph_nodes": 8,
+        "actual_kernel_calls": 8,
+        "reference_passed": true
+      },
+      "eager": {
+        "phase": "delivered",
+        "completed_operations": [
+          "vector.load",
+          "vector.load",
+          "raster.load",
+          "vector.reproject",
+          "vector.reproject",
+          "vector.sample_lines",
+          "raster.sample",
+          "vector.lag_difference",
+          "vector.buffer",
+          "vector.measure"
+        ],
+        "actual_kernel_calls": 10,
+        "reference_passed": true
+      }
+    }
+  ],
+  "graph_only_diagnostic": {
+    "task_id": "39",
+    "phase": "graph_validation",
+    "completed_operations": 0,
+    "error": {
+      "code": "NODE_REFERENCE",
+      "message": "Input references unknown node",
+      "details": {
+        "node_id": "n8",
+        "reference": "missing-probe-node"
+      }
+    }
+  }
+}

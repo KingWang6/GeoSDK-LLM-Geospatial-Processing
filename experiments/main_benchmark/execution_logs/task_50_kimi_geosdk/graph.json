@@ -1,0 +1,116 @@
+{
+  "schema_version": "geosdk.graph/1",
+  "operator_set": "geosdk.ops/1",
+  "resources": [
+    {
+      "id": "tutorial_dem",
+      "type": "Raster",
+      "revision": "source-d15ed1fb65e710ec",
+      "sha256": "d15ed1fb65e710ec81370e471dddcd91e239de4606b39b4e1f009e60520353d4"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "operator": "geo:raster.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "tutorial_dem"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n2",
+      "operator": "geo:raster.compare:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "scalar": 1100,
+        "predicate": "ge"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n3",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "names": [
+          "class"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n4",
+      "operator": "geo:raster.polygonize:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "band": "class",
+        "code_field": "code",
+        "mean_field": "mean_value",
+        "area_field": "area"
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n5",
+      "operator": "geo:vector.rename_properties:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n4"
+        }
+      },
+      "params": {
+        "old": [
+          "code",
+          "area"
+        ],
+        "new": [
+          "elevation_class",
+          "area_m2"
+        ]
+      },
+      "output_type": "Vector"
+    },
+    {
+      "id": "n6",
+      "operator": "geo:vector.select:v1",
+      "inputs": {
+        "collection": {
+          "kind": "node",
+          "ref": "n5"
+        }
+      },
+      "params": {
+        "names": [
+          "elevation_class",
+          "pixel_count",
+          "area_m2"
+        ]
+      },
+      "output_type": "Vector"
+    }
+  ],
+  "outputs": {
+    "result": {
+      "kind": "node",
+      "ref": "n6"
+    }
+  }
+}

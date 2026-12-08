@@ -1,0 +1,30 @@
+45｜北部道路到南部道路的最近距离
+
+输入资源：north_roads, south_roads。矢量输入按源行号写入source_id；输入已统一到公开资源目录中的投影坐标系。以北部道路为输出对象，南部道路仅作最近距离参照；平局选较小source_id。
+距离、长度、面积均按EPSG:32649投影平面单位计算。仅输出契约指定字段，不输出额外字段。交付单个GeoPackage图层或GeoTIFF，保持输入几何/栅格网格；不使用源目录已有Result/result作为答案。
+
+输出契约：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "source_id",
+    "length_m",
+    "nearest_id",
+    "nearest_distance"
+  ],
+  "key_fields": [
+    "source_id"
+  ],
+  "exact_fields": [
+    "source_id",
+    "nearest_id"
+  ],
+  "crs": "EPSG:32649",
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-05,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "layer_policy": "one GeoPackage layer"
+}

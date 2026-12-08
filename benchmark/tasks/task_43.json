@@ -1,0 +1,68 @@
+{
+  "task_id": "43",
+  "original_task_id": "T03",
+  "category": "Vector",
+  "task_description": "43｜行政面内服务点数量与面积\r\n\r\n输入资源：districts, offices。矢量输入按源行号写入source_id；输入已统一到公开资源目录中的投影坐标系。点在多边形边界上也计入相交；每个行政面输出一行。\r\n距离、长度、面积均按EPSG:32651投影平面单位计算。仅输出契约指定字段，不输出额外字段。交付单个GeoPackage图层或GeoTIFF，保持输入几何/栅格网格；不使用源目录已有Result/result作为答案。\r\n\r\n输出契约：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"source_id\",\r\n    \"area_m2\",\r\n    \"office_count\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"source_id\"\r\n  ],\r\n  \"exact_fields\": [\r\n    \"source_id\",\r\n    \"office_count\"\r\n  ],\r\n  \"crs\": \"EPSG:32651\",\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-05,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"layer_policy\": \"one GeoPackage layer\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "districts",
+      "type": "Vector",
+      "revision": "source-272c84ee4136d9c0",
+      "path": "inputs/resource_000.gpkg",
+      "title": "districts",
+      "sha256": "272c84ee4136d9c0aa09fc0c899ee30c7011453a8aaaeea8b3aa7f46a93012cd",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32651",
+        "geometry_types": [
+          "MultiPolygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "offices",
+      "type": "Vector",
+      "revision": "source-278bc852e8ee1c7e",
+      "path": "inputs/resource_001.gpkg",
+      "title": "offices",
+      "sha256": "278bc852e8ee1c7e6d190441a202b07c8074b11fc9dc07a4ebcbef6bf5f007ad",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32651",
+        "geometry_types": [
+          "Point"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "source_id",
+      "area_m2",
+      "office_count"
+    ],
+    "key_fields": [
+      "source_id"
+    ],
+    "exact_fields": [
+      "source_id",
+      "office_count"
+    ],
+    "crs": "EPSG:32651",
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-05,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "layer_policy": "one GeoPackage layer"
+  },
+  "reference_path": "private/43/result.gpkg"
+}

@@ -1,0 +1,5 @@
+dem = geo.raster("tutorial_dem")
+binary = dem.compare("ge", 1100)
+labeled = binary.rename("elevation_class")
+polygons = labeled.polygonize("elevation_class", code_field="elevation_class", area_field="area_m2")
+result = polygons.select_properties("elevation_class", "pixel_count", "area_m2")

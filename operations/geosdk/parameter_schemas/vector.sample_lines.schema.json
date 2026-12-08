@@ -1,0 +1,20 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "distance": {
+      "exclusiveMinimum": 0,
+      "title": "Distance",
+      "type": "number"
+    },
+    "id_field": {
+      "default": "source_id",
+      "title": "Id Field",
+      "type": "string"
+    }
+  },
+  "required": [
+    "distance"
+  ],
+  "title": "SampleLinesParams",
+  "type": "object"
+}

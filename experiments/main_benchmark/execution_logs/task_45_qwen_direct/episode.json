@@ -1,0 +1,67 @@
+{
+  "id": "T05-python-r01",
+  "task_id": "T05",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/T05-python-r01.json",
+  "context_sha256": "17b335540d32068f9585fb644d40e3f2e3929c5a3b112c1ba712c42346717e96",
+  "model_requests": 1,
+  "elapsed_s": 7.247353999999177,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 0.9085455000004004,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-extra10-qwen-r1-v1\\episodes\\T05-python-r01\\attempt-00\\request\\program.py\", line 44, in <module>\r\n    result = result.set_crs(\"EPSG:32649\")\r\n             ^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pandas\\core\\generic.py\", line 6434, in __getattr__\r\n    return object.__getattribute__(self, name)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAttributeError: 'DataFrame' object has no attribute 'set_crs'. Did you mean: 'set_axis'?\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-extra10-qwen-r1-v1\\episodes\\T05-python-r01\\attempt-00\\request\\program.py\", line 44, in <module>\r\n    result = result.set_crs(\"EPSG:32649\")\r\n             ^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pandas\\core\\generic.py\", line 6434, in __getattr__\r\n    return object.__getattribute__(self, name)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAttributeError: 'DataFrame' object has no attribute 'set_crs'. Did you mean: 'set_axis'?\r\n"
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 0.9085455000004004,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-extra10-qwen-r1-v1\\episodes\\T05-python-r01\\attempt-00\\request\\program.py\", line 44, in <module>\r\n    result = result.set_crs(\"EPSG:32649\")\r\n             ^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pandas\\core\\generic.py\", line 6434, in __getattr__\r\n    return object.__getattribute__(self, name)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAttributeError: 'DataFrame' object has no attribute 'set_crs'. Did you mean: 'set_axis'?\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-extra10-qwen-r1-v1\\episodes\\T05-python-r01\\attempt-00\\request\\program.py\", line 44, in <module>\r\n    result = result.set_crs(\"EPSG:32649\")\r\n             ^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pandas\\core\\generic.py\", line 6434, in __getattr__\r\n    return object.__getattribute__(self, name)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAttributeError: 'DataFrame' object has no attribute 'set_crs'. Did you mean: 'set_axis'?\r\n"
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 6.1968874000012875,
+  "provider_reported_usage": {
+    "prompt_tokens": 9282,
+    "completion_tokens": 717,
+    "total_tokens": 9999
+  },
+  "requests_with_usage": 1
+}

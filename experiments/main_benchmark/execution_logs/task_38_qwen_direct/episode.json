@@ -1,0 +1,93 @@
+{
+  "id": "R09-python-r01",
+  "task_id": "R09",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/R09-python-r01.json",
+  "context_sha256": "d43be4e4a3144aa429a855b4ac731e9d74f64427faee54a0985d306b7914d1f7",
+  "model_requests": 1,
+  "elapsed_s": 15.75639880000017,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.47110889999930805,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 2,
+      "reference_rows": 2,
+      "fields": {
+        "elev_mean": true,
+        "n_elevation": true,
+        "slope_ratio_3": true,
+        "slope_ratio_2": true,
+        "slope_ratio_4": true,
+        "elev_p50": true,
+        "elev_p95": true,
+        "slope_ratio_1": true,
+        "n_slope": true,
+        "slope_mean": true,
+        "region": true,
+        "elev_p5": true
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.47110889999930805,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 2,
+      "reference_rows": 2,
+      "fields": {
+        "elev_mean": true,
+        "n_elevation": true,
+        "slope_ratio_3": true,
+        "slope_ratio_2": true,
+        "slope_ratio_4": true,
+        "elev_p50": true,
+        "elev_p95": true,
+        "slope_ratio_1": true,
+        "n_slope": true,
+        "slope_mean": true,
+        "region": true,
+        "elev_p5": true
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 13.582081599999583,
+  "provider_reported_usage": {
+    "prompt_tokens": 9804,
+    "completion_tokens": 2284,
+    "total_tokens": 12088
+  },
+  "requests_with_usage": 1
+}

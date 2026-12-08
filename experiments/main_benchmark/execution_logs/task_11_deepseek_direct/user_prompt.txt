@@ -1,0 +1,35 @@
+输入标识：campus、sports。
+
+以每个运动设施面为起点生成 150 米平面缓冲，将缓冲融合后限定在校园边界内。输出校园内未被覆盖的连通面片，每条记录包含面片面积、未覆盖总面积、校园面积和覆盖比例。所有计算在 EPSG:32650 下进行；缓冲范围仅表示直线邻近范围。
+
+
+输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。
+
+稳定编号与类别约定：patch_id 按面片边界框(minx,miny,maxx,maxy)升序，从1开始；边界框相同按标准化几何WKB升序。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "patch_id",
+    "patch_m2",
+    "uncovered_total_m2",
+    "campus_m2",
+    "covered_ratio"
+  ],
+  "key_fields": [
+    "patch_id"
+  ],
+  "crs": "EPSG:32650",
+  "exact_fields": [
+    "patch_id"
+  ],
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+  "layer_policy": "one GeoPackage layer; layer name unrestricted"
+}

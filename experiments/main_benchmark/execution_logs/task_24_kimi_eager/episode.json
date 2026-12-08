@@ -1,0 +1,67 @@
+{
+  "id": "24-eager-r01",
+  "task_id": "24",
+  "arm": "eager",
+  "repetition": 1,
+  "context": "contexts/24-eager-r01.json",
+  "context_sha256": "364c861fad5ffe363d7fa02973e754d8092ec41914354ca43b1ceeebe5aed6d7",
+  "model_requests": 1,
+  "elapsed_s": 2.42102629999863,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 1.2456383999960963,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\episodes\\24-eager-r01\\attempt-00\\request\\program.py\", line 30, in <module>\r\n    result = outputs('result', final)\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\api.py\", line 222, in outputs\r\n    raise BaselineError(\r\nfunctional_gis_baseline.errors.BaselineError: Provide matching unique nonempty output names and values\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\episodes\\24-eager-r01\\attempt-00\\request\\program.py\", line 30, in <module>\r\n    result = outputs('result', final)\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\api.py\", line 222, in outputs\r\n    raise BaselineError(\r\nfunctional_gis_baseline.errors.BaselineError: Provide matching unique nonempty output names and values\r\n"
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 1.2456383999960963,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\episodes\\24-eager-r01\\attempt-00\\request\\program.py\", line 30, in <module>\r\n    result = outputs('result', final)\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\api.py\", line 222, in outputs\r\n    raise BaselineError(\r\nfunctional_gis_baseline.errors.BaselineError: Provide matching unique nonempty output names and values\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\episodes\\24-eager-r01\\attempt-00\\request\\program.py\", line 30, in <module>\r\n    result = outputs('result', final)\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\api.py\", line 222, in outputs\r\n    raise BaselineError(\r\nfunctional_gis_baseline.errors.BaselineError: Provide matching unique nonempty output names and values\r\n"
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 64.41993319999892,
+  "provider_reported_usage": {
+    "prompt_tokens": 13669,
+    "completion_tokens": 1541,
+    "total_tokens": 15210
+  },
+  "requests_with_usage": 1
+}

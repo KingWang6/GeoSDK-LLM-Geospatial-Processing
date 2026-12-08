@@ -1,0 +1,70 @@
+{
+  "task_id": "42",
+  "original_task_id": "T02",
+  "category": "Vector",
+  "task_description": "42｜土地利用编码0地块到最近街区的距离\r\n\r\n输入资源：parcels, blocks。矢量输入按源行号写入source_id；输入已统一到公开资源目录中的投影坐标系。只保留landuse=0地块；最近街区按几何最短距离选取，距离相同则选source_id较小者。\r\n距离、长度、面积均按EPSG:32616投影平面单位计算。仅输出契约指定字段，不输出额外字段。交付单个GeoPackage图层或GeoTIFF，保持输入几何/栅格网格；不使用源目录已有Result/result作为答案。\r\n\r\n输出契约：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"source_id\",\r\n    \"parcel_area_m2\",\r\n    \"nearest_id\",\r\n    \"nearest_distance\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"source_id\"\r\n  ],\r\n  \"exact_fields\": [\r\n    \"source_id\",\r\n    \"nearest_id\"\r\n  ],\r\n  \"crs\": \"EPSG:32616\",\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-05,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"layer_policy\": \"one GeoPackage layer\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "parcels",
+      "type": "Vector",
+      "revision": "source-70f484e6730b5297",
+      "path": "inputs/resource_000.gpkg",
+      "title": "parcels",
+      "sha256": "70f484e6730b5297283389b876125e2b0a098e7c413be71873a89db8a0a307ab",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32616",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id",
+          "landuse"
+        ]
+      }
+    },
+    {
+      "id": "blocks",
+      "type": "Vector",
+      "revision": "source-33ffebd6a808961e",
+      "path": "inputs/resource_001.gpkg",
+      "title": "blocks",
+      "sha256": "33ffebd6a808961ebd29d878738ff9ce6bd9c4bb6dda5b853ac5d2bc275e8d7b",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32616",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "source_id",
+      "parcel_area_m2",
+      "nearest_id",
+      "nearest_distance"
+    ],
+    "key_fields": [
+      "source_id"
+    ],
+    "exact_fields": [
+      "source_id",
+      "nearest_id"
+    ],
+    "crs": "EPSG:32616",
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-05,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "layer_policy": "one GeoPackage layer"
+  },
+  "reference_path": "private/42/result.gpkg"
+}

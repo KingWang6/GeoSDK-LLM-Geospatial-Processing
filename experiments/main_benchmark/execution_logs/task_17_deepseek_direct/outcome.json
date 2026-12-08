@@ -1,0 +1,33 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": null,
+  "execution_success": true,
+  "output_success": true,
+  "correct": true,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 2.0441521999891847,
+    "infrastructure_error": false,
+    "diagnostic": "<PROJECT_ROOT>\\runtime\\experiment-new20-deepseek_thinking32768-r1-v1\\episodes\\N05-python-r01\\attempt-00\\request\\program.py:238: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.\r\n  aoi_union = aoi.geometry.unary_union\r\n"
+  },
+  "evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 2039,
+    "reference_rows": 2039,
+    "fields": {
+      "delta_height_m": true,
+      "part_id": true,
+      "source_id": true,
+      "height_m": true,
+      "chainage_m": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  }
+}

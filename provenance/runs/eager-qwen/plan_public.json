@@ -1,0 +1,543 @@
+{
+  "schema": "geosdk.experiment-plan/2",
+  "scope": "Unified 50-task benchmark set; three-model experiment",
+  "created_utc": "2026-12-05T15:31:39.013928+00:00",
+  "bundle": "<PROJECT_ROOT>\\opensource\\bundle",
+  "bundle_sha256": "e05ecf449c1ce5f14a1169594e7c17597cf98432fbf98a0d4c30c3a400efe385",
+  "config": {
+    "base_url": "http://<LOCAL_MODEL_HOST>:8080/v1",
+    "model": "qwen3.8-flash-next-iq3_s",
+    "key_env": "GEOSDK_API_KEY",
+    "repetitions": 1,
+    "max_repairs": 0,
+    "max_tokens": 128000,
+    "reasoning_effort": "low",
+    "enable_thinking": null,
+    "thinking_budget": null,
+    "model_timeout_s": 1800.0,
+    "execution_timeout_s": 180,
+    "order_seed": 20261105,
+    "execution_backend": "local",
+    "python_executable": "<PROJECT_ROOT>\\.venv-geosdk\\Scripts\\python.exe",
+    "image": "geosdk-experiment:1",
+    "memory": "2g",
+    "cpus": 2.0,
+    "arms": [
+      "eager"
+    ]
+  },
+  "episodes": [
+    {
+      "id": "31-eager-r01",
+      "task_id": "31",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/31-eager-r01.json",
+      "context_sha256": "57778fd9fad28a950d2289029e7abe700ade506bb71d61180c5eaa9765e9fcf1"
+    },
+    {
+      "id": "38-eager-r01",
+      "task_id": "38",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/38-eager-r01.json",
+      "context_sha256": "09d9d268daccc9dff1bebe0aa211a7ce161a19d5de49e47bd11fa921559b0569"
+    },
+    {
+      "id": "05-eager-r01",
+      "task_id": "05",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/05-eager-r01.json",
+      "context_sha256": "7e5c74a45c1fba82fbf44ec1dcea7e9d29124bbdf99b375a9cef9336c2073380"
+    },
+    {
+      "id": "26-eager-r01",
+      "task_id": "26",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/26-eager-r01.json",
+      "context_sha256": "2b222492a6a00dbe14d863618e42b326e1f2d795ac561437c425fff3ff6beb6d"
+    },
+    {
+      "id": "37-eager-r01",
+      "task_id": "37",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/37-eager-r01.json",
+      "context_sha256": "f2a871345fc139a60d67fbb0fb71fc6d07dfafc62cdcf1b5cccbe4f181dda2dd"
+    },
+    {
+      "id": "24-eager-r01",
+      "task_id": "24",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/24-eager-r01.json",
+      "context_sha256": "364c861fad5ffe363d7fa02973e754d8092ec41914354ca43b1ceeebe5aed6d7"
+    },
+    {
+      "id": "33-eager-r01",
+      "task_id": "33",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/33-eager-r01.json",
+      "context_sha256": "23882d96a1e179ada4ead65c53ba066aa1c001a982574f3808352481826d381c"
+    },
+    {
+      "id": "36-eager-r01",
+      "task_id": "36",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/36-eager-r01.json",
+      "context_sha256": "8bf365cb8d6307e3469d5c54f2cbae622acefe71b0fbc07ce34b2fb434264807"
+    },
+    {
+      "id": "08-eager-r01",
+      "task_id": "08",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/08-eager-r01.json",
+      "context_sha256": "e626776d15d7cfe7a20af77dba0d34cc5e687cc4c85482cf26998015d402c3a6"
+    },
+    {
+      "id": "48-eager-r01",
+      "task_id": "48",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/48-eager-r01.json",
+      "context_sha256": "aeccda2e055872e05fa14af285f9939e63a2db92bcc64be31e97b1f686678ffb"
+    },
+    {
+      "id": "15-eager-r01",
+      "task_id": "15",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/15-eager-r01.json",
+      "context_sha256": "75b54f805b7767cf5f811cc41d7fd6600fbab88b184511cefd905f1190118d61"
+    },
+    {
+      "id": "01-eager-r01",
+      "task_id": "01",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/01-eager-r01.json",
+      "context_sha256": "2ab8ef49a253599a4b1f84e0055a1d797a101e29762566a1340251172dd3bce6"
+    },
+    {
+      "id": "46-eager-r01",
+      "task_id": "46",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/46-eager-r01.json",
+      "context_sha256": "5ce9d485d2cd5c4556d4c71ddc45caf90dd67d00ff2829cf83a53ede0b832d39"
+    },
+    {
+      "id": "14-eager-r01",
+      "task_id": "14",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/14-eager-r01.json",
+      "context_sha256": "f878242fa4e84f7481e017e2f3b3931bfe21e38fd3e7f41fd250d13797fc480d"
+    },
+    {
+      "id": "17-eager-r01",
+      "task_id": "17",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/17-eager-r01.json",
+      "context_sha256": "e75430b03e5800382cad67cd970faaad9b6c1f1ebe8bedeff993c57900124017"
+    },
+    {
+      "id": "50-eager-r01",
+      "task_id": "50",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/50-eager-r01.json",
+      "context_sha256": "e72376c148dadaaaf5351a2f832de957284dc1ee923cf4308398455429b776e4"
+    },
+    {
+      "id": "22-eager-r01",
+      "task_id": "22",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/22-eager-r01.json",
+      "context_sha256": "01f14b7f25c0712d8b0706856149cd5f258e38ecbc0ff3475cc7ba581aa5d839"
+    },
+    {
+      "id": "04-eager-r01",
+      "task_id": "04",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/04-eager-r01.json",
+      "context_sha256": "5181df99e9d2f983f99683f50a536362212fa9aabea0efd84b2a0dadfae04885"
+    },
+    {
+      "id": "13-eager-r01",
+      "task_id": "13",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/13-eager-r01.json",
+      "context_sha256": "e505fdee9dd89bbeb66fe2183ce630d02f65a4ba2dcd0bd228569dfd21597cfa"
+    },
+    {
+      "id": "32-eager-r01",
+      "task_id": "32",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/32-eager-r01.json",
+      "context_sha256": "c6b4be362aeefb2f7abee34a05584aac1e63b2a4cc3bda1eb439684626ddeb84"
+    },
+    {
+      "id": "23-eager-r01",
+      "task_id": "23",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/23-eager-r01.json",
+      "context_sha256": "f39eff6c511224c3ef24e5ca84e98eead85607b148390ece5dc5bde324a4433f"
+    },
+    {
+      "id": "25-eager-r01",
+      "task_id": "25",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/25-eager-r01.json",
+      "context_sha256": "440c2c8e71ed9afa52f019d8dc0a207e3d2171017eb003dc0b31363b59299a54"
+    },
+    {
+      "id": "06-eager-r01",
+      "task_id": "06",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/06-eager-r01.json",
+      "context_sha256": "1a53566ac796f16ff1cbdfff908bbd8af5c6ca430e720aee013efdc660dd0c36"
+    },
+    {
+      "id": "19-eager-r01",
+      "task_id": "19",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/19-eager-r01.json",
+      "context_sha256": "3d0e638cf0b4fc7d70e2ba5b95b5265c5b279068507585bd3846b64ac7e3b902"
+    },
+    {
+      "id": "45-eager-r01",
+      "task_id": "45",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/45-eager-r01.json",
+      "context_sha256": "961b3e2a0486299bfe12251dd7ab73a63b3bbf83a035eeb0f15896f412916f66"
+    },
+    {
+      "id": "03-eager-r01",
+      "task_id": "03",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/03-eager-r01.json",
+      "context_sha256": "c25cf58a71364fbf693cb5d16487abf7649c5f9fffeb6c003ffa6a241f78c555"
+    },
+    {
+      "id": "16-eager-r01",
+      "task_id": "16",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/16-eager-r01.json",
+      "context_sha256": "c28cebaebc6df4601923c5e69801b184fbda464bcef4be87d8f7f3c0313fad6d"
+    },
+    {
+      "id": "34-eager-r01",
+      "task_id": "34",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/34-eager-r01.json",
+      "context_sha256": "ef505098ae0704e513f3a60c075b5c728ed9dfbec20afffb11dab0ca1c0e0b34"
+    },
+    {
+      "id": "43-eager-r01",
+      "task_id": "43",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/43-eager-r01.json",
+      "context_sha256": "712d4e1bad5ea87d121885d0e7a96a3401b113acc95f169d08295f4b1a513fc9"
+    },
+    {
+      "id": "35-eager-r01",
+      "task_id": "35",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/35-eager-r01.json",
+      "context_sha256": "3b211ccb475e9b3d30b0d660bc4291175710ac504962a5f9a82bd5acaacb7d4b"
+    },
+    {
+      "id": "29-eager-r01",
+      "task_id": "29",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/29-eager-r01.json",
+      "context_sha256": "c2b5bd4ac0d03929fefe19a38bdf56fc0f0822c4b0606dee65838c0be63fa885"
+    },
+    {
+      "id": "18-eager-r01",
+      "task_id": "18",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/18-eager-r01.json",
+      "context_sha256": "335af31da33d8caed41efd0e0a924ac7cb7a3c90800af43f9d6ff0b204dc216c"
+    },
+    {
+      "id": "49-eager-r01",
+      "task_id": "49",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/49-eager-r01.json",
+      "context_sha256": "400871e36dcb42d89b46f66f3ebc7acdea8bea533e0d0114fe442b9ce7f5a387"
+    },
+    {
+      "id": "02-eager-r01",
+      "task_id": "02",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/02-eager-r01.json",
+      "context_sha256": "b6d58c676d0220db8a46b5549751c98979c1f42353ce1deebb8ffaccedf7881c"
+    },
+    {
+      "id": "47-eager-r01",
+      "task_id": "47",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/47-eager-r01.json",
+      "context_sha256": "99ca95c7428ed7f77633569385eb29368c824fe89f8e9d4f31d48d46e3db8eb1"
+    },
+    {
+      "id": "12-eager-r01",
+      "task_id": "12",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/12-eager-r01.json",
+      "context_sha256": "4f2e0be99fec9335ff133d4badc179ada3d24204f4ef00695fd034291275c839"
+    },
+    {
+      "id": "21-eager-r01",
+      "task_id": "21",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/21-eager-r01.json",
+      "context_sha256": "47fd6f4170c4510910bdce52e57ee19ccb54c87d91c68c93e40f70d4a40fa8ac"
+    },
+    {
+      "id": "30-eager-r01",
+      "task_id": "30",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/30-eager-r01.json",
+      "context_sha256": "89fffc47998259bee886de043a691ad5da34a8772aef05babb1718484b1652ff"
+    },
+    {
+      "id": "42-eager-r01",
+      "task_id": "42",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/42-eager-r01.json",
+      "context_sha256": "4e5cefc5d3fc24ebe9765272ebed220cd15fff7195fb83c602868c3eff6211b9"
+    },
+    {
+      "id": "20-eager-r01",
+      "task_id": "20",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/20-eager-r01.json",
+      "context_sha256": "f50c5d7cab718b12db5fa595b04f3bb050933a4d6171bec370deadcbec2cbfcd"
+    },
+    {
+      "id": "28-eager-r01",
+      "task_id": "28",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/28-eager-r01.json",
+      "context_sha256": "a1675fc51f40bcc1758e764446b649e18a4a8eac24a03e5a8e8b3ef6ff11985b"
+    },
+    {
+      "id": "11-eager-r01",
+      "task_id": "11",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/11-eager-r01.json",
+      "context_sha256": "7cc43782c2ee815e44d9ef9a3d25e7a2d7c5ca84979d96477de1c5388e132d90"
+    },
+    {
+      "id": "41-eager-r01",
+      "task_id": "41",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/41-eager-r01.json",
+      "context_sha256": "2a05f04f9e0bba55f45b0ffd026a8be013ca7ed8e008e1c46471bb1b0e850c5b"
+    },
+    {
+      "id": "40-eager-r01",
+      "task_id": "40",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/40-eager-r01.json",
+      "context_sha256": "3cab7aaad35cef6aa169db47e7a82bd8fd7d766e7f30fca525878984ca6fb6ca"
+    },
+    {
+      "id": "27-eager-r01",
+      "task_id": "27",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/27-eager-r01.json",
+      "context_sha256": "706dbdc3c27281d69c06ae5788af32b23e370131e20130190223dcc1a8381313"
+    },
+    {
+      "id": "07-eager-r01",
+      "task_id": "07",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/07-eager-r01.json",
+      "context_sha256": "a994bde0d07ff16b6a5d32239285d760510f265679ff3be819d09297e9ccd366"
+    },
+    {
+      "id": "39-eager-r01",
+      "task_id": "39",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/39-eager-r01.json",
+      "context_sha256": "44a80b89cae9fb4187c7af36b89890269e429c7d7038ff915e1b745ee6305798"
+    },
+    {
+      "id": "10-eager-r01",
+      "task_id": "10",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/10-eager-r01.json",
+      "context_sha256": "60658c2cdcb5b3d6528ab6dcd0f837b4a9e47f82424c639ae134dced9ba8a314"
+    },
+    {
+      "id": "44-eager-r01",
+      "task_id": "44",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/44-eager-r01.json",
+      "context_sha256": "41c316df810eb5a3aebe8519efdebabeb49013229a6bb558e35511d3b6097235"
+    },
+    {
+      "id": "09-eager-r01",
+      "task_id": "09",
+      "arm": "eager",
+      "repetition": 1,
+      "context": "contexts/09-eager-r01.json",
+      "context_sha256": "a3578ff2270a06998afa249f6ae813bb8cbc8ab1b0ed8fdc95e55d121293f68e"
+    }
+  ],
+  "planned_episodes": 50,
+  "max_model_requests": 50,
+  "controller_files": {
+    "controller/functional/functional_gis_baseline/__init__.py": "98bfdc01818fa2ee1008211ecf9d52316440d6ad472da3da3a6713e2858b584b",
+    "controller/functional/functional_gis_baseline/analysis_kernels.py": "f50f11b7600f76db0d89ad4597efa680c535f596cb4bedf2547d51ee9db470a1",
+    "controller/functional/functional_gis_baseline/api.py": "432bfe451699dcd716ca0977d509c76ec6f42525106a83f2c5f4a79f6ea1e837",
+    "controller/functional/functional_gis_baseline/catalog.py": "1652639057d7a5446425ff209ed466110df89eece82180e4b2f84d24264de31a",
+    "controller/functional/functional_gis_baseline/contracts.py": "52689626e3f3ddad7c3f3db9b90cdcc6bf559615291fdfd4aba09db9ae38a74b",
+    "controller/functional/functional_gis_baseline/errors.py": "2e2b2067d1f57be0d00cb9d8f3c97b80d449d9ccaccc453f7a707ddd1592cfbc",
+    "controller/functional/functional_gis_baseline/extended_contracts.py": "f9daaf6cb8d2142df1b1ee0e129f28ca544a5975523af9bceb819f94bb09c65a",
+    "controller/functional/functional_gis_baseline/functions.py": "35e06cf438764408d40cb13be9bdb9cf6a27dc325f4a5eb67a3762ded5324b97",
+    "controller/functional/functional_gis_baseline/kernels.py": "77ce81bc4fb74c6c4d40769da203e346c1f4170897534e3bf4c6e2b9c49eb068",
+    "controller/functional/functional_gis_baseline/raster_kernels.py": "00066442815c19ab244afba0f9bed8dad727539d0d18b79aeb21f2b5ea3de2d7",
+    "controller/functional/functional_gis_baseline/schema.py": "8070336a191407a6ca25d6681174781527171b82fd1588e65ce079fc45b81dff",
+    "controller/functional/functional_gis_baseline/values.py": "82c5d15756264caa1d09de032aead53d8fff8a9dbad1a58f8eb39a63e07de786",
+    "controller/functional/functional_gis_baseline/worker.py": "6b4bf94f82e6e58198a3baac3775d20b97487782901430169dac706381e2bce1",
+    "controller/sdk/geosdk/__init__.py": "9db59c1b98cd43030d8af5b5fe6f1b4cf676d48b5a56e2ab4e59ca3e72ece5aa",
+    "controller/sdk/geosdk/catalog.py": "480ead0c69b033162f64255577e9eeee809a25e32613093500bd5a82b0558960",
+    "controller/sdk/geosdk/cli.py": "b6a786464045dd79aadcd38ca323a799f3a4bbb079197c403269cc600330aedd",
+    "controller/sdk/geosdk/demo.py": "6dd6c504bc249cc8dac5929749808926e3a2dc0126ca8c4543a815d5748c4ea9",
+    "controller/sdk/geosdk/errors.py": "ecf3afc9dfe2618dbe66dd187d86b7f246f2870c0250d15c05f54a76c6e59e3f",
+    "controller/sdk/geosdk/evaluation.py": "86f84622c492affd54c350c136370e4a8725af2c4a50d132f43df976f6a3c28e",
+    "controller/sdk/geosdk/extended_contracts.py": "b9c02c6b4ff28f2cd4d7b2d238eb7abb06c52fbc6d0faae07e251d46cf95203b",
+    "controller/sdk/geosdk/extended_operations.py": "f50f11b7600f76db0d89ad4597efa680c535f596cb4bedf2547d51ee9db470a1",
+    "controller/sdk/geosdk/jobs.py": "6a5007b9c714e8305057853c8dbe2f691c2a1a9a9d8ca472f54355acc3aef663",
+    "controller/sdk/geosdk/language.py": "e7ea484bb281f286ea5cf7e09049af613bd52140c1f99f8b76663c813192fd08",
+    "controller/sdk/geosdk/llm.py": "3ec3b71d75165f9ef6999a27fcc6d27bbb377198c319516efeb70dc04d70c689",
+    "controller/sdk/geosdk/models.py": "aab100918cea3f57be010deec14c7e9c91753b72f496f1f609d7f908b77d1e03",
+    "controller/sdk/geosdk/operations.py": "86851672852b3ecc6c1e8538913c7cb438ca228be6dcb947ed8dd39e45216d2d",
+    "controller/sdk/geosdk/preview.py": "e637684b057f7ba56ae411502a3c497e65e3bbc0b48dcbbe480532b59f97e4d4",
+    "controller/sdk/geosdk/registry.py": "15fa9afdd04f73a0f4247794f2dfb018b546e77bfe6c0468051c6baa6fa3e8ec",
+    "controller/sdk/geosdk/runtime.py": "9aadc22a13ee832f04ec58835e07476bdbca67b5aa0cf343119d0c4934df23b3",
+    "controller/sdk/geosdk/sdk.py": "8ea95ca0006f8f3efc3f1118f2d5ddc6481193b08e9bafea431978a8049f9916",
+    "controller/sdk/geosdk/service.py": "335e745eba7ef30eb5b358a3151c55e290a48b5cd9a9e13db51250b8b91df914",
+    "controller/sdk/geosdk/studio.py": "7e1f5e475721e3e694c16f1bd0f2c522402d36455f420352faa4d1cd431a6fdf",
+    "controller/sdk/geosdk/validation.py": "a06f5ad42d324ace8cb696b6d429929696c778aa0e416968baeda66140965e8c",
+    "controller/sdk/geosdk/values.py": "82c5d15756264caa1d09de032aead53d8fff8a9dbad1a58f8eb39a63e07de786",
+    "controller/sdk/geosdk/worker.py": "b03a97b26d5bb960f639eb8c476676a810dd56e7602ee4e7991ec90100a84d8f",
+    "controller/sdk/geosdk_experiments/__init__.py": "627dba0dbd20e0586eea25e877fac134fe160d971e08f00adba11c93d95cd6e8",
+    "controller/sdk/geosdk_experiments/benchmark_bundle.py": "42264966ffff35c48e242859ab82b29056dc157eb0d9d6a6b30894099fa68860",
+    "controller/sdk/geosdk_experiments/benchmark_evaluation.py": "3433c2dc61f30be79902fc79a8063e453b67efd60b8ef44cc6be9eb12c99806f",
+    "controller/sdk/geosdk_experiments/bundle.py": "ab68e8f708a104df498bb4b323d34f9e8b3cfc887946138721f4440c6ace3259",
+    "controller/sdk/geosdk_experiments/cli.py": "de569619d6825b7b2a6a6c3cbc9f55c8ad5afa9f7d145cdcd7249dbd646ec3cf",
+    "controller/sdk/geosdk_experiments/execution.py": "bad426ddd6049abeecbd5c4ece0e35176c38a7a83499f1502b1ba9892117896d",
+    "controller/sdk/geosdk_experiments/pilot_evaluation.py": "613fb3398271d306d316cb593e94dd8bb412b10a3e4ce1e61356ab4f8b49fda2",
+    "controller/sdk/geosdk_experiments/pilot_output_contracts.json": "d9797c22c9e6d95e50fcc7cef3742662be372c97e11ac57ac7708af9d92e3bd1",
+    "controller/sdk/geosdk_experiments/runner.py": "62b2c028dccdd61f37cbd7cb372528f7d35c82116693f352987e710ad680ee37",
+    "controller/sdk/geosdk_experiments/worker.py": "ce5af1fd18761c1e58624f7a68624bd62557fa4866bf23ea37a198ed155a3436",
+    "controller/sdk/geosdk_research-0.1.0.dist-info/METADATA": "136701086aeb57d2cc667146fb9b57204aba64fea6324cd9753351ea733254d2",
+    "controller/sdk_worker.py": "ce5af1fd18761c1e58624f7a68624bd62557fa4866bf23ea37a198ed155a3436"
+  },
+  "host_source_files": {
+    "geosdk/__init__.py": "9db59c1b98cd43030d8af5b5fe6f1b4cf676d48b5a56e2ab4e59ca3e72ece5aa",
+    "geosdk/catalog.py": "480ead0c69b033162f64255577e9eeee809a25e32613093500bd5a82b0558960",
+    "geosdk/cli.py": "b6a786464045dd79aadcd38ca323a799f3a4bbb079197c403269cc600330aedd",
+    "geosdk/demo.py": "6dd6c504bc249cc8dac5929749808926e3a2dc0126ca8c4543a815d5748c4ea9",
+    "geosdk/errors.py": "ecf3afc9dfe2618dbe66dd187d86b7f246f2870c0250d15c05f54a76c6e59e3f",
+    "geosdk/evaluation.py": "86f84622c492affd54c350c136370e4a8725af2c4a50d132f43df976f6a3c28e",
+    "geosdk/extended_contracts.py": "b9c02c6b4ff28f2cd4d7b2d238eb7abb06c52fbc6d0faae07e251d46cf95203b",
+    "geosdk/extended_operations.py": "f50f11b7600f76db0d89ad4597efa680c535f596cb4bedf2547d51ee9db470a1",
+    "geosdk/jobs.py": "6a5007b9c714e8305057853c8dbe2f691c2a1a9a9d8ca472f54355acc3aef663",
+    "geosdk/language.py": "e7ea484bb281f286ea5cf7e09049af613bd52140c1f99f8b76663c813192fd08",
+    "geosdk/llm.py": "3ec3b71d75165f9ef6999a27fcc6d27bbb377198c319516efeb70dc04d70c689",
+    "geosdk/models.py": "aab100918cea3f57be010deec14c7e9c91753b72f496f1f609d7f908b77d1e03",
+    "geosdk/operations.py": "86851672852b3ecc6c1e8538913c7cb438ca228be6dcb947ed8dd39e45216d2d",
+    "geosdk/preview.py": "e637684b057f7ba56ae411502a3c497e65e3bbc0b48dcbbe480532b59f97e4d4",
+    "geosdk/registry.py": "15fa9afdd04f73a0f4247794f2dfb018b546e77bfe6c0468051c6baa6fa3e8ec",
+    "geosdk/runtime.py": "9aadc22a13ee832f04ec58835e07476bdbca67b5aa0cf343119d0c4934df23b3",
+    "geosdk/sdk.py": "8ea95ca0006f8f3efc3f1118f2d5ddc6481193b08e9bafea431978a8049f9916",
+    "geosdk/service.py": "335e745eba7ef30eb5b358a3151c55e290a48b5cd9a9e13db51250b8b91df914",
+    "geosdk/studio.py": "7e1f5e475721e3e694c16f1bd0f2c522402d36455f420352faa4d1cd431a6fdf",
+    "geosdk/validation.py": "a06f5ad42d324ace8cb696b6d429929696c778aa0e416968baeda66140965e8c",
+    "geosdk/values.py": "82c5d15756264caa1d09de032aead53d8fff8a9dbad1a58f8eb39a63e07de786",
+    "geosdk/worker.py": "b03a97b26d5bb960f639eb8c476676a810dd56e7602ee4e7991ec90100a84d8f",
+    "geosdk_experiments/__init__.py": "627dba0dbd20e0586eea25e877fac134fe160d971e08f00adba11c93d95cd6e8",
+    "geosdk_experiments/benchmark_bundle.py": "42264966ffff35c48e242859ab82b29056dc157eb0d9d6a6b30894099fa68860",
+    "geosdk_experiments/benchmark_evaluation.py": "3433c2dc61f30be79902fc79a8063e453b67efd60b8ef44cc6be9eb12c99806f",
+    "geosdk_experiments/bundle.py": "ab68e8f708a104df498bb4b323d34f9e8b3cfc887946138721f4440c6ace3259",
+    "geosdk_experiments/cli.py": "de569619d6825b7b2a6a6c3cbc9f55c8ad5afa9f7d145cdcd7249dbd646ec3cf",
+    "geosdk_experiments/execution.py": "bad426ddd6049abeecbd5c4ece0e35176c38a7a83499f1502b1ba9892117896d",
+    "geosdk_experiments/pilot_evaluation.py": "613fb3398271d306d316cb593e94dd8bb412b10a3e4ce1e61356ab4f8b49fda2",
+    "geosdk_experiments/pilot_output_contracts.json": "d9797c22c9e6d95e50fcc7cef3742662be372c97e11ac57ac7708af9d92e3bd1",
+    "geosdk_experiments/runner.py": "62b2c028dccdd61f37cbd7cb372528f7d35c82116693f352987e710ad680ee37",
+    "geosdk_experiments/worker.py": "ce5af1fd18761c1e58624f7a68624bd62557fa4866bf23ea37a198ed155a3436",
+    "functional_gis_baseline/__init__.py": "98bfdc01818fa2ee1008211ecf9d52316440d6ad472da3da3a6713e2858b584b",
+    "functional_gis_baseline/analysis_kernels.py": "f50f11b7600f76db0d89ad4597efa680c535f596cb4bedf2547d51ee9db470a1",
+    "functional_gis_baseline/api.py": "432bfe451699dcd716ca0977d509c76ec6f42525106a83f2c5f4a79f6ea1e837",
+    "functional_gis_baseline/catalog.py": "1652639057d7a5446425ff209ed466110df89eece82180e4b2f84d24264de31a",
+    "functional_gis_baseline/contracts.py": "52689626e3f3ddad7c3f3db9b90cdcc6bf559615291fdfd4aba09db9ae38a74b",
+    "functional_gis_baseline/errors.py": "2e2b2067d1f57be0d00cb9d8f3c97b80d449d9ccaccc453f7a707ddd1592cfbc",
+    "functional_gis_baseline/extended_contracts.py": "f9daaf6cb8d2142df1b1ee0e129f28ca544a5975523af9bceb819f94bb09c65a",
+    "functional_gis_baseline/functions.py": "35e06cf438764408d40cb13be9bdb9cf6a27dc325f4a5eb67a3762ded5324b97",
+    "functional_gis_baseline/kernels.py": "77ce81bc4fb74c6c4d40769da203e346c1f4170897534e3bf4c6e2b9c49eb068",
+    "functional_gis_baseline/raster_kernels.py": "00066442815c19ab244afba0f9bed8dad727539d0d18b79aeb21f2b5ea3de2d7",
+    "functional_gis_baseline/schema.py": "8070336a191407a6ca25d6681174781527171b82fd1588e65ce079fc45b81dff",
+    "functional_gis_baseline/values.py": "82c5d15756264caa1d09de032aead53d8fff8a9dbad1a58f8eb39a63e07de786",
+    "functional_gis_baseline/worker.py": "6b4bf94f82e6e58198a3baac3775d20b97487782901430169dac706381e2bce1"
+  },
+  "policy": {
+    "temperature": 0,
+    "repair_on": [
+      "generation_format",
+      "syntax_or_compile",
+      "execution_error",
+      "output_contract"
+    ],
+    "repair_on_wrong_result": false,
+    "offline_evaluation_feedback": false,
+    "endpoint_retries": 0,
+    "execution_backend": "local",
+    "generated_python_host_execution": true
+  }
+}

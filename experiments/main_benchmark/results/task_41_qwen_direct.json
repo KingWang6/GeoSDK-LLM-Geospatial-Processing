@@ -1,0 +1,19 @@
+{
+  "task_number": "41",
+  "original_task_id": "T01",
+  "model": "qwen",
+  "arm": "python",
+  "episode_id": "T01-python-r01",
+  "primary_correct": false,
+  "raw_correct": false,
+  "failure_stage": "execution",
+  "execution_success": false,
+  "output_success": false,
+  "raw_error_code": "EXECUTION",
+  "raw_evaluation": null,
+  "result_path": null,
+  "file_sha256": {
+    "program.py": "0b247b1efa69af9519d6b2b2c4ab3434f491ea692584135aaead210bb92f9916"
+  },
+  "archived_outcome_sha256": "4b1f60c410b08262c3ca1ef47daa159027f3200cdc2ab9ace82c3bffc433726c"
+}

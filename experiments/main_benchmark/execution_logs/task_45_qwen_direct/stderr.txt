@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-extra10-qwen-r1-v1\episodes\T05-python-r01\attempt-00\request\program.py", line 44, in <module>
+    result = result.set_crs("EPSG:32649")
+             ^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\core\generic.py", line 6434, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'set_crs'. Did you mean: 'set_axis'?

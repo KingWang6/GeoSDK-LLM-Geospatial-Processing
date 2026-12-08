@@ -1,0 +1,6 @@
+parcels = geo.vector('parcels')
+blocks = geo.vector('blocks')
+parcels_landuse0 = parcels.filter('landuse', 'eq', 0)
+parcels_with_area = parcels_landuse0.measure('parcel_area_m2', 'area')
+parcels_nearest = parcels_with_area.nearest(blocks, k=1, id_field='source_id', exclude_self=False, prefix='nearest', connections=False)
+result = parcels_nearest.select_properties('source_id', 'parcel_area_m2', 'nearest_id', 'nearest_distance')

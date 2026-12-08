@@ -1,0 +1,28 @@
+{
+  "type": "NamedResults",
+  "results": {
+    "jiangning": {
+      "type": "Raster",
+      "grid": "dsm_nj",
+      "bands": [
+        "relief_11",
+        "local_deviation_11"
+      ],
+      "crs": "EPSG:32650",
+      "numeric_atol": 1e-08,
+      "numeric_rtol": 1e-09
+    },
+    "huangshan": {
+      "type": "Raster",
+      "grid": "dsm_hs",
+      "bands": [
+        "relief_11",
+        "local_deviation_11"
+      ],
+      "crs": "EPSG:32650",
+      "numeric_atol": 1e-08,
+      "numeric_rtol": 1e-09
+    }
+  },
+  "manifest": "result.json is an object mapping each result name to a relative TIFF path"
+}

@@ -1,0 +1,27 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "field": {
+      "minLength": 1,
+      "title": "Field",
+      "type": "string"
+    },
+    "exclude_matching": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Exclude Matching"
+    }
+  },
+  "required": [
+    "field"
+  ],
+  "title": "OverlapParams",
+  "type": "object"
+}

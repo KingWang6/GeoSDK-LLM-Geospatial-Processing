@@ -1,0 +1,34 @@
+{
+  "task_number": "47",
+  "original_task_id": "T07",
+  "model": "qwen",
+  "arm": "python",
+  "episode_id": "T07-python-r01",
+  "primary_correct": false,
+  "raw_correct": false,
+  "failure_stage": "analytical_result",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 11,
+    "reference_rows": 11,
+    "fields": {
+      "relief_count": false,
+      "mean_relief_m": false,
+      "source_id": true,
+      "landuse": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/47/qwen/python/result.gpkg",
+  "file_sha256": {
+    "program.py": "868e45b37de978dcb83a9684d546d764747a827b25d58d0e33640d9e9f4cbd2c",
+    "result.gpkg": "839c5574d636645b686750ae277f8077542073d2078b8fe6f3b594842189f685"
+  },
+  "archived_outcome_sha256": "18878187dab4f70162cb157f97331f043ffbd7f333aabdd9ff3922ac1931a5a1"
+}

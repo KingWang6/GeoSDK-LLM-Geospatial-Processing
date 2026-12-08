@@ -1,0 +1,69 @@
+{
+  "task_id": "44",
+  "original_task_id": "T04",
+  "category": "Vector",
+  "task_description": "44｜道路到最近服务点的距离与道路长度\r\n\r\n输入资源：streets, offices。矢量输入按源行号写入source_id；输入已统一到公开资源目录中的投影坐标系。最近服务点按整条道路几何最短距离选取，平局选较小source_id。\r\n距离、长度、面积均按EPSG:32651投影平面单位计算。仅输出契约指定字段，不输出额外字段。交付单个GeoPackage图层或GeoTIFF，保持输入几何/栅格网格；不使用源目录已有Result/result作为答案。\r\n\r\n输出契约：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"source_id\",\r\n    \"length_m\",\r\n    \"nearest_id\",\r\n    \"nearest_distance\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"source_id\"\r\n  ],\r\n  \"exact_fields\": [\r\n    \"source_id\",\r\n    \"nearest_id\"\r\n  ],\r\n  \"crs\": \"EPSG:32651\",\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-05,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"layer_policy\": \"one GeoPackage layer\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "streets",
+      "type": "Vector",
+      "revision": "source-074d7ccaab48eae2",
+      "path": "inputs/resource_000.gpkg",
+      "title": "streets",
+      "sha256": "074d7ccaab48eae2f92712f772ecd5c6d03bffb1fb4b82fb067f16abdb90cfb6",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32651",
+        "geometry_types": [
+          "LineString"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "offices",
+      "type": "Vector",
+      "revision": "source-278bc852e8ee1c7e",
+      "path": "inputs/resource_001.gpkg",
+      "title": "offices",
+      "sha256": "278bc852e8ee1c7e6d190441a202b07c8074b11fc9dc07a4ebcbef6bf5f007ad",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32651",
+        "geometry_types": [
+          "Point"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "source_id",
+      "length_m",
+      "nearest_id",
+      "nearest_distance"
+    ],
+    "key_fields": [
+      "source_id"
+    ],
+    "exact_fields": [
+      "source_id",
+      "nearest_id"
+    ],
+    "crs": "EPSG:32651",
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-05,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "layer_policy": "one GeoPackage layer"
+  },
+  "reference_path": "private/44/result.gpkg"
+}

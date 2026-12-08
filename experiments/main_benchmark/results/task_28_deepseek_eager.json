@@ -1,0 +1,73 @@
+{
+  "episode_id": "28-eager-r01",
+  "task_id": "28",
+  "arm": "eager",
+  "repetition": 1,
+  "raw_correct": false,
+  "reevaluated_correct": true,
+  "changed": true,
+  "infrastructure_error": false,
+  "original_evaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 4,
+    "reference_rows": 4,
+    "fields": {
+      "elevation_mean": true,
+      "grid_id": true,
+      "n_ndwi10": true,
+      "ndwi_mean": true,
+      "n_dsm30": true
+    },
+    "geometry_equal": false,
+    "max_geometry_distance": 2.0954757928848267e-09,
+    "max_geometry_difference_area": 8.015194907784462e-06
+  },
+  "reevaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 4,
+    "reference_rows": 4,
+    "fields": {
+      "ndwi_mean": true,
+      "grid_id": true,
+      "n_ndwi10": true,
+      "elevation_mean": true,
+      "n_dsm30": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 2.0954757928848267e-09,
+    "max_geometry_difference_area": 8.015194907784462e-06,
+    "raw_geometry_equal": false,
+    "geometry_correction": "fixed_precision_boundary_band_v2",
+    "coordinate_distance_limit_unchanged": 1e-07,
+    "comparison_precision": 1e-08,
+    "normalization": "Both valid geometries normalized in memory; files and attributes unchanged",
+    "geometry_pairs": [
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.004081000000062831,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.004081000000062831,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.004081000000062831,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.004081000000062831,
+        "passed": true
+      }
+    ]
+  }
+}

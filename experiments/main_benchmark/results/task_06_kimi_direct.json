@@ -1,0 +1,34 @@
+{
+  "task_number": "06",
+  "original_task_id": "J06",
+  "model": "kimi",
+  "arm": "python",
+  "episode_id": "J06-python-r01",
+  "primary_correct": true,
+  "raw_correct": true,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 87,
+    "reference_rows": 87,
+    "fields": {
+      "rank": true,
+      "from_id": true,
+      "distance_m": true,
+      "to_id": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/06/kimi/python/result.gpkg",
+  "file_sha256": {
+    "program.py": "bc5d24ef8bebc2dfe7d41b1c641ebad73e9369a1147f667ed7d92170db59462f",
+    "result.gpkg": "68ef70d2c8c57d4ae5ab185aca4e28006449f84e155bff79b126cfff79b58e90"
+  },
+  "archived_outcome_sha256": "caec9130df4eadede2ffc4cd4a8c8d2e9746e49f8bc21e2f5360f2c69b6f68e0"
+}

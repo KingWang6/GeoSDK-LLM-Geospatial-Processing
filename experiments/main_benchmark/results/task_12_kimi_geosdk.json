@@ -1,0 +1,35 @@
+{
+  "task_number": "12",
+  "original_task_id": "K04",
+  "model": "kimi",
+  "arm": "sdk",
+  "episode_id": "K04-sdk-r01",
+  "primary_correct": true,
+  "raw_correct": true,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 8,
+    "reference_rows": 8,
+    "fields": {
+      "water_dist_m": true,
+      "source_id": true,
+      "nearest_water_id": true,
+      "green50_m2": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/12/kimi/sdk/result.gpkg",
+  "file_sha256": {
+    "program.py": "3f5ad3337acc8d9dbfc7ac894198f268dc71711faa93894c1535300b6dc955ec",
+    "graph.json": "98cc34a600f0c76faa01ddef1d460a5bc11d51b58b695d1dc4ad22c93bc58981",
+    "result.gpkg": "190c4951b2505769eb4d5066a40df3f220cbe43457a91ce7ae4bd0ee17152120"
+  },
+  "archived_outcome_sha256": "4c4b2f92d8772acb8a806a50bb9a5dad8b51b6ed218fc2c6a26f4e08d518ed2e"
+}

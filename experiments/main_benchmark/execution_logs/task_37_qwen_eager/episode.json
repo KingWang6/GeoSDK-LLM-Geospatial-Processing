@@ -1,0 +1,53 @@
+{
+  "id": "37-eager-r01",
+  "task_id": "37",
+  "arm": "eager",
+  "repetition": 1,
+  "context": "contexts/37-eager-r01.json",
+  "context_sha256": "f2a871345fc139a60d67fbb0fb71fc6d07dfafc62cdcf1b5cccbe4f181dda2dd",
+  "model_requests": 1,
+  "elapsed_s": 0.09573050000471994,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": false,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "error": {
+      "code": "SYNTAX",
+      "message": "Python syntax parsing failed",
+      "details": {
+        "reason": "invalid character '−' (U+2212) (program.py, line 42)"
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": false,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "error": {
+      "code": "SYNTAX",
+      "message": "Python syntax parsing failed",
+      "details": {
+        "reason": "invalid character '−' (U+2212) (program.py, line 42)"
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 14.787987899995642,
+  "provider_reported_usage": {
+    "prompt_tokens": 13811,
+    "completion_tokens": 2245,
+    "total_tokens": 16056
+  },
+  "requests_with_usage": 1
+}

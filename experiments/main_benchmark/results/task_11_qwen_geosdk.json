@@ -1,0 +1,36 @@
+{
+  "task_number": "11",
+  "original_task_id": "K03",
+  "model": "qwen",
+  "arm": "sdk",
+  "episode_id": "K03-sdk-r01",
+  "primary_correct": true,
+  "raw_correct": false,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 1,
+    "reference_rows": 1,
+    "fields": {
+      "covered_ratio": true,
+      "campus_m2": true,
+      "uncovered_total_m2": true,
+      "patch_m2": true,
+      "patch_id": true
+    },
+    "geometry_equal": false,
+    "max_geometry_distance": 118.35402807902591,
+    "max_geometry_difference_area": 2.5280076606859015e-08
+  },
+  "result_path": "outputs/experiment50-records/artifacts/11/qwen/sdk/result.gpkg",
+  "file_sha256": {
+    "program.py": "ffbd10eb3b69065eb5b152f925afbd9254b00da98df39273372d0acb9d0a70d6",
+    "graph.json": "d9c73e3a873e87e74f2d83c1d0592ccb53659725c890efc85df186ab6908c0a4",
+    "result.gpkg": "530ec3426c05a49bf93c4a458eab746e26eb11135f1ebdafb4b6e8863c509a03"
+  },
+  "archived_outcome_sha256": "0e8779ad536f57eaf4026313e33e22adee2e5c853ee9f0762f348b92ed95c52c"
+}

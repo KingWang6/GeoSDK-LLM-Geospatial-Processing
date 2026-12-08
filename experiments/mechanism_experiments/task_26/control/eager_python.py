@@ -1,0 +1,16 @@
+v0 = read_vector(resource_id='campus')
+v1 = read_vector(resource_id='sports')
+v2 = read_vector(resource_id='green')
+v3 = reproject_vector(collection=v0, crs='EPSG:32650')
+v4 = reproject_vector(collection=v1, crs='EPSG:32650')
+v5 = reproject_vector(collection=v2, crs='EPSG:32650')
+v6 = vector_grid(collection=v3, columns=2, rows=2, field='grid_id')
+v7 = clip_vector(collection=v6, zones=v3)
+v8 = vector_measure(collection=v7, field='campus_area_m2', metric='area')
+v9 = vector_dissolve(collection=v4, by=[])
+v10 = vector_dissolve(collection=v5, by=[])
+v11 = vector_overlap_area(collection=v8, other=v9, field='sport_area_m2', exclude_matching=None)
+v12 = vector_overlap_area(collection=v11, other=v10, field='green_area_m2', exclude_matching=None)
+v13 = select_fields(collection=v12, names=['grid_id', 'campus_area_m2', 'sport_area_m2', 'green_area_m2'])
+result = v13
+

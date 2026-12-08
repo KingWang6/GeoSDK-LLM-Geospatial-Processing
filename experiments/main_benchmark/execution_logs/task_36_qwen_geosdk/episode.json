@@ -1,0 +1,89 @@
+{
+  "id": "R06-sdk-r01",
+  "task_id": "R06",
+  "arm": "sdk",
+  "repetition": 1,
+  "context": "contexts/R06-sdk-r01.json",
+  "context_sha256": "d87cd65e63fe7eab849f572e5598c42db0363a15457e7039986606e8a339c052",
+  "model_requests": 1,
+  "elapsed_s": 69.5057442999987,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 12.489811299999928,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 65,
+      "reference_rows": 65,
+      "fields": {
+        "source_id": true,
+        "corridor_m2": true,
+        "n_pair": true,
+        "nov_mean": true,
+        "may_mean": true,
+        "delta_mean": true,
+        "inside_length_m": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 12.489811299999928,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 65,
+      "reference_rows": 65,
+      "fields": {
+        "source_id": true,
+        "corridor_m2": true,
+        "n_pair": true,
+        "nov_mean": true,
+        "may_mean": true,
+        "delta_mean": true,
+        "inside_length_m": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 55.055487800000265,
+  "provider_reported_usage": {
+    "prompt_tokens": 11461,
+    "completion_tokens": 10643,
+    "total_tokens": 22104
+  },
+  "requests_with_usage": 1
+}

@@ -1,0 +1,22 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": null,
+  "execution_success": true,
+  "output_success": false,
+  "correct": false,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 0.8585056000010809,
+    "infrastructure_error": false,
+    "diagnostic": ""
+  },
+  "error": {
+    "code": "OUTPUT_CONTRACT",
+    "message": "Write the documented self-contained GeoTIFF/GeoPackage/JSON output at the output target; named manifests must reference existing relative artifacts; maximum 250MB",
+    "details": {}
+  }
+}

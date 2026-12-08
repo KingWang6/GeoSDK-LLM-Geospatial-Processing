@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-extra10-qwen-r1-v1\episodes\T03-python-r01\attempt-00\request\program.py", line 22, in <module>
+    office_counts = joined.groupby("index_right")["source_id"].count()
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\core\groupby\generic.py", line 3002, in __getitem__
+    return super().__getitem__(key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\core\base.py", line 241, in __getitem__
+    raise KeyError(f"Column not found: {key}")
+KeyError: 'Column not found: source_id'

@@ -1,0 +1,30 @@
+{
+  "schema_version": "geosdk.catalog/1",
+  "resources": [
+    {
+      "id": "dsm_hs",
+      "type": "Raster",
+      "revision": "candidate-fc2b0b11fc11a45e",
+      "path": "inputs/resource_000.tif",
+      "title": "dsm_hs",
+      "sha256": "fc2b0b11fc11a45e1d984b06d94cfe1a408b2ed8a88a9aa472e919dfab18bc72",
+      "raster": {
+        "bands": [
+          "Elevation"
+        ],
+        "crs": "EPSG:32650",
+        "width": 340,
+        "height": 340,
+        "transform": [
+          30.0,
+          0.0,
+          607560.0,
+          0.0,
+          -30.0,
+          3337800.0
+        ]
+      },
+      "vector": null
+    }
+  ]
+}

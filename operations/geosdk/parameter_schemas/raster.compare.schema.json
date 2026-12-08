@@ -1,0 +1,37 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "scalar": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Scalar"
+    },
+    "predicate": {
+      "enum": [
+        "lt",
+        "le",
+        "eq",
+        "ne",
+        "ge",
+        "gt"
+      ],
+      "title": "Predicate",
+      "type": "string"
+    }
+  },
+  "required": [
+    "predicate"
+  ],
+  "title": "CompareParams",
+  "type": "object"
+}

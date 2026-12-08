@@ -1,0 +1,83 @@
+{
+  "id": "32-eager-r01",
+  "task_id": "32",
+  "arm": "eager",
+  "repetition": 1,
+  "context": "contexts/32-eager-r01.json",
+  "context_sha256": "c6b4be362aeefb2f7abee34a05584aac1e63b2a4cc3bda1eb439684626ddeb84",
+  "model_requests": 1,
+  "elapsed_s": 14.493543399992632,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 7.83206000001519,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 65,
+      "reference_rows": 65,
+      "fields": {
+        "n_pair": true,
+        "decrease_ratio": true,
+        "source_id": true,
+        "n_decrease": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 7.83206000001519,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 65,
+      "reference_rows": 65,
+      "fields": {
+        "n_pair": true,
+        "decrease_ratio": true,
+        "source_id": true,
+        "n_decrease": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 36.23885550000705,
+  "provider_reported_usage": {
+    "prompt_tokens": 14475,
+    "completion_tokens": 6536,
+    "total_tokens": 21011
+  },
+  "requests_with_usage": 1
+}

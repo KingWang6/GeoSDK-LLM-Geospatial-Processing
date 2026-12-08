@@ -1,0 +1,322 @@
+{
+  "source_root": "<USER_HOME>\\Downloads\\数据",
+  "source_type": "Legacy GIS textbook exercise data supplied by the user",
+  "selection": "Input datasets only; source Result/result outputs excluded",
+  "preparation": "Vectors: source row ID, selected fields and reprojection; rasters: nearest-neighbor reprojection to EPSG:32649 with nodata preserved. MIF source CRS is the embedded unnamed MapInfo geographic WGS84-like definition.",
+  "quality_decisions": [
+    "Chp3/Ex1/Parcels.shp has 3525 records; two null geometries (source rows 3519 and 3521) were excluded, leaving 3523 geometry-bearing records with original source_id preserved.",
+    "LANDUSE_CO values are source strings 0 and 1; normalized landuse was cast to integer before filtering.",
+    "The supplied MIF files carry an unnamed MapInfo geographic CRS with WGS84-like ellipsoid, reprojected as declared by GDAL/PROJ to EPSG:32651.",
+    "Chp13/ex2 northern and southern roads have different declared source CRS; each was independently reprojected to EPSG:32649 before distance measurements.",
+    "Source Result/result folders were not used; no geographic accuracy claim is made for the legacy textbook coordinates."
+  ],
+  "sources": {
+    "blocks": {
+      "source": "Chp3/Ex1/Blocks.shp",
+      "source_files": [
+        {
+          "path": "Chp3/Ex1/Blocks.shp",
+          "bytes": 155020,
+          "sha256": "bbeaaf3a5e4360a459df80fa3a6d59dfc26154b7406397fb5f35dcb7c479a201"
+        },
+        {
+          "path": "Chp3/Ex1/Blocks.shx",
+          "bytes": 1852,
+          "sha256": "a054784e50c89530c0dd9dd1bcf011cd42f5dfb17fc1c586598c9ed08bd6d465"
+        },
+        {
+          "path": "Chp3/Ex1/Blocks.dbf",
+          "bytes": 10455,
+          "sha256": "d17c016589c2758fd980a751367768417a208e4bd6ed95bc1679f951ce19e5db"
+        },
+        {
+          "path": "Chp3/Ex1/Blocks.prj",
+          "bytes": 478,
+          "sha256": "d9ac19037f81a8d3045b08a6880c54430cd6f4d0e2f323f6530a1e36ba1651b2"
+        }
+      ],
+      "prepared_sha256": "33ffebd6a808961ebd29d878738ff9ce6bd9c4bb6dda5b853ac5d2bc275e8d7b",
+      "prepared_bytes": 286720
+    },
+    "parcels": {
+      "source": "Chp3/Ex1/Parcels.shp",
+      "source_files": [
+        {
+          "path": "Chp3/Ex1/Parcels.shp",
+          "bytes": 732980,
+          "sha256": "9e73b622b938a7e11e6af11836f3ef658e35f0effdd905e528cffaa72a58b09c"
+        },
+        {
+          "path": "Chp3/Ex1/Parcels.shx",
+          "bytes": 28300,
+          "sha256": "c8a396f86961d53fba1d8cf97ca4bd3f50582960b84ef46e12361be6a0093100"
+        },
+        {
+          "path": "Chp3/Ex1/Parcels.dbf",
+          "bytes": 296390,
+          "sha256": "9e29ac07cf994a0ac3470b60c888dda5a5f31726c0d1f641058222853e5d5a9d"
+        },
+        {
+          "path": "Chp3/Ex1/Parcels.prj",
+          "bytes": 478,
+          "sha256": "d9ac19037f81a8d3045b08a6880c54430cd6f4d0e2f323f6530a1e36ba1651b2"
+        }
+      ],
+      "prepared_sha256": "70f484e6730b5297283389b876125e2b0a098e7c413be71873a89db8a0a307ab",
+      "prepared_bytes": 1179648
+    },
+    "districts": {
+      "source": "Chp5/Ex1/QXJM.MIF",
+      "source_files": [
+        {
+          "path": "Chp5/Ex1/QXJM.MIF",
+          "bytes": 12285,
+          "sha256": "27a292524d8aaadb41630816570cc4cfc464a96e5bb41adaf0bd9a402556f62d"
+        },
+        {
+          "path": "Chp5/Ex1/QXJM.MID",
+          "bytes": 142,
+          "sha256": "e891b5c49a55c2bd1cff75e5d6b28b9312eb022f6652bd6ccb1f7f9a349f09da"
+        }
+      ],
+      "prepared_sha256": "272c84ee4136d9c0aa09fc0c899ee30c7011453a8aaaeea8b3aa7f46a93012cd",
+      "prepared_bytes": 110592
+    },
+    "offices": {
+      "source": "Chp5/Ex1/QXZF.MIF",
+      "source_files": [
+        {
+          "path": "Chp5/Ex1/QXZF.MIF",
+          "bytes": 477,
+          "sha256": "2b768731861117facdd7e571f6a8c33c4fe4441b1b1d3d558be76055ee735ecc"
+        },
+        {
+          "path": "Chp5/Ex1/QXZF.MID",
+          "bytes": 80,
+          "sha256": "c680a55915d56c174ec77a87ec485b4d1ef1bfcba01eda9f8616789c53d9d559"
+        }
+      ],
+      "prepared_sha256": "278bc852e8ee1c7e6d190441a202b07c8074b11fc9dc07a4ebcbef6bf5f007ad",
+      "prepared_bytes": 98304
+    },
+    "streets": {
+      "source": "Chp5/Ex1/DL.MIF",
+      "source_files": [
+        {
+          "path": "Chp5/Ex1/DL.MIF",
+          "bytes": 9889,
+          "sha256": "c24fc80234fc663d6401fed93a908fe87e272bb197fc49b67279d8b9c3a263c1"
+        },
+        {
+          "path": "Chp5/Ex1/DL.MID",
+          "bytes": 449,
+          "sha256": "4239fa9bed7da886d541f35358d246a03570adaa2ec81b3abdac01179c72596c"
+        }
+      ],
+      "prepared_sha256": "074d7ccaab48eae2f92712f772ecd5c6d03bffb1fb4b82fb067f16abdb90cfb6",
+      "prepared_bytes": 106496
+    },
+    "north_roads": {
+      "source": "Chp13/ex2/road_north.shp",
+      "source_files": [
+        {
+          "path": "Chp13/ex2/road_north.shp",
+          "bytes": 51180,
+          "sha256": "62df8c3bdd8e977c0e6935a8380f9b94710a55e1a6263473df4f49eeb8149ffb"
+        },
+        {
+          "path": "Chp13/ex2/road_north.shx",
+          "bytes": 3212,
+          "sha256": "45eb7372ad5d3384aef27bbfcda7e6305c2f8afd615b82f059f504fabcf5efb6"
+        },
+        {
+          "path": "Chp13/ex2/road_north.dbf",
+          "bytes": 41588,
+          "sha256": "b195a5eda382cef71fd7163f3036b06d4a2ccbad144107e3b0265580439058f1"
+        },
+        {
+          "path": "Chp13/ex2/road_north.prj",
+          "bytes": 397,
+          "sha256": "9937a76ab317415e388d3a0b3911e7a83a818eb716db679b5671463c443e846a"
+        }
+      ],
+      "prepared_sha256": "64d453931d2e55debb7e5e9bde4869dbad523b341fcc9a7503a3c2e2aa99d40e",
+      "prepared_bytes": 180224
+    },
+    "south_roads": {
+      "source": "Chp13/ex2/road_south_dl.shp",
+      "source_files": [
+        {
+          "path": "Chp13/ex2/road_south_dl.shp",
+          "bytes": 46724,
+          "sha256": "72c9e128838f038977be45fe0f723be41906ac78c4e0d4fe2dfc7aae81719eb0"
+        },
+        {
+          "path": "Chp13/ex2/road_south_dl.shx",
+          "bytes": 3076,
+          "sha256": "811b61c4b1de1bfda9b324282a87363da6e821d174643f43d969878cbba0d5ae"
+        },
+        {
+          "path": "Chp13/ex2/road_south_dl.dbf",
+          "bytes": 39786,
+          "sha256": "30ea03899b81c2814b45977a9654b594044c24036276ee0e92d12a2ab372c7b7"
+        },
+        {
+          "path": "Chp13/ex2/road_south_dl.prj",
+          "bytes": 142,
+          "sha256": "4992d3e3fad530a87eca456f7330d82c0677eb014acc834e36b0d835cbbd6c5c"
+        }
+      ],
+      "prepared_sha256": "4cf3636d05ef5f2b1b8f3be46dc87cb1ada93e5edbcadbcaf8c36afd0c7ed6c2",
+      "prepared_bytes": 167936
+    },
+    "landuse": {
+      "source": "Chp13/ex3/landuse.shp",
+      "source_files": [
+        {
+          "path": "Chp13/ex3/landuse.shp",
+          "bytes": 7244,
+          "sha256": "bb1cc167682eae862c4f2e5e750f6599df32ef5afa99b12f52bbab4a596a713a"
+        },
+        {
+          "path": "Chp13/ex3/landuse.shx",
+          "bytes": 188,
+          "sha256": "6cc7de9e953628add4864ac07cc15c7520c1f85616109060d3790ebc4ba59198"
+        },
+        {
+          "path": "Chp13/ex3/landuse.dbf",
+          "bytes": 1347,
+          "sha256": "e3994509b2e1d94a7e970cca37d9e8d6aa21dbad2d741dfb96664748e55edfd2"
+        },
+        {
+          "path": "Chp13/ex3/landuse.prj",
+          "bytes": 142,
+          "sha256": "4992d3e3fad530a87eca456f7330d82c0677eb014acc834e36b0d835cbbd6c5c"
+        }
+      ],
+      "prepared_sha256": "e4445caa5cb998543806462d92b4d2f5adb9b82f30f10f4eadd279122cf98bb9",
+      "prepared_bytes": 106496
+    },
+    "landuse_dem": {
+      "source": "Chp13/ex3/dem",
+      "source_files": [
+        {
+          "path": "Chp13/ex3/dem/dblbnd.adf",
+          "bytes": 32,
+          "sha256": "8d53639419482bd23118efa9f9127ba8e74d2fc0b04535c77c906886b1eb2208"
+        },
+        {
+          "path": "Chp13/ex3/dem/hdr.adf",
+          "bytes": 308,
+          "sha256": "6e671120b018ee7ab0646a3002b83deb95633e9cd48c5d31e608e32f16451ed6"
+        },
+        {
+          "path": "Chp13/ex3/dem/prj.adf",
+          "bytes": 325,
+          "sha256": "f1b00dd4278f60c10aeb65fea9123f6bfdd60c82fc5e8dce33045a5396fb4254"
+        },
+        {
+          "path": "Chp13/ex3/dem/sta.adf",
+          "bytes": 32,
+          "sha256": "108858f8dab947bdeb09f7016e66f3af0fc9631e811d6a427395e275339396d5"
+        },
+        {
+          "path": "Chp13/ex3/dem/vat.adf",
+          "bytes": 15888,
+          "sha256": "a1a020a5a9aa6f40c3e664500d603906ceb87d2b143b9b16cb9b56b3f8b33179"
+        },
+        {
+          "path": "Chp13/ex3/dem/w001001.adf",
+          "bytes": 2065146,
+          "sha256": "f829fbc1ea38e96eb24bd4bd73b1bef9d8b6892c365a3affe6d74c15f64ecb0a"
+        },
+        {
+          "path": "Chp13/ex3/dem/w001001x.adf",
+          "bytes": 2748,
+          "sha256": "81114e441a6cb946a0fd959865223385bf2a33db430df5f8e6eda794bf8a3b09"
+        }
+      ],
+      "prepared_sha256": "cca9eb9bb0ac9f20a3fe595ce2fe48b80b200122e8f924021e09126046358888",
+      "prepared_bytes": 3247346
+    },
+    "terrain_dem": {
+      "source": "Chp11/Ex1/dem",
+      "source_files": [
+        {
+          "path": "Chp11/Ex1/dem/dblbnd.adf",
+          "bytes": 32,
+          "sha256": "8ffca4ea7142da9427d745155d29f220759fae4359807d927f834f830209639e"
+        },
+        {
+          "path": "Chp11/Ex1/dem/hdr.adf",
+          "bytes": 308,
+          "sha256": "d36b12ed88b6bbb9a26022106451b389c45c340c805ff7fdfc9fc7930dc00fa6"
+        },
+        {
+          "path": "Chp11/Ex1/dem/prj.adf",
+          "bytes": 1050,
+          "sha256": "31348856053fcd40dcaabe0b1c919bc0a031d7271b82b15dc3b938a6f0b53dd1"
+        },
+        {
+          "path": "Chp11/Ex1/dem/sta.adf",
+          "bytes": 32,
+          "sha256": "f5f184c6e55a9dfa8d0ea851c4bc58bac74497b524a6ab10678dc0a3eb2b02f9"
+        },
+        {
+          "path": "Chp11/Ex1/dem/w001001.adf",
+          "bytes": 897280,
+          "sha256": "6521cafbbc74b152447a81c69499e938489fccb367aa428d3dada7699d513a55"
+        },
+        {
+          "path": "Chp11/Ex1/dem/w001001x.adf",
+          "bytes": 4948,
+          "sha256": "f22bb2380b79e94d1b63b729f050bbc39fe6ee9cf4f5ffb2a98e127953fed8b8"
+        }
+      ],
+      "prepared_sha256": "bf888e37a35ad8c7f223ed39d2796d0cd6a06772bc9a87df999109d00c271a40",
+      "prepared_bytes": 2011826
+    },
+    "tutorial_dem": {
+      "source": "Chp3/Tutor/Raster/dem1",
+      "source_files": [
+        {
+          "path": "Chp3/Tutor/Raster/dem1/dblbnd.adf",
+          "bytes": 32,
+          "sha256": "be81e4ac0c82b94ef9c14ae13942ab844e09864a4549ee7cabc1f22d0f3bc95a"
+        },
+        {
+          "path": "Chp3/Tutor/Raster/dem1/hdr.adf",
+          "bytes": 308,
+          "sha256": "fca214feb95f4fe634469296523aec1f837a05ddf3ee8119cdd47dce0b031e9e"
+        },
+        {
+          "path": "Chp3/Tutor/Raster/dem1/prj.adf",
+          "bytes": 135,
+          "sha256": "3c2fa904a7da3d82d2bf493ecadbd970dda1cc72340cb68328b837852968f602"
+        },
+        {
+          "path": "Chp3/Tutor/Raster/dem1/sta.adf",
+          "bytes": 32,
+          "sha256": "ac0e81f73ca09233d449e65bf0732a3b0234edac7915cbd0ab1a2649018309f2"
+        },
+        {
+          "path": "Chp3/Tutor/Raster/dem1/vat.adf",
+          "bytes": 2864,
+          "sha256": "99013f9d703ee54360d8dbafba42df438bd3943e3dbde51038affea4dce52a24"
+        },
+        {
+          "path": "Chp3/Tutor/Raster/dem1/w001001.adf",
+          "bytes": 87046,
+          "sha256": "68c90c0ae6b8718a5f99454d492d15f052a5317289e8f55f8eb65a21b13db4eb"
+        },
+        {
+          "path": "Chp3/Tutor/Raster/dem1/w001001x.adf",
+          "bytes": 3244,
+          "sha256": "f6a92618d65a54ae03b0ba52a1dd717703b85690de2bdf5261bb4ea2c5bfca11"
+        }
+      ],
+      "prepared_sha256": "d15ed1fb65e710ec81370e471dddcd91e239de4606b39b4e1f009e60520353d4",
+      "prepared_bytes": 349946
+    }
+  }
+}

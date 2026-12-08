@@ -1,0 +1,75 @@
+{
+  "schema_version": "geosdk.catalog/1",
+  "resources": [
+    {
+      "id": "aoi_nj",
+      "type": "Vector",
+      "revision": "candidate-7c9175b56ccd3ad2",
+      "path": "inputs/resource_000.gpkg",
+      "title": "aoi_nj",
+      "sha256": "7c9175b56ccd3ad20f7733ec3d532ce049eef84199d1f2e2bd3e7e8b48623afd",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "img_may",
+      "type": "Raster",
+      "revision": "candidate-269ac75b04efa18d",
+      "path": "inputs/resource_001.tif",
+      "title": "img_may",
+      "sha256": "269ac75b04efa18da7f9ef1262a9c8b1d9b0ad3c1feec7fb6bd441ded92dec54",
+      "raster": {
+        "bands": [
+          "B3",
+          "B4",
+          "B8"
+        ],
+        "crs": "EPSG:32650",
+        "width": 1020,
+        "height": 1020,
+        "transform": [
+          10.0,
+          0.0,
+          665100.0,
+          0.0,
+          -10.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    },
+    {
+      "id": "dsm_nj",
+      "type": "Raster",
+      "revision": "candidate-f8abfc608741ac60",
+      "path": "inputs/resource_002.tif",
+      "title": "dsm_nj",
+      "sha256": "f8abfc608741ac60849cc5dbd7b2cb9884af7e5087e237d3a06d172400d28722",
+      "raster": {
+        "bands": [
+          "Elevation"
+        ],
+        "crs": "EPSG:32650",
+        "width": 340,
+        "height": 340,
+        "transform": [
+          30.0,
+          0.0,
+          665100.0,
+          0.0,
+          -30.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    }
+  ]
+}

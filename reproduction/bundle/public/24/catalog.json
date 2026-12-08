@@ -1,0 +1,59 @@
+{
+  "schema_version": "geosdk.catalog/1",
+  "resources": [
+    {
+      "id": "district",
+      "type": "Vector",
+      "revision": "candidate-cf99c7b4f387d44b",
+      "path": "inputs/resource_000.gpkg",
+      "title": "district",
+      "sha256": "cf99c7b4f387d44bc7446403573b3ab0f364c377858570aaed2dabf780dc55c7",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "bus_routes",
+      "type": "Vector",
+      "revision": "candidate-25d276eca71cb7de",
+      "path": "inputs/resource_001.gpkg",
+      "title": "bus_routes",
+      "sha256": "25d276eca71cb7de4346e7aa26f68c7165a1220e25fe59664342467754ce81ee",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "LineString"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "metro",
+      "type": "Vector",
+      "revision": "candidate-21d858ef40e8002f",
+      "path": "inputs/resource_002.gpkg",
+      "title": "metro",
+      "sha256": "21d858ef40e8002fd3cd2c0af1203f1a6d23a52b0722aec170ae0224ef14693b",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Point"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ]
+}

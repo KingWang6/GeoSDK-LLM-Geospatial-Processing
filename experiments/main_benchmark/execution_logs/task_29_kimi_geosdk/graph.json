@@ -1,0 +1,131 @@
+{
+  "schema_version": "geosdk.graph/1",
+  "operator_set": "geosdk.ops/1",
+  "resources": [
+    {
+      "id": "dsm_hs",
+      "type": "Raster",
+      "revision": "candidate-fc2b0b11fc11a45e",
+      "sha256": "fc2b0b11fc11a45e1d984b06d94cfe1a408b2ed8a88a9aa472e919dfab18bc72"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "operator": "geo:raster.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "dsm_hs"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n2",
+      "operator": "geo:raster.select:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "names": [
+          "Elevation"
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n3",
+      "operator": "geo:raster.focal:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "statistic": "max",
+        "size": 7
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n4",
+      "operator": "geo:raster.focal:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "statistic": "min",
+        "size": 7
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n5",
+      "operator": "geo:raster.subtract:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n3"
+        },
+        "other": {
+          "kind": "node",
+          "ref": "n4"
+        }
+      },
+      "params": {
+        "scalar": null
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n6",
+      "operator": "geo:raster.reclassify:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n5"
+        }
+      },
+      "params": {
+        "breaks": [
+          100.0,
+          200.0
+        ],
+        "values": [
+          1.0,
+          2.0,
+          3.0
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n7",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n6"
+        }
+      },
+      "params": {
+        "names": [
+          "relief_class_7"
+        ]
+      },
+      "output_type": "Raster"
+    }
+  ],
+  "outputs": {
+    "result": {
+      "kind": "node",
+      "ref": "n7"
+    }
+  }
+}

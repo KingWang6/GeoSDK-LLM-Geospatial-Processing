@@ -1,0 +1,83 @@
+{
+  "schema_version": "geosdk.graph/1",
+  "operator_set": "geosdk.ops/1",
+  "resources": [
+    {
+      "id": "terrain_dem",
+      "type": "Raster",
+      "revision": "source-bf888e37a35ad8c7",
+      "sha256": "bf888e37a35ad8c7f223ed39d2796d0cd6a06772bc9a87df999109d00c271a40"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "operator": "geo:raster.load:v1",
+      "inputs": {},
+      "params": {
+        "resource_id": "terrain_dem"
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n2",
+      "operator": "geo:raster.terrain:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n1"
+        }
+      },
+      "params": {
+        "metric": "slope",
+        "band": "Elevation",
+        "z_factor": 1.0
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n3",
+      "operator": "geo:raster.reclassify:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n2"
+        }
+      },
+      "params": {
+        "breaks": [
+          5.0,
+          15.0
+        ],
+        "values": [
+          1.0,
+          2.0,
+          3.0
+        ]
+      },
+      "output_type": "Raster"
+    },
+    {
+      "id": "n4",
+      "operator": "geo:raster.rename:v1",
+      "inputs": {
+        "image": {
+          "kind": "node",
+          "ref": "n3"
+        }
+      },
+      "params": {
+        "names": [
+          "slope_class"
+        ]
+      },
+      "output_type": "Raster"
+    }
+  ],
+  "outputs": {
+    "result": {
+      "kind": "node",
+      "ref": "n4"
+    }
+  }
+}

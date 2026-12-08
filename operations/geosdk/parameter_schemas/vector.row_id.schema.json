@@ -1,0 +1,17 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "field": {
+      "default": "row_id",
+      "title": "Field",
+      "type": "string"
+    },
+    "start": {
+      "default": 1,
+      "title": "Start",
+      "type": "integer"
+    }
+  },
+  "title": "IdParams",
+  "type": "object"
+}

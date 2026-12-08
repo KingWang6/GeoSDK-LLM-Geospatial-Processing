@@ -1,0 +1,35 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": null,
+  "execution_success": true,
+  "output_success": true,
+  "correct": true,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 4.983589099982055,
+    "infrastructure_error": false,
+    "diagnostic": ""
+  },
+  "evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 65,
+    "reference_rows": 65,
+    "fields": {
+      "inside_length_m": true,
+      "nov_mean": true,
+      "source_id": true,
+      "corridor_m2": true,
+      "may_mean": true,
+      "delta_mean": true,
+      "n_pair": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  }
+}

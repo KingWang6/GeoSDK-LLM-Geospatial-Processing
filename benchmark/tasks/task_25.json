@@ -1,0 +1,105 @@
+{
+  "task_id": "25",
+  "original_task_id": "N13",
+  "category": "Vector",
+  "task_description": "输入标识：reach15, reach30, reach45, bus_routes。\r\n\r\n输入：`reach15,reach30,reach45,bus_routes`。分别先融合各时段全部面，定义互斥的`A15`、`A30\\A15`、`A45\\(A15∪A30)`；按原线路`source_id`把落在每个时段新增范围的线段汇总。只输出交集长度>0的源线路与时段组合，几何为该源线路在该新增范围的全部线段。GeoPackage线字段：`band_id,source_id,inside_length_m`，`band_id`为15、30或45。\r\n\r\n公开计算口径（两组相同）：\r\n影像是prepared反射率，B3/B4/B8；NDVI=(B8−B4)/(B8+B4)，NDWI=(B3−B8)/(B3+B8)。输入无效或分母绝对值≤1e−6时指数无效。两期比较只在所需指数均有效且mask_pair=1的像元上进行；差值为11月减5月。掩膜0是有效标记值，不是NoData。\r\n距离、长度和面积使用EPSG:32650。10米像元面积100平方米，30米像元面积900平方米；仅按几何内像元中心统计。source_id为原始零起始行号。空统计计数为0，未定义均值或差值为null。\r\n斑块题使用四邻域，保留孔洞；先排除小斑块，再按最北、最西首个像元排序，patch_id自1开始，不输出背景。\r\n沿线采样题保留原始线坐标方向、重走和自交；只有离开采样区域后再次进入才拆部件。每部件包含起终点，末端不足间距仍加终点且不重复。部件按有向端点、原部件及原链距排序，part_id自0开始，chainage_m在各部件重置；第一点或相邻值无效时相邻差为null。\r\n输出仅保留规定字段、CRS和几何/栅格网格；交付为单图层GeoPackage或指定GeoTIFF。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"band_id\",\r\n    \"source_id\",\r\n    \"inside_length_m\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"band_id\",\r\n    \"source_id\"\r\n  ],\r\n  \"exact_fields\": [\r\n    \"band_id\",\r\n    \"source_id\"\r\n  ],\r\n  \"crs\": \"EPSG:32650\",\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-06,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"layer_policy\": \"one GeoPackage layer\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "reach15",
+      "type": "Vector",
+      "revision": "candidate-964513d6257c9576",
+      "path": "inputs/resource_000.gpkg",
+      "title": "reach15",
+      "sha256": "964513d6257c9576d30bb32965b12f677c1d064e6c1884d5614f6cc1a8d7ba30",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "reach30",
+      "type": "Vector",
+      "revision": "candidate-d059a860076d024b",
+      "path": "inputs/resource_001.gpkg",
+      "title": "reach30",
+      "sha256": "d059a860076d024bf503ab6090cfb8ee897b253da8c0f85f4bbf15c9e18f431e",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "reach45",
+      "type": "Vector",
+      "revision": "candidate-e8872d2266b278b9",
+      "path": "inputs/resource_002.gpkg",
+      "title": "reach45",
+      "sha256": "e8872d2266b278b9489cafa9827ee26da52782ffca8fce51a7f9790faa85cc26",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "bus_routes",
+      "type": "Vector",
+      "revision": "candidate-25d276eca71cb7de",
+      "path": "inputs/resource_003.gpkg",
+      "title": "bus_routes",
+      "sha256": "25d276eca71cb7de4346e7aa26f68c7165a1220e25fe59664342467754ce81ee",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "LineString"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "band_id",
+      "source_id",
+      "inside_length_m"
+    ],
+    "key_fields": [
+      "band_id",
+      "source_id"
+    ],
+    "exact_fields": [
+      "band_id",
+      "source_id"
+    ],
+    "crs": "EPSG:32650",
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-06,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "layer_policy": "one GeoPackage layer"
+  },
+  "reference_path": "private/25/result.gpkg"
+}

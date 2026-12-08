@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-extra10-qwen-r1-v1\episodes\T01-python-r01\attempt-00\request\program.py", line 17, in <module>
+    code1_counts = joined.groupby("source_id")["source_id_right"].count().reset_index()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\util\_decorators.py", line 335, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\core\frame.py", line 13788, in groupby
+    return DataFrameGroupBy(
+           ^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\core\groupby\groupby.py", line 849, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\core\groupby\grouper.py", line 925, in get_grouper
+    raise KeyError(gpr)
+KeyError: 'source_id'

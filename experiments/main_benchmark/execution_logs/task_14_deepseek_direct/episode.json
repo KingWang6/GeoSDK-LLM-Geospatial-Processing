@@ -1,0 +1,67 @@
+{
+  "id": "N02-python-r01",
+  "task_id": "N02",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/N02-python-r01.json",
+  "context_sha256": "456f6c67e1ef9ad70ee08180004b84b10665af83b2c409c700053c99213828b7",
+  "model_requests": 1,
+  "elapsed_s": 179.8710075999843,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 1.0010419999889564,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-new20-deepseek_thinking32768-r1-v1\\episodes\\N02-python-r01\\attempt-00\\request\\program.py\", line 232, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-new20-deepseek_thinking32768-r1-v1\\episodes\\N02-python-r01\\attempt-00\\request\\program.py\", line 134, in main\r\n    sum_delta = np.bincount(\r\n                ^^^^^^^^^^^^\r\nValueError: object too deep for desired array\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-new20-deepseek_thinking32768-r1-v1\\episodes\\N02-python-r01\\attempt-00\\request\\program.py\", line 232, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-new20-deepseek_thinking32768-r1-v1\\episodes\\N02-python-r01\\attempt-00\\request\\program.py\", line 134, in main\r\n    sum_delta = np.bincount(\r\n                ^^^^^^^^^^^^\r\nValueError: object too deep for desired array\r\n"
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 1.0010419999889564,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-new20-deepseek_thinking32768-r1-v1\\episodes\\N02-python-r01\\attempt-00\\request\\program.py\", line 232, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-new20-deepseek_thinking32768-r1-v1\\episodes\\N02-python-r01\\attempt-00\\request\\program.py\", line 134, in main\r\n    sum_delta = np.bincount(\r\n                ^^^^^^^^^^^^\r\nValueError: object too deep for desired array\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-new20-deepseek_thinking32768-r1-v1\\episodes\\N02-python-r01\\attempt-00\\request\\program.py\", line 232, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-new20-deepseek_thinking32768-r1-v1\\episodes\\N02-python-r01\\attempt-00\\request\\program.py\", line 134, in main\r\n    sum_delta = np.bincount(\r\n                ^^^^^^^^^^^^\r\nValueError: object too deep for desired array\r\n"
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 178.11013790001743,
+  "provider_reported_usage": {
+    "prompt_tokens": 10040,
+    "completion_tokens": 19974,
+    "total_tokens": 30014
+  },
+  "requests_with_usage": 1
+}

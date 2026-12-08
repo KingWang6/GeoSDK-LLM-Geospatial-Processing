@@ -1,0 +1,31 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": null,
+  "execution_success": true,
+  "output_success": true,
+  "correct": true,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 1.5016077000036603,
+    "infrastructure_error": false,
+    "diagnostic": "<PROJECT_ROOT>\\runtime\\experiment-new20-qwen_local-r1-v1\\episodes\\N12-python-r01\\attempt-00\\request\\program.py:17: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.\r\n  district_union = district.geometry.unary_union\r\n<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pandas\\core\\generic.py:6448: FutureWarning: Overriding the CRS of a GeoDataFrame that already has CRS. This unsafe behavior will be deprecated in future versions. Use GeoDataFrame.set_crs method instead\r\n  return object.__setattr__(self, name, value)\r\n"
+  },
+  "evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 216,
+    "reference_rows": 216,
+    "fields": {
+      "source_id": true,
+      "near_metro_count": true,
+      "inside_length_m": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  }
+}

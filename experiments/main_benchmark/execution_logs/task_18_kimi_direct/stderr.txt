@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N06-python-r01\attempt-00\request\program.py", line 9, in <module>
+    geopandas.options.io_engine = "pyogrio"
+    ^^^^^^^^^
+NameError: name 'geopandas' is not defined

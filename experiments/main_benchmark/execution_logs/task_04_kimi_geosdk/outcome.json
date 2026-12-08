@@ -1,0 +1,31 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": true,
+  "execution_success": true,
+  "output_success": true,
+  "correct": false,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 3.804352500003006,
+    "infrastructure_error": false,
+    "diagnostic": ""
+  },
+  "evaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 4,
+    "reference_rows": 4,
+    "fields": {
+      "district_ratio": true,
+      "category": true,
+      "area_m2": true
+    },
+    "geometry_equal": false,
+    "max_geometry_distance": 361.5823114669808,
+    "max_geometry_difference_area": 1.2030795915052295e-08
+  }
+}

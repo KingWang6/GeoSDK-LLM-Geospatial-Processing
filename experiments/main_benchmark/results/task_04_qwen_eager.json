@@ -1,0 +1,69 @@
+{
+  "episode_id": "04-eager-r01",
+  "task_id": "04",
+  "arm": "eager",
+  "repetition": 1,
+  "raw_correct": false,
+  "reevaluated_correct": true,
+  "changed": true,
+  "infrastructure_error": false,
+  "original_evaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 4,
+    "reference_rows": 4,
+    "fields": {
+      "category": true,
+      "district_ratio": true,
+      "area_m2": true
+    },
+    "geometry_equal": false,
+    "max_geometry_distance": 361.5823114669808,
+    "max_geometry_difference_area": 1.2030795915052295e-08
+  },
+  "reevaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 4,
+    "reference_rows": 4,
+    "fields": {
+      "district_ratio": true,
+      "category": true,
+      "area_m2": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 361.5823114669808,
+    "max_geometry_difference_area": 1.2030795915052295e-08,
+    "raw_geometry_equal": false,
+    "geometry_correction": "fixed_precision_boundary_band_v2",
+    "coordinate_distance_limit_unchanged": 1e-07,
+    "comparison_precision": 1e-08,
+    "normalization": "Both valid geometries normalized in memory; files and attributes unchanged",
+    "geometry_pairs": [
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.031675030351986655,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.3356676821905455,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.033117532878777264,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.38749194042018476,
+        "passed": true
+      }
+    ]
+  }
+}

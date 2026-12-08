@@ -1,0 +1,5 @@
+metro = read_vector('metro')
+metro_utm = reproject_vector(metro, crs='EPSG:32650')
+nearest = vector_nearest(metro_utm, metro_utm, k=3, exclude_self=True, id_field='source_id', connections=True, prefix='nearest')
+nearest = rename_vector_fields(nearest, old=['source_id', 'nearest_id', 'nearest_rank', 'nearest_distance'], new=['from_id', 'to_id', 'rank', 'distance_m'])
+result = select_fields(nearest, names=['from_id', 'to_id', 'rank', 'distance_m'])

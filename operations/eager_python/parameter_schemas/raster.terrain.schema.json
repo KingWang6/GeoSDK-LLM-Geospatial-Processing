@@ -1,0 +1,28 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "metric": {
+      "enum": [
+        "slope",
+        "aspect"
+      ],
+      "title": "Metric",
+      "type": "string"
+    },
+    "band": {
+      "default": "Elevation",
+      "title": "Band",
+      "type": "string"
+    },
+    "z_factor": {
+      "default": 1.0,
+      "title": "Z Factor",
+      "type": "number"
+    }
+  },
+  "required": [
+    "metric"
+  ],
+  "title": "TerrainParams",
+  "type": "object"
+}

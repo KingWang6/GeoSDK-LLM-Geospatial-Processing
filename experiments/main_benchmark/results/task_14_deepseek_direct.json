@@ -1,0 +1,19 @@
+{
+  "task_number": "14",
+  "original_task_id": "N02",
+  "model": "deepseek",
+  "arm": "python",
+  "episode_id": "N02-python-r01",
+  "primary_correct": false,
+  "raw_correct": false,
+  "failure_stage": "execution",
+  "execution_success": false,
+  "output_success": false,
+  "raw_error_code": "EXECUTION",
+  "raw_evaluation": null,
+  "result_path": null,
+  "file_sha256": {
+    "program.py": "6b93b8624cc822d0b9e1c129422a4ff2e45f85994c9840a7d2c4c1e8fb1a4ba8"
+  },
+  "archived_outcome_sha256": "271c8bccd3de966d813685b45e729a566b7debc363baa77379ba09766cf26701"
+}

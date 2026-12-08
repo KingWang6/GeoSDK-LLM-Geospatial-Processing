@@ -1,0 +1,41 @@
+{
+  "schema_version": "geosdk.catalog/1",
+  "resources": [
+    {
+      "id": "districts",
+      "type": "Vector",
+      "revision": "source-272c84ee4136d9c0",
+      "path": "inputs/resource_000.gpkg",
+      "title": "districts",
+      "sha256": "272c84ee4136d9c0aa09fc0c899ee30c7011453a8aaaeea8b3aa7f46a93012cd",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32651",
+        "geometry_types": [
+          "MultiPolygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "offices",
+      "type": "Vector",
+      "revision": "source-278bc852e8ee1c7e",
+      "path": "inputs/resource_001.gpkg",
+      "title": "offices",
+      "sha256": "278bc852e8ee1c7e6d190441a202b07c8074b11fc9dc07a4ebcbef6bf5f007ad",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32651",
+        "geometry_types": [
+          "Point"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ]
+}

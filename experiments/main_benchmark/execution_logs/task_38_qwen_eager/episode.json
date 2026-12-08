@@ -1,0 +1,67 @@
+{
+  "id": "38-eager-r01",
+  "task_id": "38",
+  "arm": "eager",
+  "repetition": 1,
+  "context": "contexts/38-eager-r01.json",
+  "context_sha256": "09d9d268daccc9dff1bebe0aa211a7ce161a19d5de49e47bd11fa921559b0569",
+  "model_requests": 1,
+  "elapsed_s": 8.033153700002003,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 1.5217582000186667,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\api.py\", line 148, in _apply\r\n    normalized = spec.params.model_validate(params).model_dump(mode=\"json\")\r\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pydantic\\main.py\", line 792, in model_validate\r\n    return cls.__pydantic_validator__.validate_python(\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\npydantic_core._pydantic_core.ValidationError: 1 validation error for RasterStatisticsParams\r\nstatistics.0\r\n  Input should be 'count', 'mean', 'p5', 'p50' or 'p95' [type=literal_error, input_value='sum', input_type=str]\r\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\r\n\r\nThe above exception was the direct cause of the following exception:\r\n\r\nTraceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\episodes\\38-eager-r01\\attempt-00\\request\\program.py\", line 23, in <module>\r\n    c1_stats_nj = raster_statistics(c1_nj, band='Slope', statistics=['sum'], prefix='c1')\r\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\api.py\", line 107, in operation_function\r\n    return self._apply(operation_name, inputs, params)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\api.py\", line 150, in _apply\r\n    raise BaselineError(\r\nfunctional_gis_baseline.errors.BaselineError: Invalid operation parameters\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\api.py\", line 148, in _apply\r\n    normalized = spec.params.model_validate(params).model_dump(mode=\"json\")\r\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pydantic\\main.py\", line 792, in model_validate\r\n    return cls.__pydantic_validator__.validate_python(\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\npydantic_core._pydantic_core.ValidationError: 1 validation error for RasterStatisticsParams\r\nstatistics.0\r\n  Input should be 'count', 'mean', 'p5', 'p50' or 'p95' [type=literal_error, input_value='sum', input_type=str]\r\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\r\n\r\nThe above exception was the direct cause of the following exception:\r\n\r\nTraceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\episodes\\38-eager-r01\\attempt-00\\request\\program.py\", line 23, in <module>\r\n    c1_stats_nj = raster_statistics(c1_nj, band='Slope', statistics=['sum'], prefix='c1')\r\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\api.py\", line 107, in operation_function\r\n    return self._apply(operation_name, inputs, params)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\api.py\", line 150, in _apply\r\n    raise BaselineError(\r\nfunctional_gis_baseline.errors.BaselineError: Invalid operation parameters\r\n"
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 1.5217582000186667,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\api.py\", line 148, in _apply\r\n    normalized = spec.params.model_validate(params).model_dump(mode=\"json\")\r\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pydantic\\main.py\", line 792, in model_validate\r\n    return cls.__pydantic_validator__.validate_python(\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\npydantic_core._pydantic_core.ValidationError: 1 validation error for RasterStatisticsParams\r\nstatistics.0\r\n  Input should be 'count', 'mean', 'p5', 'p50' or 'p95' [type=literal_error, input_value='sum', input_type=str]\r\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\r\n\r\nThe above exception was the direct cause of the following exception:\r\n\r\nTraceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\episodes\\38-eager-r01\\attempt-00\\request\\program.py\", line 23, in <module>\r\n    c1_stats_nj = raster_statistics(c1_nj, band='Slope', statistics=['sum'], prefix='c1')\r\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\api.py\", line 107, in operation_function\r\n    return self._apply(operation_name, inputs, params)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\api.py\", line 150, in _apply\r\n    raise BaselineError(\r\nfunctional_gis_baseline.errors.BaselineError: Invalid operation parameters\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\api.py\", line 148, in _apply\r\n    normalized = spec.params.model_validate(params).model_dump(mode=\"json\")\r\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pydantic\\main.py\", line 792, in model_validate\r\n    return cls.__pydantic_validator__.validate_python(\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\npydantic_core._pydantic_core.ValidationError: 1 validation error for RasterStatisticsParams\r\nstatistics.0\r\n  Input should be 'count', 'mean', 'p5', 'p50' or 'p95' [type=literal_error, input_value='sum', input_type=str]\r\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\r\n\r\nThe above exception was the direct cause of the following exception:\r\n\r\nTraceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\episodes\\38-eager-r01\\attempt-00\\request\\program.py\", line 23, in <module>\r\n    c1_stats_nj = raster_statistics(c1_nj, band='Slope', statistics=['sum'], prefix='c1')\r\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\api.py\", line 107, in operation_function\r\n    return self._apply(operation_name, inputs, params)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\api.py\", line 150, in _apply\r\n    raise BaselineError(\r\nfunctional_gis_baseline.errors.BaselineError: Invalid operation parameters\r\n"
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 47.89660089998506,
+  "provider_reported_usage": {
+    "prompt_tokens": 13998,
+    "completion_tokens": 8958,
+    "total_tokens": 22956
+  },
+  "requests_with_usage": 1
+}

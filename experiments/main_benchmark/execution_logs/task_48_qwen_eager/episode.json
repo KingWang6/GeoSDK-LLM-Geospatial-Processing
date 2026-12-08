@@ -1,0 +1,67 @@
+{
+  "id": "48-eager-r01",
+  "task_id": "48",
+  "arm": "eager",
+  "repetition": 1,
+  "context": "contexts/48-eager-r01.json",
+  "context_sha256": "aeccda2e055872e05fa14af285f9939e63a2db92bcc64be31e97b1f686678ffb",
+  "model_requests": 1,
+  "elapsed_s": 8.052128500014078,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.2792715999821667,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "grid_and_bands_equal": true,
+      "mask_equal": true,
+      "values_equal": true,
+      "max_abs_error": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.2792715999821667,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "grid_and_bands_equal": true,
+      "mask_equal": true,
+      "values_equal": true,
+      "max_abs_error": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 7.109742899978301,
+  "provider_reported_usage": {
+    "prompt_tokens": 13313,
+    "completion_tokens": 816,
+    "total_tokens": 14129
+  },
+  "requests_with_usage": 1
+}

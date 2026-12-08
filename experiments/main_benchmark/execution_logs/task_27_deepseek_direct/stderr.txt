@@ -1,0 +1,2 @@
+<PROJECT_ROOT>\runtime\experiment-new20-deepseek_thinking32768-r1-v1\episodes\N15-python-r01\attempt-00\request\program.py:58: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  aoi_union = aoi.geometry.unary_union

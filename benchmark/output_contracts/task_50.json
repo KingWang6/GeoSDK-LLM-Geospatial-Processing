@@ -1,0 +1,23 @@
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "elevation_class",
+    "pixel_count",
+    "area_m2"
+  ],
+  "key_fields": [
+    "elevation_class"
+  ],
+  "exact_fields": [
+    "elevation_class",
+    "pixel_count"
+  ],
+  "crs": "EPSG:32649",
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-05,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "layer_policy": "one GeoPackage layer"
+}

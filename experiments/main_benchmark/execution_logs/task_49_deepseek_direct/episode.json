@@ -1,0 +1,67 @@
+{
+  "id": "T09-python-r01",
+  "task_id": "T09",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/T09-python-r01.json",
+  "context_sha256": "19e754bf49281b73431f112e0c5e02b954fe0bca7fc8032773145ed405e6a076",
+  "model_requests": 1,
+  "elapsed_s": 50.9644260999994,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.6021308000017598,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "grid_and_bands_equal": true,
+      "mask_equal": true,
+      "values_equal": true,
+      "max_abs_error": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.6021308000017598,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "grid_and_bands_equal": true,
+      "mask_equal": true,
+      "values_equal": true,
+      "max_abs_error": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 49.67682779999814,
+  "provider_reported_usage": {
+    "prompt_tokens": 9315,
+    "completion_tokens": 4994,
+    "total_tokens": 14309
+  },
+  "requests_with_usage": 1
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "category",
+    "pixel_count",
+    "area_m2"
+  ],
+  "key_fields": [
+    "category"
+  ],
+  "crs": "EPSG:32650",
+  "exact_fields": [
+    "pixel_count"
+  ],
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+  "layer_policy": "one GeoPackage layer; layer name unrestricted"
+}

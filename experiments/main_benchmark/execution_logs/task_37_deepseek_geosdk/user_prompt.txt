@@ -1,0 +1,40 @@
+输入标识：dsm_nj、dsm_hs。
+
+分别对江宁和黄山DSM，以包含中心的11×11完整窗口计算两项指标：窗口最大高程减最小高程，以及中心高程减窗口121个像元的均值。每地输出一个双波段GeoTIFF，波段命名relief_11和local_deviation_11，保留各自原网格；最外5圈和窗口含任何无效值的位置均为NoData。两个地区分别计算，不做两地逐像元相减。
+
+公开计算口径（两组相同）：
+高程输入是Copernicus DSM，包含地物表面影响，水平和高程单位均为米，保留负高程；不可直接解释为裸地地形或工程道路高程。江宁和黄山是不同地点，不能按数组位置逐像元相减。
+输出必须保留规定CRS、网格、波段/字段及无效掩膜。NoData的实际数值编码可不同，但有效位置须一致。面积按任务定义的平面几何或像元数×像元面积计算，不能混用；空类别是否保留按任务约定。表格输出采用JSON对象或记录数组；多产物输出使用具名结果清单。
+
+
+输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。
+
+输出规范：
+{
+  "type": "NamedResults",
+  "results": {
+    "jiangning": {
+      "type": "Raster",
+      "grid": "dsm_nj",
+      "bands": [
+        "relief_11",
+        "local_deviation_11"
+      ],
+      "crs": "EPSG:32650",
+      "numeric_atol": 1e-08,
+      "numeric_rtol": 1e-09
+    },
+    "huangshan": {
+      "type": "Raster",
+      "grid": "dsm_hs",
+      "bands": [
+        "relief_11",
+        "local_deviation_11"
+      ],
+      "crs": "EPSG:32650",
+      "numeric_atol": 1e-08,
+      "numeric_rtol": 1e-09
+    }
+  },
+  "manifest": "result.json is an object mapping each result name to a relative TIFF path"
+}

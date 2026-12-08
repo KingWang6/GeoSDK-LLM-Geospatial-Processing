@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-extra10-qwen-r1-v1\episodes\T06-python-r01\attempt-00\request\program.py", line 83, in <module>
+    output.to_file("outputs/result.gpkg", driver="GPKG", layer="result", crs="EPSG:32649")
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\geopandas\geodataframe.py", line 1674, in to_file
+    _to_file(self, filename, driver, schema, index, **kwargs)
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\geopandas\io\file.py", line 737, in _to_file
+    _to_file_pyogrio(df, filename, driver, schema, crs, mode, metadata, **kwargs)
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\geopandas\io\file.py", line 793, in _to_file_pyogrio
+    raise ValueError("Passing 'crs' is not supported with the 'pyogrio' engine.")
+ValueError: Passing 'crs' is not supported with the 'pyogrio' engine.

@@ -1,0 +1,69 @@
+{
+  "task_id": "03",
+  "original_task_id": "J03",
+  "category": "Vector",
+  "task_description": "输入标识：district、metro。\r\n\r\n在 EPSG:32650 下，对每个地铁站生成 1000 米平面缓冲并限定到江宁边界。为每站计算该范围面积、与其他站范围并集重叠的面积，以及仅属于本站的独有面积。输出每站限定后的范围几何和三项面积；未相交区界的站点仍保留空结果记录。\r\n\r\n\r\n输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"source_id\",\r\n    \"total_m2\",\r\n    \"overlap_m2\",\r\n    \"exclusive_m2\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"source_id\"\r\n  ],\r\n  \"crs\": \"EPSG:32650\",\r\n  \"exact_fields\": [\r\n    \"source_id\"\r\n  ],\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-06,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"null_statistics\": \"empty count=0; missing means and undefined differences=null; retain empty classes when requested\",\r\n  \"layer_policy\": \"one GeoPackage layer; layer name unrestricted\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "district",
+      "type": "Vector",
+      "revision": "candidate-cf99c7b4f387d44b",
+      "path": "inputs/resource_000.gpkg",
+      "title": "district",
+      "sha256": "cf99c7b4f387d44bc7446403573b3ab0f364c377858570aaed2dabf780dc55c7",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "metro",
+      "type": "Vector",
+      "revision": "candidate-21d858ef40e8002f",
+      "path": "inputs/resource_001.gpkg",
+      "title": "metro",
+      "sha256": "21d858ef40e8002fd3cd2c0af1203f1a6d23a52b0722aec170ae0224ef14693b",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Point"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "source_id",
+      "total_m2",
+      "overlap_m2",
+      "exclusive_m2"
+    ],
+    "key_fields": [
+      "source_id"
+    ],
+    "crs": "EPSG:32650",
+    "exact_fields": [
+      "source_id"
+    ],
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-06,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+    "layer_policy": "one GeoPackage layer; layer name unrestricted"
+  },
+  "reference_path": "private/03/result.gpkg"
+}

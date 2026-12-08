@@ -1,0 +1,41 @@
+{
+  "schema_version": "geosdk.catalog/1",
+  "resources": [
+    {
+      "id": "streets",
+      "type": "Vector",
+      "revision": "source-074d7ccaab48eae2",
+      "path": "inputs/resource_000.gpkg",
+      "title": "streets",
+      "sha256": "074d7ccaab48eae2f92712f772ecd5c6d03bffb1fb4b82fb067f16abdb90cfb6",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32651",
+        "geometry_types": [
+          "LineString"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "offices",
+      "type": "Vector",
+      "revision": "source-278bc852e8ee1c7e",
+      "path": "inputs/resource_001.gpkg",
+      "title": "offices",
+      "sha256": "278bc852e8ee1c7e6d190441a202b07c8074b11fc9dc07a4ebcbef6bf5f007ad",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32651",
+        "geometry_types": [
+          "Point"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ]
+}

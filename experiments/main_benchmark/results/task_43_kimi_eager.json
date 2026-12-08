@@ -1,0 +1,18 @@
+{
+  "episode_id": "43-eager-r01",
+  "task_id": "43",
+  "arm": "eager",
+  "repetition": 1,
+  "raw_correct": false,
+  "reevaluated_correct": false,
+  "changed": false,
+  "infrastructure_error": false,
+  "original_evaluation": {
+    "passed": false,
+    "error": "OUTPUT_MISSING_OR_UNSUPPORTED"
+  },
+  "reevaluation": {
+    "passed": false,
+    "reason": "No valid delivered artifact; original stage failure retained"
+  }
+}

@@ -1,0 +1,4 @@
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N10-python-r01\attempt-00\request\program.py:45: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  campus_union = campus_utm.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N10-python-r01\attempt-00\request\program.py:46: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  sports_buffer = sports_utm.unary_union.buffer(100.0)

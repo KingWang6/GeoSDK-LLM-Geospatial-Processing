@@ -1,0 +1,36 @@
+{
+  "task_number": "21",
+  "original_task_id": "N09",
+  "model": "deepseek",
+  "arm": "sdk",
+  "episode_id": "N09-sdk-r01",
+  "primary_correct": true,
+  "raw_correct": true,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 12,
+    "reference_rows": 12,
+    "fields": {
+      "source_id": true,
+      "nearest_sport_m": true,
+      "near_sport_area_m2": true,
+      "green_area_m2": true,
+      "near_ratio": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/21/deepseek/sdk/result.gpkg",
+  "file_sha256": {
+    "program.py": "957626f5d63b077dda38b1912805eb956068bd56254a5d9d2232b7598aa3ae96",
+    "graph.json": "d5a963af91571b09b09fbafb03ce762c7655b460beeae46fdb500ed03d6e4f2b",
+    "result.gpkg": "ad7f5b9269c5f34d04e10089a1f0bb54b5ec841b75cef5391146bd3490f8019b"
+  },
+  "archived_outcome_sha256": "0db5336aa965eb089d546048b84a9929d8f0bef604815706a1c231bdfbae410e"
+}

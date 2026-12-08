@@ -1,0 +1,36 @@
+输入标识：reach15, reach30, reach45, bus_routes。
+
+输入：`reach15,reach30,reach45,bus_routes`。分别先融合各时段全部面，定义互斥的`A15`、`A30\A15`、`A45\(A15∪A30)`；按原线路`source_id`把落在每个时段新增范围的线段汇总。只输出交集长度>0的源线路与时段组合，几何为该源线路在该新增范围的全部线段。GeoPackage线字段：`band_id,source_id,inside_length_m`，`band_id`为15、30或45。
+
+公开计算口径（两组相同）：
+影像是prepared反射率，B3/B4/B8；NDVI=(B8−B4)/(B8+B4)，NDWI=(B3−B8)/(B3+B8)。输入无效或分母绝对值≤1e−6时指数无效。两期比较只在所需指数均有效且mask_pair=1的像元上进行；差值为11月减5月。掩膜0是有效标记值，不是NoData。
+距离、长度和面积使用EPSG:32650。10米像元面积100平方米，30米像元面积900平方米；仅按几何内像元中心统计。source_id为原始零起始行号。空统计计数为0，未定义均值或差值为null。
+斑块题使用四邻域，保留孔洞；先排除小斑块，再按最北、最西首个像元排序，patch_id自1开始，不输出背景。
+沿线采样题保留原始线坐标方向、重走和自交；只有离开采样区域后再次进入才拆部件。每部件包含起终点，末端不足间距仍加终点且不重复。部件按有向端点、原部件及原链距排序，part_id自0开始，chainage_m在各部件重置；第一点或相邻值无效时相邻差为null。
+输出仅保留规定字段、CRS和几何/栅格网格；交付为单图层GeoPackage或指定GeoTIFF。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "band_id",
+    "source_id",
+    "inside_length_m"
+  ],
+  "key_fields": [
+    "band_id",
+    "source_id"
+  ],
+  "exact_fields": [
+    "band_id",
+    "source_id"
+  ],
+  "crs": "EPSG:32650",
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "layer_policy": "one GeoPackage layer"
+}

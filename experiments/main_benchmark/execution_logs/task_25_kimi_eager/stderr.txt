@@ -1,0 +1,18 @@
+<PROJECT_ROOT>\runtime\experiment50-functional-baseline-v1\kimi\controller\functional\functional_gis_baseline\analysis_kernels.py:131: UserWarning: GeoSeries.notna() previously returned False for both missing (None) and empty geometries. Now, it only returns False for missing values. Since the calling GeoSeries contains empty geometries, the result has changed compared to previous versions of GeoPandas.
+Given a GeoSeries 's', you can use '~s.is_empty & s.notna()' to get back the old behaviour.
+
+To further ignore this warning, you can do: 
+import warnings; warnings.filterwarnings('ignore', 'GeoSeries.notna', UserWarning)
+  .loc[lambda f: ~f.geometry.is_empty & f.geometry.notna()]
+<PROJECT_ROOT>\runtime\experiment50-functional-baseline-v1\kimi\controller\functional\functional_gis_baseline\analysis_kernels.py:131: UserWarning: GeoSeries.notna() previously returned False for both missing (None) and empty geometries. Now, it only returns False for missing values. Since the calling GeoSeries contains empty geometries, the result has changed compared to previous versions of GeoPandas.
+Given a GeoSeries 's', you can use '~s.is_empty & s.notna()' to get back the old behaviour.
+
+To further ignore this warning, you can do: 
+import warnings; warnings.filterwarnings('ignore', 'GeoSeries.notna', UserWarning)
+  .loc[lambda f: ~f.geometry.is_empty & f.geometry.notna()]
+<PROJECT_ROOT>\runtime\experiment50-functional-baseline-v1\kimi\controller\functional\functional_gis_baseline\analysis_kernels.py:131: UserWarning: GeoSeries.notna() previously returned False for both missing (None) and empty geometries. Now, it only returns False for missing values. Since the calling GeoSeries contains empty geometries, the result has changed compared to previous versions of GeoPandas.
+Given a GeoSeries 's', you can use '~s.is_empty & s.notna()' to get back the old behaviour.
+
+To further ignore this warning, you can do: 
+import warnings; warnings.filterwarnings('ignore', 'GeoSeries.notna', UserWarning)
+  .loc[lambda f: ~f.geometry.is_empty & f.geometry.notna()]

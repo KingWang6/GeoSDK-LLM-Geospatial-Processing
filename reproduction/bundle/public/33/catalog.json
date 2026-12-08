@@ -1,0 +1,57 @@
+{
+  "schema_version": "geosdk.catalog/1",
+  "resources": [
+    {
+      "id": "img_may",
+      "type": "Raster",
+      "revision": "candidate-269ac75b04efa18d",
+      "path": "inputs/resource_000.tif",
+      "title": "img_may",
+      "sha256": "269ac75b04efa18da7f9ef1262a9c8b1d9b0ad3c1feec7fb6bd441ded92dec54",
+      "raster": {
+        "bands": [
+          "B3",
+          "B4",
+          "B8"
+        ],
+        "crs": "EPSG:32650",
+        "width": 1020,
+        "height": 1020,
+        "transform": [
+          10.0,
+          0.0,
+          665100.0,
+          0.0,
+          -10.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    },
+    {
+      "id": "mask_may",
+      "type": "Raster",
+      "revision": "candidate-8599b2fff1ad6983",
+      "path": "inputs/resource_001.tif",
+      "title": "mask_may",
+      "sha256": "8599b2fff1ad6983294f5f923d47f703708226c90c8c6cd1b63e5b9684a19c17",
+      "raster": {
+        "bands": [
+          "valid_1_invalid_0"
+        ],
+        "crs": "EPSG:32650",
+        "width": 1020,
+        "height": 1020,
+        "transform": [
+          10.0,
+          0.0,
+          665100.0,
+          0.0,
+          -10.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    }
+  ]
+}

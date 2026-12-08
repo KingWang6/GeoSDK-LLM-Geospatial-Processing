@@ -1,0 +1,36 @@
+输入标识：metro、bus_stops。
+
+对每个地铁站，统计 500 米平面距离内公交站点记录数和不同位置数，并给出全体公交站点中的最近站点 source_id 及距离。保留全部地铁站与点几何，最近邻并列时选最小 source_id。距离使用 EPSG:32650；不将记录数解释为班次或运输能力。
+
+
+输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "source_id",
+    "bus500_records",
+    "bus500_unique_xy",
+    "nearest_bus_id",
+    "nearest_bus_m"
+  ],
+  "key_fields": [
+    "source_id"
+  ],
+  "crs": "EPSG:32650",
+  "exact_fields": [
+    "source_id",
+    "bus500_records",
+    "bus500_unique_xy",
+    "nearest_bus_id"
+  ],
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+  "layer_policy": "one GeoPackage layer; layer name unrestricted"
+}

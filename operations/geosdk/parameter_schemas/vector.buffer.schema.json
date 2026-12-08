@@ -1,0 +1,14 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "distance": {
+      "title": "Distance",
+      "type": "number"
+    }
+  },
+  "required": [
+    "distance"
+  ],
+  "title": "BufferParams",
+  "type": "object"
+}

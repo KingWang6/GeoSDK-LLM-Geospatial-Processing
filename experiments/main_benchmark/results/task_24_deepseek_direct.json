@@ -1,0 +1,28 @@
+{
+  "task_number": "24",
+  "original_task_id": "N12",
+  "model": "deepseek",
+  "arm": "python",
+  "episode_id": "N12-python-r01",
+  "primary_correct": false,
+  "raw_correct": false,
+  "failure_stage": "analytical_result",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": "OUTPUT_STRUCTURE",
+  "raw_evaluation": {
+    "passed": false,
+    "structure_equal": false,
+    "rows": 728,
+    "reference_rows": 216,
+    "error": "OUTPUT_STRUCTURE",
+    "missing_fields": [],
+    "extra_fields": []
+  },
+  "result_path": "outputs/experiment50-records/artifacts/24/deepseek/python/result.gpkg",
+  "file_sha256": {
+    "program.py": "680c422ac4e1da140db369c07778236efc6ee76b6ec32bfb2650e0d644ce6745",
+    "result.gpkg": "ff7961365541f0c7d4f3d4c1a72a3cd60ca0527259cc6c4aad22c8106c31dba0"
+  },
+  "archived_outcome_sha256": "e3605700f27f170ccf1c02a7530b83adb0f04c2e3a8b5813fb890fb82dc0edb7"
+}

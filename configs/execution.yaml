@@ -1,0 +1,16 @@
+study:
+  methods:
+    direct: python
+    eager: eager
+    geosdk: sdk
+  repetitions_per_model_task_method: 1
+  max_repairs: 0
+  endpoint_retries: 0
+  backend: local
+  model_timeout_seconds: 1800
+  execution_timeout_seconds: 180
+  plan_order_seed: 20261105
+  provenance: provenance/run_index.json
+notes:
+  - "Historical run-specific configurations and environments are archived under provenance/runs."
+  - "The published runner generates new plans with the packaged implementation."

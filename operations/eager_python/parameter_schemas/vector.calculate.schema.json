@@ -1,0 +1,56 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "field": {
+      "minLength": 1,
+      "title": "Field",
+      "type": "string"
+    },
+    "operation": {
+      "enum": [
+        "add",
+        "subtract",
+        "multiply",
+        "divide"
+      ],
+      "title": "Operation",
+      "type": "string"
+    },
+    "left": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "integer"
+        },
+        {
+          "type": "number"
+        }
+      ],
+      "title": "Left"
+    },
+    "right": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "integer"
+        },
+        {
+          "type": "number"
+        }
+      ],
+      "title": "Right"
+    }
+  },
+  "required": [
+    "field",
+    "operation",
+    "left",
+    "right"
+  ],
+  "title": "CalculateParams",
+  "type": "object"
+}

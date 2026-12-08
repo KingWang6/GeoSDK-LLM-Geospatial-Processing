@@ -1,0 +1,83 @@
+{
+  "id": "J07-sdk-r01",
+  "task_id": "J07",
+  "arm": "sdk",
+  "repetition": 1,
+  "context": "contexts/J07-sdk-r01.json",
+  "context_sha256": "23c2757b7ba2c032ea5cacff3ab01a2c3693068d5109b6948c97c5a77caefef5",
+  "model_requests": 1,
+  "elapsed_s": 34.54469810000046,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.139743499999895,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 3,
+      "reference_rows": 3,
+      "fields": {
+        "minutes": true,
+        "lost_vs_previous_m2": true,
+        "new_vs_earlier_m2": true,
+        "area_m2": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.139743499999895,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 3,
+      "reference_rows": 3,
+      "fields": {
+        "minutes": true,
+        "lost_vs_previous_m2": true,
+        "new_vs_earlier_m2": true,
+        "area_m2": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 33.00745409999945,
+  "provider_reported_usage": {
+    "prompt_tokens": 10511,
+    "completion_tokens": 6361,
+    "total_tokens": 16872
+  },
+  "requests_with_usage": 1
+}

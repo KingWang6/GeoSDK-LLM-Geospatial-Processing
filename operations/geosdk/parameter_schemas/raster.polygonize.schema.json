@@ -1,0 +1,29 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "band": {
+      "title": "Band",
+      "type": "string"
+    },
+    "code_field": {
+      "default": "code",
+      "title": "Code Field",
+      "type": "string"
+    },
+    "mean_field": {
+      "default": "mean_value",
+      "title": "Mean Field",
+      "type": "string"
+    },
+    "area_field": {
+      "default": "area",
+      "title": "Area Field",
+      "type": "string"
+    }
+  },
+  "required": [
+    "band"
+  ],
+  "title": "PolygonizeParams",
+  "type": "object"
+}

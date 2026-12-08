@@ -1,0 +1,16 @@
+T09｜地形坡度三级分区
+
+输入资源：terrain_dem。输入已统一到公开资源目录中的投影坐标系。用3×3 Horn法计算坡度角度；<5°为1，[5°,15°)为2，≥15°为3；边缘或含NoData窗口保持NoData。
+距离、长度、面积均按EPSG:32649投影平面单位计算。仅输出契约指定字段，不输出额外字段。交付单个GeoPackage图层或GeoTIFF，保持输入几何/栅格网格；不使用源目录已有Result/result作为答案。
+
+输出契约：
+{
+  "type": "Raster",
+  "container": "GeoTIFF",
+  "bands": [
+    "slope_class"
+  ],
+  "crs": "EPSG:32649",
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09
+}

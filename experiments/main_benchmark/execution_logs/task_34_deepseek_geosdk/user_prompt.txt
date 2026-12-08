@@ -1,0 +1,39 @@
+输入标识：img_may、img_nov、mask_pair。
+
+在两期NDWI共同有效的位置，以NDWI>0.1定义每期水体候选。输出新增（11月是、5月否）、消失（5月是、11月否）、保持（两期都是）三个面集，每类内部融合成一条可含多个部分的记录，空类也保留。记录category、pixel_count和area_m2；不做最小斑块过滤，不输出两期均非候选区域。
+
+公开计算口径（两组相同）：
+影像使用 prepared 反射率版本，波段名 B3/B4/B8。它已完成 DN×0.0001−0.1 与 SCL 处理，不能重复缩放或偏移。保留有限的负反射率及大于1的值，不自动截断。NDVI=(B8−B4)/(B8+B4)，NDWI=(B3−B8)/(B3+B8)。相关分母绝对值≤1e-6或输入无效时，该指数无效；指数不截断到[−1,1]。
+跨期计算在相同地理像元上进行。除任务另有明确要求，使用两期输入均有效且本任务所需指数均有限的共同支持；单期无效不能当作0或变化。两期是2024-05-10和2024-11-06，差值统一为11月减5月，仅描述季节差异，不归因为建设或退化。
+有效掩膜中1为有效、0为无效，0是有意义的标记值，不是缺失值。统计有效比例时分母是范围内全部像元中心数；指数均值的分母是相应指数有效像元数，两者须区分。
+输出必须保留规定CRS、网格、波段/字段及无效掩膜。NoData的实际数值编码可不同，但有效位置须一致。面积按任务定义的平面几何或像元数×像元面积计算，不能混用；空类别是否保留按任务约定。表格输出采用JSON对象或记录数组；多产物输出使用具名结果清单。
+
+
+输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。
+
+稳定编号与类别约定：category=gain/loss/persistent。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "category",
+    "pixel_count",
+    "area_m2"
+  ],
+  "key_fields": [
+    "category"
+  ],
+  "crs": "EPSG:32650",
+  "exact_fields": [
+    "pixel_count"
+  ],
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+  "layer_policy": "one GeoPackage layer; layer name unrestricted"
+}

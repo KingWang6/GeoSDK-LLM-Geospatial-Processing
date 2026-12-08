@@ -1,0 +1,13 @@
+task_id,scenario,method,stage,completed_operations,reference_passed,output_delivered,error_code,execution_order
+26,control,geosdk,delivered,14,True,1,,vector.load → vector.load → vector.load → vector.reproject → vector.reproject → vector.reproject → vector.grid → vector.dissolve → vector.dissolve → vector.clip → vector.measure → vector.overlap_area → vector.overlap_area → vector.select
+26,control,eager,delivered,14,True,1,,vector.load → vector.load → vector.load → vector.reproject → vector.reproject → vector.reproject → vector.grid → vector.clip → vector.measure → vector.dissolve → vector.dissolve → vector.overlap_area → vector.overlap_area → vector.select
+26,late_type_error,geosdk,source_compilation,0,,0,INPUT_TYPE,
+26,late_type_error,eager,function_execution,14,,0,INPUT_TYPE,vector.load → vector.load → vector.load → vector.reproject → vector.reproject → vector.reproject → vector.grid → vector.clip → vector.measure → vector.dissolve → vector.dissolve → vector.overlap_area → vector.overlap_area → vector.select
+26,unused_branch,geosdk,delivered,14,True,1,,vector.load → vector.load → vector.load → vector.reproject → vector.reproject → vector.reproject → vector.grid → vector.dissolve → vector.dissolve → vector.clip → vector.measure → vector.overlap_area → vector.overlap_area → vector.select
+26,unused_branch,eager,delivered,16,True,1,,vector.load → vector.load → vector.load → vector.reproject → vector.reproject → vector.reproject → vector.grid → vector.clip → vector.measure → vector.dissolve → vector.dissolve → vector.overlap_area → vector.overlap_area → vector.select → vector.buffer → vector.measure
+39,control,geosdk,delivered,8,True,1,,vector.load → vector.load → raster.load → vector.reproject → vector.reproject → vector.sample_lines → raster.sample → vector.lag_difference
+39,control,eager,delivered,8,True,1,,vector.load → vector.load → raster.load → vector.reproject → vector.reproject → vector.sample_lines → raster.sample → vector.lag_difference
+39,late_type_error,geosdk,source_compilation,0,,0,INPUT_TYPE,
+39,late_type_error,eager,function_execution,8,,0,INPUT_TYPE,vector.load → vector.load → raster.load → vector.reproject → vector.reproject → vector.sample_lines → raster.sample → vector.lag_difference
+39,unused_branch,geosdk,delivered,8,True,1,,vector.load → vector.load → raster.load → vector.reproject → vector.reproject → vector.sample_lines → raster.sample → vector.lag_difference
+39,unused_branch,eager,delivered,10,True,1,,vector.load → vector.load → raster.load → vector.reproject → vector.reproject → vector.sample_lines → raster.sample → vector.lag_difference → vector.buffer → vector.measure

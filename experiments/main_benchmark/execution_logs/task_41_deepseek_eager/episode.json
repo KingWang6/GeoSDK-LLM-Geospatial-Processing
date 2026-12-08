@@ -1,0 +1,81 @@
+{
+  "id": "41-eager-r01",
+  "task_id": "41",
+  "arm": "eager",
+  "repetition": 1,
+  "context": "contexts/41-eager-r01.json",
+  "context_sha256": "2a05f04f9e0bba55f45b0ffd026a8be013ca7ed8e008e1c46471bb1b0e850c5b",
+  "model_requests": 1,
+  "elapsed_s": 2.507367400015937,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.267141399992397,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 219,
+      "reference_rows": 219,
+      "fields": {
+        "block_area_m2": true,
+        "code1_count": true,
+        "source_id": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.267141399992397,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 219,
+      "reference_rows": 219,
+      "fields": {
+        "block_area_m2": true,
+        "code1_count": true,
+        "source_id": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 35.208661400014535,
+  "provider_reported_usage": {
+    "prompt_tokens": 13992,
+    "completion_tokens": 2172,
+    "total_tokens": 16164
+  },
+  "requests_with_usage": 1
+}

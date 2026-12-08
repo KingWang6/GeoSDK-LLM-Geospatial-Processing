@@ -1,0 +1,107 @@
+{
+  "task_id": "12",
+  "original_task_id": "K04",
+  "category": "Vector",
+  "task_description": "输入标识：campus、sports、green、water。\r\n\r\n对每个运动设施，计算其 50 米缓冲内校内绿地的去重面积，以及设施面到校内最近水体面的最短平面距离。保留设施 source_id 和设施原几何，并记录最近水体 source_id；距离相同的候选按水体 source_id 最小者取值。距离及面积采用 EPSG:32650。\r\n\r\n\r\n输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"source_id\",\r\n    \"green50_m2\",\r\n    \"nearest_water_id\",\r\n    \"water_dist_m\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"source_id\"\r\n  ],\r\n  \"crs\": \"EPSG:32650\",\r\n  \"exact_fields\": [\r\n    \"source_id\",\r\n    \"nearest_water_id\"\r\n  ],\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-06,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"null_statistics\": \"empty count=0; missing means and undefined differences=null; retain empty classes when requested\",\r\n  \"layer_policy\": \"one GeoPackage layer; layer name unrestricted\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "campus",
+      "type": "Vector",
+      "revision": "candidate-2c5ec3f35dca3ac2",
+      "path": "inputs/resource_000.gpkg",
+      "title": "campus",
+      "sha256": "2c5ec3f35dca3ac2d3c6b35798e1e2a7dde56edd3a7b70381cf33647bc3f8584",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "green",
+      "type": "Vector",
+      "revision": "candidate-2f26cb8a8388df17",
+      "path": "inputs/resource_001.gpkg",
+      "title": "green",
+      "sha256": "2f26cb8a8388df179de0ba687f322a2e21e86f722670d83fc7ba133228bf946c",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "water",
+      "type": "Vector",
+      "revision": "candidate-d1eccdffc1561f78",
+      "path": "inputs/resource_002.gpkg",
+      "title": "water",
+      "sha256": "d1eccdffc1561f7842fc4348a27c90f0c49ae928e95fdf8f8a64517097790cd6",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "MultiPolygon",
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "sports",
+      "type": "Vector",
+      "revision": "candidate-a8f9bac45c336382",
+      "path": "inputs/resource_003.gpkg",
+      "title": "sports",
+      "sha256": "a8f9bac45c3363820b3460855340aa0dee1ae3e0a7a24e5e2dde08173b8112b9",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "source_id",
+      "green50_m2",
+      "nearest_water_id",
+      "water_dist_m"
+    ],
+    "key_fields": [
+      "source_id"
+    ],
+    "crs": "EPSG:32650",
+    "exact_fields": [
+      "source_id",
+      "nearest_water_id"
+    ],
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-06,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+    "layer_policy": "one GeoPackage layer; layer name unrestricted"
+  },
+  "reference_path": "private/12/result.gpkg"
+}

@@ -1,0 +1,111 @@
+{
+  "task_id": "34",
+  "original_task_id": "R04",
+  "category": "Raster",
+  "task_description": "输入标识：img_may、img_nov、mask_pair。\r\n\r\n在两期NDWI共同有效的位置，以NDWI>0.1定义每期水体候选。输出新增（11月是、5月否）、消失（5月是、11月否）、保持（两期都是）三个面集，每类内部融合成一条可含多个部分的记录，空类也保留。记录category、pixel_count和area_m2；不做最小斑块过滤，不输出两期均非候选区域。\r\n\r\n公开计算口径（两组相同）：\r\n影像使用 prepared 反射率版本，波段名 B3/B4/B8。它已完成 DN×0.0001−0.1 与 SCL 处理，不能重复缩放或偏移。保留有限的负反射率及大于1的值，不自动截断。NDVI=(B8−B4)/(B8+B4)，NDWI=(B3−B8)/(B3+B8)。相关分母绝对值≤1e-6或输入无效时，该指数无效；指数不截断到[−1,1]。\r\n跨期计算在相同地理像元上进行。除任务另有明确要求，使用两期输入均有效且本任务所需指数均有限的共同支持；单期无效不能当作0或变化。两期是2024-05-10和2024-11-06，差值统一为11月减5月，仅描述季节差异，不归因为建设或退化。\r\n有效掩膜中1为有效、0为无效，0是有意义的标记值，不是缺失值。统计有效比例时分母是范围内全部像元中心数；指数均值的分母是相应指数有效像元数，两者须区分。\r\n输出必须保留规定CRS、网格、波段/字段及无效掩膜。NoData的实际数值编码可不同，但有效位置须一致。面积按任务定义的平面几何或像元数×像元面积计算，不能混用；空类别是否保留按任务约定。表格输出采用JSON对象或记录数组；多产物输出使用具名结果清单。\r\n\r\n\r\n输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。\r\n\r\n稳定编号与类别约定：category=gain/loss/persistent。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"category\",\r\n    \"pixel_count\",\r\n    \"area_m2\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"category\"\r\n  ],\r\n  \"crs\": \"EPSG:32650\",\r\n  \"exact_fields\": [\r\n    \"pixel_count\"\r\n  ],\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-06,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"null_statistics\": \"empty count=0; missing means and undefined differences=null; retain empty classes when requested\",\r\n  \"layer_policy\": \"one GeoPackage layer; layer name unrestricted\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "img_may",
+      "type": "Raster",
+      "revision": "candidate-269ac75b04efa18d",
+      "path": "inputs/resource_000.tif",
+      "title": "img_may",
+      "sha256": "269ac75b04efa18da7f9ef1262a9c8b1d9b0ad3c1feec7fb6bd441ded92dec54",
+      "raster": {
+        "bands": [
+          "B3",
+          "B4",
+          "B8"
+        ],
+        "crs": "EPSG:32650",
+        "width": 1020,
+        "height": 1020,
+        "transform": [
+          10.0,
+          0.0,
+          665100.0,
+          0.0,
+          -10.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    },
+    {
+      "id": "img_nov",
+      "type": "Raster",
+      "revision": "candidate-f3005460344c8104",
+      "path": "inputs/resource_001.tif",
+      "title": "img_nov",
+      "sha256": "f3005460344c81040b458fb0d2b29c6f0ef8c0b89c14844174b88d97bf7acce9",
+      "raster": {
+        "bands": [
+          "B3",
+          "B4",
+          "B8"
+        ],
+        "crs": "EPSG:32650",
+        "width": 1020,
+        "height": 1020,
+        "transform": [
+          10.0,
+          0.0,
+          665100.0,
+          0.0,
+          -10.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    },
+    {
+      "id": "mask_pair",
+      "type": "Raster",
+      "revision": "candidate-17af5f291c8c9847",
+      "path": "inputs/resource_002.tif",
+      "title": "mask_pair",
+      "sha256": "17af5f291c8c98475066280bad13548ad1e80459285dd52c4fbe6b802a2e72e1",
+      "raster": {
+        "bands": [
+          "both_dates_valid_1"
+        ],
+        "crs": "EPSG:32650",
+        "width": 1020,
+        "height": 1020,
+        "transform": [
+          10.0,
+          0.0,
+          665100.0,
+          0.0,
+          -10.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "category",
+      "pixel_count",
+      "area_m2"
+    ],
+    "key_fields": [
+      "category"
+    ],
+    "crs": "EPSG:32650",
+    "exact_fields": [
+      "pixel_count"
+    ],
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-06,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+    "layer_policy": "one GeoPackage layer; layer name unrestricted"
+  },
+  "reference_path": "private/34/result.gpkg"
+}

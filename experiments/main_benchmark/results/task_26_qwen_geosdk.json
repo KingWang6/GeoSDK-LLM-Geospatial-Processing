@@ -1,0 +1,35 @@
+{
+  "task_number": "26",
+  "original_task_id": "N14",
+  "model": "qwen",
+  "arm": "sdk",
+  "episode_id": "N14-sdk-r01",
+  "primary_correct": true,
+  "raw_correct": true,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 4,
+    "reference_rows": 4,
+    "fields": {
+      "sport_area_m2": true,
+      "grid_id": true,
+      "campus_area_m2": true,
+      "green_area_m2": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/26/qwen/sdk/result.gpkg",
+  "file_sha256": {
+    "program.py": "2a4e3ffc7dfbeb48ec255924c0b08b637817db111f4d2c85c1ec595c36482c8c",
+    "graph.json": "b1aa4df2c1ba1f69f15cc71f4475bdaaec8530e6100617c72e3423682104f98d",
+    "result.gpkg": "b52eb591b2c2a87e6c06e005c922f1867054d60bcbae4c7559f08ddf0524ba5c"
+  },
+  "archived_outcome_sha256": "f3dc2dd6d70cd124b41028d7a570948c0b895448d577a0c2c6bef53489d3c07e"
+}

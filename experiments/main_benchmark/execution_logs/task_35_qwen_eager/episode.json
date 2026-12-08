@@ -1,0 +1,67 @@
+{
+  "id": "35-eager-r01",
+  "task_id": "35",
+  "arm": "eager",
+  "repetition": 1,
+  "context": "contexts/35-eager-r01.json",
+  "context_sha256": "3b211ccb475e9b3d30b0d660bc4291175710ac504962a5f9a82bd5acaacb7d4b",
+  "model_requests": 1,
+  "elapsed_s": 9.022659699985525,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 2.5753341000236105,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\episodes\\35-eager-r01\\attempt-00\\request\\program.py\", line 77, in <module>\r\n    result = vector_rename_properties(result, old=['may_count', 'pair_idx_count'],\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^\r\nNameError: name 'vector_rename_properties' is not defined. Did you mean: 'table_rename_properties'?\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\episodes\\35-eager-r01\\attempt-00\\request\\program.py\", line 77, in <module>\r\n    result = vector_rename_properties(result, old=['may_count', 'pair_idx_count'],\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^\r\nNameError: name 'vector_rename_properties' is not defined. Did you mean: 'table_rename_properties'?\r\n"
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 2.5753341000236105,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\episodes\\35-eager-r01\\attempt-00\\request\\program.py\", line 77, in <module>\r\n    result = vector_rename_properties(result, old=['may_count', 'pair_idx_count'],\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^\r\nNameError: name 'vector_rename_properties' is not defined. Did you mean: 'table_rename_properties'?\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\qwen\\episodes\\35-eager-r01\\attempt-00\\request\\program.py\", line 77, in <module>\r\n    result = vector_rename_properties(result, old=['may_count', 'pair_idx_count'],\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^\r\nNameError: name 'vector_rename_properties' is not defined. Did you mean: 'table_rename_properties'?\r\n"
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 69.36379440000746,
+  "provider_reported_usage": {
+    "prompt_tokens": 15006,
+    "completion_tokens": 13354,
+    "total_tokens": 28360
+  },
+  "requests_with_usage": 1
+}

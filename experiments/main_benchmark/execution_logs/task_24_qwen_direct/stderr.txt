@@ -1,0 +1,4 @@
+<PROJECT_ROOT>\runtime\experiment-new20-qwen_local-r1-v1\episodes\N12-python-r01\attempt-00\request\program.py:17: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  district_union = district.geometry.unary_union
+<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\core\generic.py:6448: FutureWarning: Overriding the CRS of a GeoDataFrame that already has CRS. This unsafe behavior will be deprecated in future versions. Use GeoDataFrame.set_crs method instead
+  return object.__setattr__(self, name, value)

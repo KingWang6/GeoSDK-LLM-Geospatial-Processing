@@ -1,0 +1,83 @@
+{
+  "id": "J08-python-r01",
+  "task_id": "J08",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/J08-python-r01.json",
+  "context_sha256": "5d502ddd69895ac55389ed24cb7bb003554265dca003c16bf1102178d662305f",
+  "model_requests": 1,
+  "elapsed_s": 81.89356719999341,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.9770919000002323,
+      "infrastructure_error": false,
+      "diagnostic": "<PROJECT_ROOT>\\runtime\\experiment-old20-kimi-r1-v1\\episodes\\J08-python-r01\\attempt-00\\request\\program.py:31: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.\r\n  fused = reach.geometry.unary_union\r\n<PROJECT_ROOT>\\runtime\\experiment-old20-kimi-r1-v1\\episodes\\J08-python-r01\\attempt-00\\request\\program.py:31: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.\r\n  fused = reach.geometry.unary_union\r\n<PROJECT_ROOT>\\runtime\\experiment-old20-kimi-r1-v1\\episodes\\J08-python-r01\\attempt-00\\request\\program.py:31: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.\r\n  fused = reach.geometry.unary_union\r\n"
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 3,
+      "reference_rows": 3,
+      "fields": {
+        "bus_records": true,
+        "new_unique_xy": true,
+        "bus_unique_xy": true,
+        "minutes": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.9770919000002323,
+      "infrastructure_error": false,
+      "diagnostic": "<PROJECT_ROOT>\\runtime\\experiment-old20-kimi-r1-v1\\episodes\\J08-python-r01\\attempt-00\\request\\program.py:31: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.\r\n  fused = reach.geometry.unary_union\r\n<PROJECT_ROOT>\\runtime\\experiment-old20-kimi-r1-v1\\episodes\\J08-python-r01\\attempt-00\\request\\program.py:31: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.\r\n  fused = reach.geometry.unary_union\r\n<PROJECT_ROOT>\\runtime\\experiment-old20-kimi-r1-v1\\episodes\\J08-python-r01\\attempt-00\\request\\program.py:31: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.\r\n  fused = reach.geometry.unary_union\r\n"
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 3,
+      "reference_rows": 3,
+      "fields": {
+        "bus_records": true,
+        "new_unique_xy": true,
+        "bus_unique_xy": true,
+        "minutes": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 80.54538229999889,
+  "provider_reported_usage": {
+    "prompt_tokens": 9397,
+    "completion_tokens": 2703,
+    "total_tokens": 12100
+  },
+  "requests_with_usage": 1
+}

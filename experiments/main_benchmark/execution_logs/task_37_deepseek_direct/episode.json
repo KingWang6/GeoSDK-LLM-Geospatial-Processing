@@ -1,0 +1,63 @@
+{
+  "id": "R08-python-r01",
+  "task_id": "R08",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/R08-python-r01.json",
+  "context_sha256": "42d881f4e141ae15a0409536184c62a18fc6ff1ba1be06c90e6cff82f9c011da",
+  "model_requests": 1,
+  "elapsed_s": 61.65955380000014,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.8585056000010809,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "error": {
+      "code": "OUTPUT_CONTRACT",
+      "message": "Write the documented self-contained GeoTIFF/GeoPackage/JSON output at the output target; named manifests must reference existing relative artifacts; maximum 250MB",
+      "details": {}
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.8585056000010809,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "error": {
+      "code": "OUTPUT_CONTRACT",
+      "message": "Write the documented self-contained GeoTIFF/GeoPackage/JSON output at the output target; named manifests must reference existing relative artifacts; maximum 250MB",
+      "details": {}
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 58.786110299999564,
+  "provider_reported_usage": {
+    "prompt_tokens": 9787,
+    "completion_tokens": 6185,
+    "total_tokens": 15972
+  },
+  "requests_with_usage": 1
+}

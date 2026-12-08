@@ -1,0 +1,34 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\K02-python-r01\attempt-00\request\program.py", line 99, in <module>
+    main()
+  File "<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\K02-python-r01\attempt-00\request\program.py", line 74, in main
+    roads_utm["geometry"] = roads_utm.geometry.apply(safe_lines)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\geopandas\geoseries.py", line 811, in apply
+    result = super().apply(func, args=args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\core\series.py", line 5575, in apply
+    ).apply()
+      ^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\core\apply.py", line 1749, in apply
+    return self.apply_standard()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\core\apply.py", line 1807, in apply_standard
+    mapped = obj._map_values(mapper=curried)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\core\base.py", line 1076, in _map_values
+    return arr.map(mapper, na_action=na_action)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\core\arrays\base.py", line 3006, in map
+    result = map_array(self, mapper, na_action=na_action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\pandas\core\algorithms.py", line 2007, in map_array
+    return lib.map_infer(values, mapper)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 3390, in pandas._libs.lib.map_infer
+  File "<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\K02-python-r01\attempt-00\request\program.py", line 22, in safe_lines
+    merged = linemerge(geom)
+             ^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\shapely\ops.py", line 114, in linemerge
+    raise ValueError(f"Cannot linemerge {lines}")
+ValueError: Cannot linemerge LINESTRING (655113.1839021123 3549630.3216455607, 655134.1946818056 3549645.8801856088)

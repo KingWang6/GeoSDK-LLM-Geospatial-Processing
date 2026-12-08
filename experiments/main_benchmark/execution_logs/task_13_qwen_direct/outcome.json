@@ -1,0 +1,24 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": null,
+  "execution_success": false,
+  "output_success": false,
+  "correct": false,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 1,
+    "timed_out": false,
+    "elapsed_s": 0.503041400006623,
+    "infrastructure_error": false,
+    "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-new20-qwen_local-r1-v1\\episodes\\N01-python-r01\\attempt-00\\request\\program.py\", line 3, in <module>\r\n    from rasterio.features import connected_components, shapes\r\nImportError: cannot import name 'connected_components' from 'rasterio.features' (<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\rasterio\\features.py)\r\n"
+  },
+  "error": {
+    "code": "EXECUTION",
+    "message": "Program execution failed",
+    "details": {
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-new20-qwen_local-r1-v1\\episodes\\N01-python-r01\\attempt-00\\request\\program.py\", line 3, in <module>\r\n    from rasterio.features import connected_components, shapes\r\nImportError: cannot import name 'connected_components' from 'rasterio.features' (<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\rasterio\\features.py)\r\n"
+    }
+  }
+}

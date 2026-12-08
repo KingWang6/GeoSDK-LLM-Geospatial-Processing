@@ -1,0 +1,10 @@
+```python
+dem = geo.raster("landuse_dem")
+focal_max = dem.focal("max", 3)
+focal_min = dem.focal("min", 3)
+relief = focal_max.subtract(focal_min)
+landuse = geo.vector("landuse")
+stats = geo.zonal_statistics_centers(relief, landuse, "Elevation", ["count", "mean"], prefix="stat")
+stats = stats.rename_properties(["stat_count", "stat_mean"], ["relief_count", "mean_relief_m"])
+result = stats.select_properties("source_id", "landuse", "relief_count", "mean_relief_m")
+```

@@ -1,0 +1,698 @@
+{
+  "schema": "experiment-raster-download/1",
+  "downloaded_utc": "2026-11-04T18:37:17.217769+00:00",
+  "aoi_side_m": 10200,
+  "prepared_crs": "EPSG:32650",
+  "selection_policy": "Top scene cloud-cover candidates within fixed seasonal windows; first >=95% SCL classes 4/5/6 over fixed AOI. No task outcomes used.",
+  "sentinel2": {
+    "selections": [
+      {
+        "season": "spring",
+        "item_id": "S2B_T50SPA_20240510T025315_L2A",
+        "datetime": "2024-05-10T02:58:56.417000Z",
+        "scene_cloud_percent": 0.189687,
+        "valid_fraction": 0.989042675893887,
+        "conversions": {
+          "B3": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/50/S/PA/2024/5/S2B_T50SPA_20240510T025315_L2A/B03.tif"
+          },
+          "B4": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/50/S/PA/2024/5/S2B_T50SPA_20240510T025315_L2A/B04.tif"
+          },
+          "B8": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/50/S/PA/2024/5/S2B_T50SPA_20240510T025315_L2A/B08.tif"
+          }
+        }
+      },
+      {
+        "season": "autumn",
+        "item_id": "S2B_T50SPA_20241106T025602_L2A",
+        "datetime": "2024-11-06T02:58:50.378000Z",
+        "scene_cloud_percent": 0.004512,
+        "valid_fraction": 0.9995770857362553,
+        "conversions": {
+          "B3": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/50/S/PA/2024/11/S2B_T50SPA_20241106T025602_L2A/B03.tif"
+          },
+          "B4": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/50/S/PA/2024/11/S2B_T50SPA_20241106T025602_L2A/B04.tif"
+          },
+          "B8": {
+            "scale": 0.0001,
+            "offset": -0.1,
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/50/S/PA/2024/11/S2B_T50SPA_20241106T025602_L2A/B08.tif"
+          }
+        }
+      }
+    ],
+    "common_valid_fraction": 0.9886197616301422
+  },
+  "dem": [
+    {
+      "site": "nanjing_jiangning",
+      "source_item": "Copernicus_DSM_COG_10_N31_00_E118_00_DEM",
+      "source_url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E118_00_DEM/Copernicus_DSM_COG_10_N31_00_E118_00_DEM.tif",
+      "resampling": "bilinear",
+      "vertical_datum": "EGM2008",
+      "type": "DSM"
+    },
+    {
+      "site": "anhui_huangshan",
+      "source_item": "Copernicus_DSM_COG_10_N30_00_E118_00_DEM",
+      "source_url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N30_00_E118_00_DEM/Copernicus_DSM_COG_10_N30_00_E118_00_DEM.tif",
+      "resampling": "bilinear",
+      "vertical_datum": "EGM2008",
+      "type": "DSM"
+    }
+  ],
+  "files": [
+    {
+      "path": "prepared/anhui_huangshan_COP30_DSM_30m.tif",
+      "bytes": 313767,
+      "sha256": "fc2b0b11fc11a45e1d984b06d94cfe1a408b2ed8a88a9aa472e919dfab18bc72",
+      "shape": [
+        1,
+        340,
+        340
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        607560.0,
+        3327600.0,
+        617760.0,
+        3337800.0
+      ],
+      "resolution": [
+        30.0,
+        30.0
+      ],
+      "transform": [
+        30.0,
+        0.0,
+        607560.0,
+        0.0,
+        -30.0,
+        3337800.0
+      ],
+      "bands": [
+        "Elevation"
+      ],
+      "nodata": -9999.0,
+      "valid_fraction": 1.0,
+      "min": 274.1275939941406,
+      "max": 1826.8197021484375
+    },
+    {
+      "path": "prepared/jiangning_20240510_reflectance_B3_B4_B8_10m.tif",
+      "bytes": 9587504,
+      "sha256": "269ac75b04efa18da7f9ef1262a9c8b1d9b0ad3c1feec7fb6bd441ded92dec54",
+      "shape": [
+        3,
+        1020,
+        1020
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        665100.0,
+        3525720.0,
+        675300.0,
+        3535920.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        665100.0,
+        0.0,
+        -10.0,
+        3535920.0
+      ],
+      "bands": [
+        "B3",
+        "B4",
+        "B8"
+      ],
+      "nodata": -9999.0,
+      "valid_fraction": 0.989042675893887,
+      "min": -0.0073000043630599976,
+      "max": 2.0216000080108643
+    },
+    {
+      "path": "prepared/jiangning_20240510_valid_mask_10m.tif",
+      "bytes": 10250,
+      "sha256": "8599b2fff1ad6983294f5f923d47f703708226c90c8c6cd1b63e5b9684a19c17",
+      "shape": [
+        1,
+        1020,
+        1020
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        665100.0,
+        3525720.0,
+        675300.0,
+        3535920.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        665100.0,
+        0.0,
+        -10.0,
+        3535920.0
+      ],
+      "bands": [
+        "valid_1_invalid_0"
+      ],
+      "nodata": null,
+      "valid_fraction": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "path": "prepared/jiangning_20241106_reflectance_B3_B4_B8_10m.tif",
+      "bytes": 9785100,
+      "sha256": "f3005460344c81040b458fb0d2b29c6f0ef8c0b89c14844174b88d97bf7acce9",
+      "shape": [
+        3,
+        1020,
+        1020
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        665100.0,
+        3525720.0,
+        675300.0,
+        3535920.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        665100.0,
+        0.0,
+        -10.0,
+        3535920.0
+      ],
+      "bands": [
+        "B3",
+        "B4",
+        "B8"
+      ],
+      "nodata": -9999.0,
+      "valid_fraction": 0.9995770857362553,
+      "min": -0.03970000147819519,
+      "max": 1.4719998836517334
+    },
+    {
+      "path": "prepared/jiangning_20241106_valid_mask_10m.tif",
+      "bytes": 5958,
+      "sha256": "01bae39eb0f53693cfcd3991a8c723c92df63f378ffa52c625e6cc7a4332e4be",
+      "shape": [
+        1,
+        1020,
+        1020
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        665100.0,
+        3525720.0,
+        675300.0,
+        3535920.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        665100.0,
+        0.0,
+        -10.0,
+        3535920.0
+      ],
+      "bands": [
+        "valid_1_invalid_0"
+      ],
+      "nodata": null,
+      "valid_fraction": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "path": "prepared/jiangning_pair_common_valid_mask_10m.tif",
+      "bytes": 10295,
+      "sha256": "17af5f291c8c98475066280bad13548ad1e80459285dd52c4fbe6b802a2e72e1",
+      "shape": [
+        1,
+        1020,
+        1020
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        665100.0,
+        3525720.0,
+        675300.0,
+        3535920.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        665100.0,
+        0.0,
+        -10.0,
+        3535920.0
+      ],
+      "bands": [
+        "both_dates_valid_1"
+      ],
+      "nodata": null,
+      "valid_fraction": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "path": "prepared/nanjing_jiangning_COP30_DSM_30m.tif",
+      "bytes": 362103,
+      "sha256": "f8abfc608741ac60849cc5dbd7b2cb9884af7e5087e237d3a06d172400d28722",
+      "shape": [
+        1,
+        340,
+        340
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        665100.0,
+        3525720.0,
+        675300.0,
+        3535920.0
+      ],
+      "resolution": [
+        30.0,
+        30.0
+      ],
+      "transform": [
+        30.0,
+        0.0,
+        665100.0,
+        0.0,
+        -30.0,
+        3535920.0
+      ],
+      "bands": [
+        "Elevation"
+      ],
+      "nodata": -9999.0,
+      "valid_fraction": 1.0,
+      "min": -26.0,
+      "max": 227.3672332763672
+    },
+    {
+      "path": "source_clips/anhui_huangshan_COP30_DSM_native.tif",
+      "bytes": 357521,
+      "sha256": "c95d924404d492cfe68731771a5c0e3a219a131243ae24f18cdc12c2c9f0da03",
+      "shape": [
+        1,
+        340,
+        390
+      ],
+      "crs": "EPSG:4326",
+      "bounds": [
+        118.11541666666668,
+        30.073194444444443,
+        118.22375000000001,
+        30.167638888888888
+      ],
+      "resolution": [
+        0.0002777777777777778,
+        0.0002777777777777778
+      ],
+      "transform": [
+        0.0002777777777777778,
+        0.0,
+        118.11541666666668,
+        0.0,
+        -0.0002777777777777778,
+        30.167638888888888
+      ],
+      "bands": [
+        "Elevation"
+      ],
+      "nodata": null,
+      "valid_fraction": 1.0,
+      "min": 270.1642150878906,
+      "max": 1832.84130859375
+    },
+    {
+      "path": "source_clips/jiangning_20240510_B3_DN_10m.tif",
+      "bytes": 1522860,
+      "sha256": "89c972c9a5ab70cf4de8867030e0042026d49367d72ada8c6bfc0b50ff7f55dc",
+      "shape": [
+        1,
+        1020,
+        1020
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        665100.0,
+        3525720.0,
+        675300.0,
+        3535920.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        665100.0,
+        0.0,
+        -10.0,
+        3535920.0
+      ],
+      "bands": [
+        "B3"
+      ],
+      "nodata": 0.0,
+      "valid_fraction": 1.0,
+      "min": 927.0,
+      "max": 21216.0
+    },
+    {
+      "path": "source_clips/jiangning_20240510_B4_DN_10m.tif",
+      "bytes": 1550272,
+      "sha256": "358e9c768835f8b49bdf07364d83d0e1ebcd23644d0941e27d22ba716f76332f",
+      "shape": [
+        1,
+        1020,
+        1020
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        665100.0,
+        3525720.0,
+        675300.0,
+        3535920.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        665100.0,
+        0.0,
+        -10.0,
+        3535920.0
+      ],
+      "bands": [
+        "B4"
+      ],
+      "nodata": 0.0,
+      "valid_fraction": 1.0,
+      "min": 1007.0,
+      "max": 19824.0
+    },
+    {
+      "path": "source_clips/jiangning_20240510_B8_DN_10m.tif",
+      "bytes": 1675534,
+      "sha256": "2169775ec26c92158a987f6864a4d58eb4a8cb3b1dfe6b7723eca72af80ff349",
+      "shape": [
+        1,
+        1020,
+        1020
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        665100.0,
+        3525720.0,
+        675300.0,
+        3535920.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        665100.0,
+        0.0,
+        -10.0,
+        3535920.0
+      ],
+      "bands": [
+        "B8"
+      ],
+      "nodata": 0.0,
+      "valid_fraction": 1.0,
+      "min": 1115.0,
+      "max": 17409.0
+    },
+    {
+      "path": "source_clips/jiangning_20240510_SCL_20m.tif",
+      "bytes": 35858,
+      "sha256": "54285f77f4b12a1ff44680117beb819405a927b28895428e7dc52af0d4a81859",
+      "shape": [
+        1,
+        510,
+        510
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        665100.0,
+        3525720.0,
+        675300.0,
+        3535920.0
+      ],
+      "resolution": [
+        20.0,
+        20.0
+      ],
+      "transform": [
+        20.0,
+        0.0,
+        665100.0,
+        0.0,
+        -20.0,
+        3535920.0
+      ],
+      "bands": [
+        "SCL"
+      ],
+      "nodata": 0.0,
+      "valid_fraction": 1.0,
+      "min": 2.0,
+      "max": 7.0
+    },
+    {
+      "path": "source_clips/jiangning_20241106_B3_DN_10m.tif",
+      "bytes": 1535921,
+      "sha256": "5446a9ce727330e9b9adeb887d05688f8b277f9ae47a89c5699cc5ce1f903dd1",
+      "shape": [
+        1,
+        1020,
+        1020
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        665100.0,
+        3525720.0,
+        675300.0,
+        3535920.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        665100.0,
+        0.0,
+        -10.0,
+        3535920.0
+      ],
+      "bands": [
+        "B3"
+      ],
+      "nodata": 0.0,
+      "valid_fraction": 1.0,
+      "min": 603.0,
+      "max": 14880.0
+    },
+    {
+      "path": "source_clips/jiangning_20241106_B4_DN_10m.tif",
+      "bytes": 1547269,
+      "sha256": "ae083508f4d763f8e188234b015359487914bee71f7f9c9380265813d65fe19f",
+      "shape": [
+        1,
+        1020,
+        1020
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        665100.0,
+        3525720.0,
+        675300.0,
+        3535920.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        665100.0,
+        0.0,
+        -10.0,
+        3535920.0
+      ],
+      "bands": [
+        "B4"
+      ],
+      "nodata": 0.0,
+      "valid_fraction": 1.0,
+      "min": 955.0,
+      "max": 12120.0
+    },
+    {
+      "path": "source_clips/jiangning_20241106_B8_DN_10m.tif",
+      "bytes": 1665735,
+      "sha256": "23d76f525f3174d7c39fe0ad8c0357c0cecb38d80975cd81e27a53cfc8dbc5cb",
+      "shape": [
+        1,
+        1020,
+        1020
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        665100.0,
+        3525720.0,
+        675300.0,
+        3535920.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        665100.0,
+        0.0,
+        -10.0,
+        3535920.0
+      ],
+      "bands": [
+        "B8"
+      ],
+      "nodata": 0.0,
+      "valid_fraction": 1.0,
+      "min": 1026.0,
+      "max": 15720.0
+    },
+    {
+      "path": "source_clips/jiangning_20241106_SCL_20m.tif",
+      "bytes": 36657,
+      "sha256": "208ac5911145727214ab346af49c93dab73e4f16d9c880c6b16c9915079dde15",
+      "shape": [
+        1,
+        510,
+        510
+      ],
+      "crs": "EPSG:32650",
+      "bounds": [
+        665100.0,
+        3525720.0,
+        675300.0,
+        3535920.0
+      ],
+      "resolution": [
+        20.0,
+        20.0
+      ],
+      "transform": [
+        20.0,
+        0.0,
+        665100.0,
+        0.0,
+        -20.0,
+        3535920.0
+      ],
+      "bands": [
+        "SCL"
+      ],
+      "nodata": 0.0,
+      "valid_fraction": 1.0,
+      "min": 2.0,
+      "max": 6.0
+    },
+    {
+      "path": "source_clips/nanjing_jiangning_COP30_DSM_native.tif",
+      "bytes": 423745,
+      "sha256": "856f3254fd9d38b0447f6fee2fcd05c64f940b42181e901f1cc9520d62c04ca0",
+      "shape": [
+        1,
+        342,
+        400
+      ],
+      "crs": "EPSG:4326",
+      "bounds": [
+        118.74430555555556,
+        31.85291666666667,
+        118.85541666666667,
+        31.947916666666668
+      ],
+      "resolution": [
+        0.0002777777777777778,
+        0.0002777777777777778
+      ],
+      "transform": [
+        0.0002777777777777778,
+        0.0,
+        118.74430555555556,
+        0.0,
+        -0.0002777777777777778,
+        31.947916666666668
+      ],
+      "bands": [
+        "Elevation"
+      ],
+      "nodata": null,
+      "valid_fraction": 1.0,
+      "min": -26.0,
+      "max": 228.94998168945312
+    }
+  ],
+  "source_metadata_note": "Native-pixel subsets only, not complete satellite scenes or DEM tiles.",
+  "task_status": "Data preparation only; not a frozen benchmark or reference answer."
+}

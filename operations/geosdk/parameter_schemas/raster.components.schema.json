@@ -1,0 +1,20 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "band": {
+      "title": "Band",
+      "type": "string"
+    },
+    "min_cells": {
+      "default": 1,
+      "minimum": 1,
+      "title": "Min Cells",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "band"
+  ],
+  "title": "ComponentsParams",
+  "type": "object"
+}

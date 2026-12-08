@@ -1,0 +1,33 @@
+输入标识：campus、sports、green、water。
+
+对每个运动设施，计算其 50 米缓冲内校内绿地的去重面积，以及设施面到校内最近水体面的最短平面距离。保留设施 source_id 和设施原几何，并记录最近水体 source_id；距离相同的候选按水体 source_id 最小者取值。距离及面积采用 EPSG:32650。
+
+
+输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "source_id",
+    "green50_m2",
+    "nearest_water_id",
+    "water_dist_m"
+  ],
+  "key_fields": [
+    "source_id"
+  ],
+  "crs": "EPSG:32650",
+  "exact_fields": [
+    "source_id",
+    "nearest_water_id"
+  ],
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+  "layer_policy": "one GeoPackage layer; layer name unrestricted"
+}

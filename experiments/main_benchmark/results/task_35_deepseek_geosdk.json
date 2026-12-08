@@ -1,0 +1,43 @@
+{
+  "task_number": "35",
+  "original_task_id": "R05",
+  "model": "deepseek",
+  "arm": "sdk",
+  "episode_id": "R05-sdk-r01",
+  "primary_correct": true,
+  "raw_correct": true,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 9,
+    "reference_rows": 9,
+    "fields": {
+      "pair_valid_ratio": true,
+      "may_valid_ratio": true,
+      "n_index_pair": true,
+      "may_pair_mean": true,
+      "paired_difference": true,
+      "nov_valid_ratio": true,
+      "n_total": true,
+      "grid_id": true,
+      "may_own_mean": true,
+      "nov_own_mean": true,
+      "own_difference": true,
+      "nov_pair_mean": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/35/deepseek/sdk/result.gpkg",
+  "file_sha256": {
+    "program.py": "99f9139bc1f95f12f86e6010d357627550d62edf95eee3aa1f7d19d573666bf7",
+    "graph.json": "c4048f3b08a64dab508bab4941b3ca629e04020f1191f6fcae842868d27a3872",
+    "result.gpkg": "0c16a539028b7cd8661fd78a1b4340df12416b47beb47bf12ee83f83a2d7489f"
+  },
+  "archived_outcome_sha256": "e79b7569387ea3c9b39b94c2f49edb23491a5abed8a559943ec835fda3682c9f"
+}

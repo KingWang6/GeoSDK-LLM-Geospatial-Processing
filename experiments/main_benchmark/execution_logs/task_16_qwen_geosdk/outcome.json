@@ -1,0 +1,19 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": false,
+  "execution_success": false,
+  "output_success": false,
+  "correct": false,
+  "infrastructure_error": false,
+  "error": {
+    "code": "CALL_ARGUMENTS",
+    "message": "Invalid SDK call arguments",
+    "details": {
+      "method": "compare",
+      "line": 3,
+      "reason": "RasterExpr.compare() got an unexpected keyword argument 'scalar'"
+    }
+  }
+}

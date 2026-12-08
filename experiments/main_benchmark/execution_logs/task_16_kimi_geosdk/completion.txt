@@ -1,0 +1,9 @@
+```python
+dsm = geo.raster('dsm_hs')
+slope = dsm.terrain('slope', band='Elevation', z_factor=1.0)
+target = slope.compare('ge', 25)
+target = target.rename('mask')
+patches = target.components(band='mask', min_cells=20, values=slope)
+patches = patches.rename_properties(['mean_value'], ['mean_slope_deg'])
+result = patches.select_properties('patch_id', 'pixel_count', 'area_m2', 'mean_slope_deg')
+```

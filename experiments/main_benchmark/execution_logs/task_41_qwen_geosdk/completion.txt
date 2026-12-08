@@ -1,0 +1,8 @@
+```python
+blocks = geo.vector("blocks")
+parcels = geo.vector("parcels")
+parcels1 = parcels.filter("landuse", "eq", 1)
+blocks_counted = blocks.spatial_count(parcels1, field="code1_count")
+blocks_measured = blocks_counted.measure(field="block_area_m2", metric="area")
+result = blocks_measured.select_properties("source_id", "block_area_m2", "code1_count")
+```

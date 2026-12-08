@@ -1,0 +1,22 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "scalar": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Scalar"
+    }
+  },
+  "title": "BinaryParams",
+  "type": "object"
+}

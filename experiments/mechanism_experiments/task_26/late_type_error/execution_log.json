@@ -1,0 +1,49 @@
+{
+  "task_id": "26",
+  "case": "late_type_error",
+  "sdk": {
+    "completed_operations": [],
+    "phase": "source_compilation",
+    "error": {
+      "code": "INPUT_TYPE",
+      "message": "Input has the wrong data type",
+      "details": {
+        "input": "image",
+        "line": 15
+      }
+    },
+    "actual_kernel_calls": 0,
+    "reference_passed": null
+  },
+  "eager": {
+    "phase": "function_execution",
+    "completed_operations": [
+      "vector.load",
+      "vector.load",
+      "vector.load",
+      "vector.reproject",
+      "vector.reproject",
+      "vector.reproject",
+      "vector.grid",
+      "vector.clip",
+      "vector.measure",
+      "vector.dissolve",
+      "vector.dissolve",
+      "vector.overlap_area",
+      "vector.overlap_area",
+      "vector.select"
+    ],
+    "error": {
+      "code": "INPUT_TYPE",
+      "message": "Input has the wrong data type",
+      "details": {
+        "operation": "statistics.zonal",
+        "input": "image",
+        "expected": "Raster",
+        "actual": "Vector"
+      }
+    },
+    "actual_kernel_calls": 14,
+    "reference_passed": null
+  }
+}

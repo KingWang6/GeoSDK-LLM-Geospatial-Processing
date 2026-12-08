@@ -1,0 +1,149 @@
+{
+  "task_id": "32",
+  "original_task_id": "N20",
+  "category": "Integrated",
+  "task_description": "输入标识：bus_routes, aoi_nj, img_may, img_nov, mask_pair。\r\n\r\n输入：`bus_routes,aoi_nj,img_may,img_nov,mask_pair`。保留AOI内有非零长度的源线路；按源线路把区内线段50米缓冲融合并裁到AOI，统计成对NDVI有效像元数与其中`delta_ndvi≤−0.2`的像元数，计算比例；输出仍为源线路的区内线几何。GeoPackage线字段：`source_id,n_pair,n_decrease,decrease_ratio`。\r\n\r\n公开计算口径（两组相同）：\r\n影像是prepared反射率，B3/B4/B8；NDVI=(B8−B4)/(B8+B4)，NDWI=(B3−B8)/(B3+B8)。输入无效或分母绝对值≤1e−6时指数无效。两期比较只在所需指数均有效且mask_pair=1的像元上进行；差值为11月减5月。掩膜0是有效标记值，不是NoData。\r\n距离、长度和面积使用EPSG:32650。10米像元面积100平方米，30米像元面积900平方米；仅按几何内像元中心统计。source_id为原始零起始行号。空统计计数为0，未定义均值或差值为null。\r\n斑块题使用四邻域，保留孔洞；先排除小斑块，再按最北、最西首个像元排序，patch_id自1开始，不输出背景。\r\n沿线采样题保留原始线坐标方向、重走和自交；只有离开采样区域后再次进入才拆部件。每部件包含起终点，末端不足间距仍加终点且不重复。部件按有向端点、原部件及原链距排序，part_id自0开始，chainage_m在各部件重置；第一点或相邻值无效时相邻差为null。\r\n输出仅保留规定字段、CRS和几何/栅格网格；交付为单图层GeoPackage或指定GeoTIFF。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"source_id\",\r\n    \"n_pair\",\r\n    \"n_decrease\",\r\n    \"decrease_ratio\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"source_id\"\r\n  ],\r\n  \"exact_fields\": [\r\n    \"source_id\",\r\n    \"n_pair\",\r\n    \"n_decrease\"\r\n  ],\r\n  \"crs\": \"EPSG:32650\",\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-06,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"layer_policy\": \"one GeoPackage layer\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "bus_routes",
+      "type": "Vector",
+      "revision": "candidate-25d276eca71cb7de",
+      "path": "inputs/resource_000.gpkg",
+      "title": "bus_routes",
+      "sha256": "25d276eca71cb7de4346e7aa26f68c7165a1220e25fe59664342467754ce81ee",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "LineString"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "aoi_nj",
+      "type": "Vector",
+      "revision": "candidate-7c9175b56ccd3ad2",
+      "path": "inputs/resource_001.gpkg",
+      "title": "aoi_nj",
+      "sha256": "7c9175b56ccd3ad20f7733ec3d532ce049eef84199d1f2e2bd3e7e8b48623afd",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "img_may",
+      "type": "Raster",
+      "revision": "candidate-269ac75b04efa18d",
+      "path": "inputs/resource_002.tif",
+      "title": "img_may",
+      "sha256": "269ac75b04efa18da7f9ef1262a9c8b1d9b0ad3c1feec7fb6bd441ded92dec54",
+      "raster": {
+        "bands": [
+          "B3",
+          "B4",
+          "B8"
+        ],
+        "crs": "EPSG:32650",
+        "width": 1020,
+        "height": 1020,
+        "transform": [
+          10.0,
+          0.0,
+          665100.0,
+          0.0,
+          -10.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    },
+    {
+      "id": "img_nov",
+      "type": "Raster",
+      "revision": "candidate-f3005460344c8104",
+      "path": "inputs/resource_003.tif",
+      "title": "img_nov",
+      "sha256": "f3005460344c81040b458fb0d2b29c6f0ef8c0b89c14844174b88d97bf7acce9",
+      "raster": {
+        "bands": [
+          "B3",
+          "B4",
+          "B8"
+        ],
+        "crs": "EPSG:32650",
+        "width": 1020,
+        "height": 1020,
+        "transform": [
+          10.0,
+          0.0,
+          665100.0,
+          0.0,
+          -10.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    },
+    {
+      "id": "mask_pair",
+      "type": "Raster",
+      "revision": "candidate-17af5f291c8c9847",
+      "path": "inputs/resource_004.tif",
+      "title": "mask_pair",
+      "sha256": "17af5f291c8c98475066280bad13548ad1e80459285dd52c4fbe6b802a2e72e1",
+      "raster": {
+        "bands": [
+          "both_dates_valid_1"
+        ],
+        "crs": "EPSG:32650",
+        "width": 1020,
+        "height": 1020,
+        "transform": [
+          10.0,
+          0.0,
+          665100.0,
+          0.0,
+          -10.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "source_id",
+      "n_pair",
+      "n_decrease",
+      "decrease_ratio"
+    ],
+    "key_fields": [
+      "source_id"
+    ],
+    "exact_fields": [
+      "source_id",
+      "n_pair",
+      "n_decrease"
+    ],
+    "crs": "EPSG:32650",
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-06,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "layer_policy": "one GeoPackage layer"
+  },
+  "reference_path": "private/32/result.gpkg"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "T08-sdk-r01",
+  "task_id": "T08",
+  "arm": "sdk",
+  "repetition": 1,
+  "context": "contexts/T08-sdk-r01.json",
+  "context_sha256": "fb6ec6d3fc7da3dbcbc963d1b7c2406a1acfec0fe4e13c513b1f92d1a631a504",
+  "model_requests": 1,
+  "elapsed_s": 6.307515199998306,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.0779206000006525,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "grid_and_bands_equal": true,
+      "mask_equal": true,
+      "values_equal": true,
+      "max_abs_error": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": true,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.0779206000006525,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "grid_and_bands_equal": true,
+      "mask_equal": true,
+      "values_equal": true,
+      "max_abs_error": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 5.053663200000301,
+  "provider_reported_usage": {
+    "prompt_tokens": 10403,
+    "completion_tokens": 444,
+    "total_tokens": 10847
+  },
+  "requests_with_usage": 1
+}

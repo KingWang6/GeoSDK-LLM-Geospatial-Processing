@@ -1,0 +1,29 @@
+T01｜土地利用编码1地块的街区相交数量与街区面积
+
+输入资源：blocks, parcels。矢量输入按源行号写入source_id；输入已统一到公开资源目录中的投影坐标系。只统计与街区相交、landuse=1的地块；每个街区输出一行。
+距离、长度、面积均按EPSG:32616投影平面单位计算。仅输出契约指定字段，不输出额外字段。交付单个GeoPackage图层或GeoTIFF，保持输入几何/栅格网格；不使用源目录已有Result/result作为答案。
+
+输出契约：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "source_id",
+    "block_area_m2",
+    "code1_count"
+  ],
+  "key_fields": [
+    "source_id"
+  ],
+  "exact_fields": [
+    "source_id",
+    "code1_count"
+  ],
+  "crs": "EPSG:32616",
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-05,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "layer_policy": "one GeoPackage layer"
+}

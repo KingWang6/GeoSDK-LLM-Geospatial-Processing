@@ -1,0 +1,7 @@
+dsm = geo.raster("dsm_hs")
+elevation = dsm.select("Elevation")
+focal_max = elevation.focal("max", 7)
+focal_min = elevation.focal("min", 7)
+relief = focal_max.subtract(focal_min)
+reclassified = relief.reclassify([100, 200], [1, 2, 3])
+result = reclassified.rename("relief_class_7")

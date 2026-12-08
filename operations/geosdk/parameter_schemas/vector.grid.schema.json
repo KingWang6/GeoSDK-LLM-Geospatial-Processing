@@ -1,0 +1,28 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "columns": {
+      "maximum": 100,
+      "minimum": 1,
+      "title": "Columns",
+      "type": "integer"
+    },
+    "rows": {
+      "maximum": 100,
+      "minimum": 1,
+      "title": "Rows",
+      "type": "integer"
+    },
+    "field": {
+      "default": "grid_id",
+      "title": "Field",
+      "type": "string"
+    }
+  },
+  "required": [
+    "columns",
+    "rows"
+  ],
+  "title": "GridParams",
+  "type": "object"
+}

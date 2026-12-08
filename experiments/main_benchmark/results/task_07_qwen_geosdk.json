@@ -1,0 +1,35 @@
+{
+  "task_number": "07",
+  "original_task_id": "J07",
+  "model": "qwen",
+  "arm": "sdk",
+  "episode_id": "J07-sdk-r01",
+  "primary_correct": true,
+  "raw_correct": true,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 3,
+    "reference_rows": 3,
+    "fields": {
+      "minutes": true,
+      "lost_vs_previous_m2": true,
+      "new_vs_earlier_m2": true,
+      "area_m2": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/07/qwen/sdk/result.gpkg",
+  "file_sha256": {
+    "program.py": "f11ae2b61d079c0ded90c8c75f29a3b3968c820e6dfb269cc7c74de920fbcfe7",
+    "graph.json": "9f420bfe6357e175b6fabb7ebacd5d101dffaa3bcc7fa34b560599b4d5bed417",
+    "result.gpkg": "2ce80ae5abb66f508cae756f6abc0aafd58f98e73949c01b921b767421a785a1"
+  },
+  "archived_outcome_sha256": "174fb402075ccbee21511bb8e5e4ded4078705d26cabd0641bebc0aeed9e7800"
+}

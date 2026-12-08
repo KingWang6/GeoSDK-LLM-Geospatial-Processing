@@ -1,0 +1,73 @@
+{
+  "id": "N20-sdk-r01",
+  "task_id": "N20",
+  "arm": "sdk",
+  "repetition": 1,
+  "context": "contexts/N20-sdk-r01.json",
+  "context_sha256": "e31dd1f18dfb7cbdb57fd41a757104a17dbae6a135b01acf7723d20a99a24d7b",
+  "model_requests": 1,
+  "elapsed_s": 714.1286739000061,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": false,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "error": {
+      "code": "PARAMETER",
+      "message": "Invalid operation parameters",
+      "details": {
+        "errors": [
+          {
+            "type": "string_type",
+            "loc": [
+              "names",
+              0
+            ],
+            "msg": "Input should be a valid string"
+          }
+        ],
+        "line": 18
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": false,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "error": {
+      "code": "PARAMETER",
+      "message": "Invalid operation parameters",
+      "details": {
+        "errors": [
+          {
+            "type": "string_type",
+            "loc": [
+              "names",
+              0
+            ],
+            "msg": "Input should be a valid string"
+          }
+        ],
+        "line": 18
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 714.1080199999997,
+  "provider_reported_usage": {
+    "prompt_tokens": 10953,
+    "completion_tokens": 23066,
+    "total_tokens": 34019
+  },
+  "requests_with_usage": 1
+}

@@ -1,0 +1,81 @@
+{
+  "id": "T10-python-r01",
+  "task_id": "T10",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/T10-python-r01.json",
+  "context_sha256": "0ea776b6be0df4fc3fab4ff80da0e9d5d102e83f99b114b8e6ba2d820eca79c5",
+  "model_requests": 1,
+  "elapsed_s": 21.14313360000051,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.903697400000965,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": true,
+      "rows": 2,
+      "reference_rows": 2,
+      "fields": {
+        "area_m2": true,
+        "pixel_count": true,
+        "elevation_class": true
+      },
+      "geometry_equal": false,
+      "max_geometry_distance": 3919949.828463868,
+      "max_geometry_difference_area": 186070497.90707135
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.903697400000965,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": true,
+      "rows": 2,
+      "reference_rows": 2,
+      "fields": {
+        "area_m2": true,
+        "pixel_count": true,
+        "elevation_class": true
+      },
+      "geometry_equal": false,
+      "max_geometry_distance": 3919949.828463868,
+      "max_geometry_difference_area": 186070497.90707135
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 18.487657700001364,
+  "provider_reported_usage": {
+    "prompt_tokens": 9226,
+    "completion_tokens": 3239,
+    "total_tokens": 12465
+  },
+  "requests_with_usage": 1
+}

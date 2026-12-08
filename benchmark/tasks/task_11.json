@@ -1,0 +1,70 @@
+{
+  "task_id": "11",
+  "original_task_id": "K03",
+  "category": "Vector",
+  "task_description": "输入标识：campus、sports。\r\n\r\n以每个运动设施面为起点生成 150 米平面缓冲，将缓冲融合后限定在校园边界内。输出校园内未被覆盖的连通面片，每条记录包含面片面积、未覆盖总面积、校园面积和覆盖比例。所有计算在 EPSG:32650 下进行；缓冲范围仅表示直线邻近范围。\r\n\r\n\r\n输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。\r\n\r\n稳定编号与类别约定：patch_id 按面片边界框(minx,miny,maxx,maxy)升序，从1开始；边界框相同按标准化几何WKB升序。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"patch_id\",\r\n    \"patch_m2\",\r\n    \"uncovered_total_m2\",\r\n    \"campus_m2\",\r\n    \"covered_ratio\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"patch_id\"\r\n  ],\r\n  \"crs\": \"EPSG:32650\",\r\n  \"exact_fields\": [\r\n    \"patch_id\"\r\n  ],\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-06,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"null_statistics\": \"empty count=0; missing means and undefined differences=null; retain empty classes when requested\",\r\n  \"layer_policy\": \"one GeoPackage layer; layer name unrestricted\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "campus",
+      "type": "Vector",
+      "revision": "candidate-2c5ec3f35dca3ac2",
+      "path": "inputs/resource_000.gpkg",
+      "title": "campus",
+      "sha256": "2c5ec3f35dca3ac2d3c6b35798e1e2a7dde56edd3a7b70381cf33647bc3f8584",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "sports",
+      "type": "Vector",
+      "revision": "candidate-a8f9bac45c336382",
+      "path": "inputs/resource_001.gpkg",
+      "title": "sports",
+      "sha256": "a8f9bac45c3363820b3460855340aa0dee1ae3e0a7a24e5e2dde08173b8112b9",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "patch_id",
+      "patch_m2",
+      "uncovered_total_m2",
+      "campus_m2",
+      "covered_ratio"
+    ],
+    "key_fields": [
+      "patch_id"
+    ],
+    "crs": "EPSG:32650",
+    "exact_fields": [
+      "patch_id"
+    ],
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-06,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+    "layer_policy": "one GeoPackage layer; layer name unrestricted"
+  },
+  "reference_path": "private/11/result.gpkg"
+}

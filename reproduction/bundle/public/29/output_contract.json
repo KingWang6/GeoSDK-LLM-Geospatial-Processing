@@ -1,0 +1,11 @@
+{
+  "type": "Raster",
+  "container": "GeoTIFF",
+  "crs": "EPSG:32650",
+  "bands": [
+    "relief_class_7"
+  ],
+  "grid": "dsm_hs",
+  "numeric_atol": 0,
+  "numeric_rtol": 0
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "39",
+  "case": "unused_branch",
+  "sdk": {
+    "completed_operations": [
+      "vector.load",
+      "vector.load",
+      "raster.load",
+      "vector.reproject",
+      "vector.reproject",
+      "vector.sample_lines",
+      "raster.sample",
+      "vector.lag_difference"
+    ],
+    "phase": "delivered",
+    "graph_nodes": 8,
+    "actual_kernel_calls": 8,
+    "reference_passed": true
+  },
+  "eager": {
+    "phase": "delivered",
+    "completed_operations": [
+      "vector.load",
+      "vector.load",
+      "raster.load",
+      "vector.reproject",
+      "vector.reproject",
+      "vector.sample_lines",
+      "raster.sample",
+      "vector.lag_difference",
+      "vector.buffer",
+      "vector.measure"
+    ],
+    "actual_kernel_calls": 10,
+    "reference_passed": true
+  }
+}

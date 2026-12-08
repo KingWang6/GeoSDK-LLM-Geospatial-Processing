@@ -1,0 +1,87 @@
+{
+  "id": "R11-python-r01",
+  "task_id": "R11",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/R11-python-r01.json",
+  "context_sha256": "618c512b3242674c0a6b5fa8a10e7616cc1ed56340ec5f3430877820b8940988",
+  "model_requests": 1,
+  "elapsed_s": 442.64954959999886,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.2689669000028516,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 4,
+      "reference_rows": 4,
+      "fields": {
+        "may_ndvi_mean": true,
+        "elev_band": true,
+        "nov_ndvi_mean": true,
+        "n_dsm": true,
+        "n_pair30": true,
+        "delta_ndvi_mean": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.2689669000028516,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 4,
+      "reference_rows": 4,
+      "fields": {
+        "may_ndvi_mean": true,
+        "elev_band": true,
+        "nov_ndvi_mean": true,
+        "n_dsm": true,
+        "n_pair30": true,
+        "delta_ndvi_mean": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 440.9834370000026,
+  "provider_reported_usage": {
+    "prompt_tokens": 10024,
+    "completion_tokens": 11454,
+    "total_tokens": 21478
+  },
+  "requests_with_usage": 1
+}

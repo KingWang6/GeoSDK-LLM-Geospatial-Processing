@@ -1,0 +1,887 @@
+{
+  "task_id": "23",
+  "historical_task_id": "N11",
+  "model": "deepseek",
+  "episode_id": "N11-sdk-r01",
+  "failure_stage": "analytical_result",
+  "execution_success": true,
+  "output_success": true,
+  "failure_reasons": [
+    "程序第 35–36 行计算 C300 + (C600 − C300) × (ring_id − 1)。外圈因此得到 C600，题意要求 C600 − C300。13 个外圈的两个计数字段均偏大，差值等于对应内圈计数。",
+    "第 17–18 行只裁剪了用于计数的累计缓冲面。最终输出沿用第 11 行生成的未裁剪 rings，5 个几何在固定精度复评中超差。把实际环形面与同一 AOI 在内存中求交后，这 5 个几何均回到复评容差内。"
+  ],
+  "mismatching_rows_by_field": {
+    "record_count": 13,
+    "unique_xy_count": 13
+  },
+  "failing_geometry_keys": [
+    {
+      "source_id": 21,
+      "ring_id": 2
+    },
+    {
+      "source_id": 22,
+      "ring_id": 1
+    },
+    {
+      "source_id": 22,
+      "ring_id": 2
+    },
+    {
+      "source_id": 23,
+      "ring_id": 1
+    },
+    {
+      "source_id": 23,
+      "ring_id": 2
+    }
+  ],
+  "row_comparison": [
+    {
+      "key": {
+        "source_id": 6,
+        "ring_id": 1
+      },
+      "fields": {
+        "record_count": {
+          "reference": 6,
+          "actual": 6.0,
+          "actual_minus_reference": 0.0
+        },
+        "unique_xy_count": {
+          "reference": 6,
+          "actual": 6.0,
+          "actual_minus_reference": 0.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00037783973889765984,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 6,
+        "ring_id": 2
+      },
+      "fields": {
+        "record_count": {
+          "reference": 0,
+          "actual": 6.0,
+          "actual_minus_reference": 6.0
+        },
+        "unique_xy_count": {
+          "reference": 0,
+          "actual": 6.0,
+          "actual_minus_reference": 6.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165674596,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 7,
+        "ring_id": 1
+      },
+      "fields": {
+        "record_count": {
+          "reference": 15,
+          "actual": 15.0,
+          "actual_minus_reference": 0.0
+        },
+        "unique_xy_count": {
+          "reference": 15,
+          "actual": 15.0,
+          "actual_minus_reference": 0.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00037783973889746815,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 7,
+        "ring_id": 2
+      },
+      "fields": {
+        "record_count": {
+          "reference": 4,
+          "actual": 19.0,
+          "actual_minus_reference": 15.0
+        },
+        "unique_xy_count": {
+          "reference": 4,
+          "actual": 19.0,
+          "actual_minus_reference": 15.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165663793,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 8,
+        "ring_id": 1
+      },
+      "fields": {
+        "record_count": {
+          "reference": 10,
+          "actual": 10.0,
+          "actual_minus_reference": 0.0
+        },
+        "unique_xy_count": {
+          "reference": 10,
+          "actual": 10.0,
+          "actual_minus_reference": 0.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0003778397388971166,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 8,
+        "ring_id": 2
+      },
+      "fields": {
+        "record_count": {
+          "reference": 2,
+          "actual": 12.0,
+          "actual_minus_reference": 10.0
+        },
+        "unique_xy_count": {
+          "reference": 2,
+          "actual": 12.0,
+          "actual_minus_reference": 10.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.001131519216566007,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 10,
+        "ring_id": 1
+      },
+      "fields": {
+        "record_count": {
+          "reference": 15,
+          "actual": 15.0,
+          "actual_minus_reference": 0.0
+        },
+        "unique_xy_count": {
+          "reference": 15,
+          "actual": 15.0,
+          "actual_minus_reference": 0.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00037783973889742587,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 10,
+        "ring_id": 2
+      },
+      "fields": {
+        "record_count": {
+          "reference": 13,
+          "actual": 28.0,
+          "actual_minus_reference": 15.0
+        },
+        "unique_xy_count": {
+          "reference": 13,
+          "actual": 28.0,
+          "actual_minus_reference": 15.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165660293,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 12,
+        "ring_id": 1
+      },
+      "fields": {
+        "record_count": {
+          "reference": 11,
+          "actual": 11.0,
+          "actual_minus_reference": 0.0
+        },
+        "unique_xy_count": {
+          "reference": 11,
+          "actual": 11.0,
+          "actual_minus_reference": 0.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0003778397388974355,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 12,
+        "ring_id": 2
+      },
+      "fields": {
+        "record_count": {
+          "reference": 8,
+          "actual": 19.0,
+          "actual_minus_reference": 11.0
+        },
+        "unique_xy_count": {
+          "reference": 8,
+          "actual": 19.0,
+          "actual_minus_reference": 11.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165659424,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 13,
+        "ring_id": 1
+      },
+      "fields": {
+        "record_count": {
+          "reference": 1,
+          "actual": 1.0,
+          "actual_minus_reference": 0.0
+        },
+        "unique_xy_count": {
+          "reference": 1,
+          "actual": 1.0,
+          "actual_minus_reference": 0.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00037783973889774565,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 13,
+        "ring_id": 2
+      },
+      "fields": {
+        "record_count": {
+          "reference": 8,
+          "actual": 9.0,
+          "actual_minus_reference": 1.0
+        },
+        "unique_xy_count": {
+          "reference": 8,
+          "actual": 9.0,
+          "actual_minus_reference": 1.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165670296,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 14,
+        "ring_id": 1
+      },
+      "fields": {
+        "record_count": {
+          "reference": 10,
+          "actual": 10.0,
+          "actual_minus_reference": 0.0
+        },
+        "unique_xy_count": {
+          "reference": 10,
+          "actual": 10.0,
+          "actual_minus_reference": 0.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00037783973889798293,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 14,
+        "ring_id": 2
+      },
+      "fields": {
+        "record_count": {
+          "reference": 16,
+          "actual": 26.0,
+          "actual_minus_reference": 10.0
+        },
+        "unique_xy_count": {
+          "reference": 16,
+          "actual": 26.0,
+          "actual_minus_reference": 10.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165678432,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 15,
+        "ring_id": 1
+      },
+      "fields": {
+        "record_count": {
+          "reference": 4,
+          "actual": 4.0,
+          "actual_minus_reference": 0.0
+        },
+        "unique_xy_count": {
+          "reference": 4,
+          "actual": 4.0,
+          "actual_minus_reference": 0.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0003778397388971595,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 15,
+        "ring_id": 2
+      },
+      "fields": {
+        "record_count": {
+          "reference": 4,
+          "actual": 8.0,
+          "actual_minus_reference": 4.0
+        },
+        "unique_xy_count": {
+          "reference": 4,
+          "actual": 8.0,
+          "actual_minus_reference": 4.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165664472,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 16,
+        "ring_id": 1
+      },
+      "fields": {
+        "record_count": {
+          "reference": 14,
+          "actual": 14.0,
+          "actual_minus_reference": 0.0
+        },
+        "unique_xy_count": {
+          "reference": 14,
+          "actual": 14.0,
+          "actual_minus_reference": 0.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0003778397388973479,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 16,
+        "ring_id": 2
+      },
+      "fields": {
+        "record_count": {
+          "reference": 16,
+          "actual": 30.0,
+          "actual_minus_reference": 14.0
+        },
+        "unique_xy_count": {
+          "reference": 16,
+          "actual": 30.0,
+          "actual_minus_reference": 14.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165668037,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 17,
+        "ring_id": 1
+      },
+      "fields": {
+        "record_count": {
+          "reference": 10,
+          "actual": 10.0,
+          "actual_minus_reference": 0.0
+        },
+        "unique_xy_count": {
+          "reference": 10,
+          "actual": 10.0,
+          "actual_minus_reference": 0.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0003778397388972652,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 17,
+        "ring_id": 2
+      },
+      "fields": {
+        "record_count": {
+          "reference": 12,
+          "actual": 22.0,
+          "actual_minus_reference": 10.0
+        },
+        "unique_xy_count": {
+          "reference": 12,
+          "actual": 22.0,
+          "actual_minus_reference": 10.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165659575,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 21,
+        "ring_id": 1
+      },
+      "fields": {
+        "record_count": {
+          "reference": 7,
+          "actual": 7.0,
+          "actual_minus_reference": 0.0
+        },
+        "unique_xy_count": {
+          "reference": 7,
+          "actual": 7.0,
+          "actual_minus_reference": 0.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00037783973889700785,
+        "passed": true
+      }
+    },
+    {
+      "key": {
+        "source_id": 21,
+        "ring_id": 2
+      },
+      "fields": {
+        "record_count": {
+          "reference": 7,
+          "actual": 14.0,
+          "actual_minus_reference": 7.0
+        },
+        "unique_xy_count": {
+          "reference": 7,
+          "actual": 14.0,
+          "actual_minus_reference": 7.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 135.60341328009963,
+        "area_difference": 70012.9229976899,
+        "area_limit": 0.0011252517205231427,
+        "passed": false
+      }
+    },
+    {
+      "key": {
+        "source_id": 22,
+        "ring_id": 1
+      },
+      "fields": {
+        "record_count": {
+          "reference": 19,
+          "actual": 19.0,
+          "actual_minus_reference": 0.0
+        },
+        "unique_xy_count": {
+          "reference": 19,
+          "actual": 19.0,
+          "actual_minus_reference": 0.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 6.637939429841936,
+        "area_difference": 527.6266372416579,
+        "area_limit": 0.0003777473686084007,
+        "passed": false
+      }
+    },
+    {
+      "key": {
+        "source_id": 22,
+        "ring_id": 2
+      },
+      "fields": {
+        "record_count": {
+          "reference": 2,
+          "actual": 21.0,
+          "actual_minus_reference": 19.0
+        },
+        "unique_xy_count": {
+          "reference": 2,
+          "actual": 21.0,
+          "actual_minus_reference": 19.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 312.84598681619303,
+        "area_difference": 226884.47600442433,
+        "area_limit": 0.0010841053351080803,
+        "passed": false
+      }
+    },
+    {
+      "key": {
+        "source_id": 23,
+        "ring_id": 1
+      },
+      "fields": {
+        "record_count": {
+          "reference": 11,
+          "actual": 11.0,
+          "actual_minus_reference": 0.0
+        },
+        "unique_xy_count": {
+          "reference": 11,
+          "actual": 11.0,
+          "actual_minus_reference": 0.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 9.243962709791958,
+        "area_difference": 877.9611857766798,
+        "area_limit": 0.00037768308414593205,
+        "passed": false
+      }
+    },
+    {
+      "key": {
+        "source_id": 23,
+        "ring_id": 2
+      },
+      "fields": {
+        "record_count": {
+          "reference": 8,
+          "actual": 19.0,
+          "actual_minus_reference": 11.0
+        },
+        "unique_xy_count": {
+          "reference": 8,
+          "actual": 19.0,
+          "actual_minus_reference": 11.0
+        }
+      },
+      "geometry_reevaluation": {
+        "distance": 317.6101823954933,
+        "area_difference": 229263.30403115004,
+        "area_limit": 0.0010795842605991785,
+        "passed": false
+      }
+    }
+  ],
+  "original_reevaluation_record": {
+    "episode_id": "N11-sdk-r01",
+    "task_id": "N11",
+    "arm": "sdk",
+    "repetition": 1,
+    "raw_correct": false,
+    "reevaluated_correct": false,
+    "changed": false,
+    "infrastructure_error": false,
+    "original_evaluation": {
+      "passed": false,
+      "structure_equal": true,
+      "rows": 26,
+      "reference_rows": 26,
+      "fields": {
+        "record_count": false,
+        "outer_m": true,
+        "inner_m": true,
+        "source_id": true,
+        "ring_id": true,
+        "unique_xy_count": false
+      },
+      "geometry_equal": false,
+      "max_geometry_distance": 317.6101823945887,
+      "max_geometry_difference_area": 229263.30403032945
+    },
+    "reevaluation": {
+      "passed": false,
+      "structure_equal": true,
+      "rows": 26,
+      "reference_rows": 26,
+      "fields": {
+        "record_count": false,
+        "outer_m": true,
+        "inner_m": true,
+        "source_id": true,
+        "ring_id": true,
+        "unique_xy_count": false
+      },
+      "geometry_equal": false,
+      "max_geometry_distance": 317.6101823945887,
+      "max_geometry_difference_area": 229263.30403032945,
+      "raw_geometry_equal": false,
+      "geometry_correction": "fixed_precision_boundary_band_v2",
+      "coordinate_distance_limit_unchanged": 1e-07,
+      "comparison_precision": 1e-08,
+      "normalization": "Both valid geometries normalized in memory; files and attributes unchanged",
+      "geometry_pairs": [
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.00037783973889765984,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.0011315192165674596,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.00037783973889746815,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.0011315192165663793,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.0003778397388971166,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.001131519216566007,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.00037783973889742587,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.0011315192165660293,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.0003778397388974355,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.0011315192165659424,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.00037783973889774565,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.0011315192165670296,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.00037783973889798293,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.0011315192165678432,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.0003778397388971595,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.0011315192165664472,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.0003778397388973479,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.0011315192165668037,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.0003778397388972652,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.0011315192165659575,
+          "passed": true
+        },
+        {
+          "distance": 0.0,
+          "area_difference": 0.0,
+          "area_limit": 0.00037783973889700785,
+          "passed": true
+        },
+        {
+          "distance": 135.60341328009963,
+          "area_difference": 70012.9229976899,
+          "area_limit": 0.0011252517205231427,
+          "passed": false
+        },
+        {
+          "distance": 6.637939429841936,
+          "area_difference": 527.6266372416579,
+          "area_limit": 0.0003777473686084007,
+          "passed": false
+        },
+        {
+          "distance": 312.84598681619303,
+          "area_difference": 226884.47600442433,
+          "area_limit": 0.0010841053351080803,
+          "passed": false
+        },
+        {
+          "distance": 9.243962709791958,
+          "area_difference": 877.9611857766798,
+          "area_limit": 0.00037768308414593205,
+          "passed": false
+        },
+        {
+          "distance": 317.6101823954933,
+          "area_difference": 229263.30403115004,
+          "area_limit": 0.0010795842605991785,
+          "passed": false
+        }
+      ]
+    }
+  },
+  "original_reevaluation_path": "trash/2026-12-05-project-cleanup/original/runtime/experiment-new20-deepseek_thinking32768-reeval-v1/details.json",
+  "copied_files": {
+    "program.py": {
+      "sha256": "fe211ee92022b612d7b607a022a687741f7cad0381c8e058768675bd409d67d6",
+      "original_path": "trash/2026-12-05-project-cleanup/original/runtime/experiment-new20-deepseek_thinking32768-r1-v1/episodes/N11-sdk-r01/attempt-00/request/program.py"
+    },
+    "reference.gpkg": {
+      "sha256": "3e5fc3ffcd2f57c71fcbae4a54ff1d1495eb5a3b12e37296cbde9e14fc9fcad7",
+      "original_path": "trash/2026-12-05-project-cleanup/original/runtime/experiment-bundle-new20-v1/private/N11/result.gpkg"
+    },
+    "actual.gpkg": {
+      "sha256": "d021f8fea545b6cf85ed3bae8cc9bd8acf324e4d849c18904457920f8373343a",
+      "original_path": "trash/2026-12-05-project-cleanup/original/runtime/experiment-new20-deepseek_thinking32768-r1-v1/episodes/N11-sdk-r01/attempt-00/outputs/result.gpkg"
+    }
+  }
+}

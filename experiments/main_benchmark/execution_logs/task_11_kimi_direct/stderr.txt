@@ -1,0 +1,4 @@
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\K03-python-r01\attempt-00\request\program.py:28: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  covered_dissolved = sports_buffered.geometry.unary_union
+<PROJECT_ROOT>\runtime\experiment-old20-kimi-r1-v1\episodes\K03-python-r01\attempt-00\request\program.py:31: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  campus_boundary = campus_32650.geometry.unary_union

@@ -1,0 +1,67 @@
+{
+  "id": "09-eager-r01",
+  "task_id": "09",
+  "arm": "eager",
+  "repetition": 1,
+  "context": "contexts/09-eager-r01.json",
+  "context_sha256": "a3578ff2270a06998afa249f6ae813bb8cbc8ab1b0ed8fdc95e55d121293f68e",
+  "model_requests": 1,
+  "elapsed_s": 2.2841207000019494,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 1.092917200003285,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\episodes\\09-eager-r01\\attempt-00\\request\\program.py\", line 32, in <module>\r\n    green_out = build_category(green_32650, 'green')\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\episodes\\09-eager-r01\\attempt-00\\request\\program.py\", line 19, in build_category\r\n    clipped = vector_clip(collection, campus_diss)\r\n              ^^^^^^^^^^^\r\nNameError: name 'vector_clip' is not defined. Did you mean: 'vector_join'?\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\episodes\\09-eager-r01\\attempt-00\\request\\program.py\", line 32, in <module>\r\n    green_out = build_category(green_32650, 'green')\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\episodes\\09-eager-r01\\attempt-00\\request\\program.py\", line 19, in build_category\r\n    clipped = vector_clip(collection, campus_diss)\r\n              ^^^^^^^^^^^\r\nNameError: name 'vector_clip' is not defined. Did you mean: 'vector_join'?\r\n"
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 1.092917200003285,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\episodes\\09-eager-r01\\attempt-00\\request\\program.py\", line 32, in <module>\r\n    green_out = build_category(green_32650, 'green')\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\episodes\\09-eager-r01\\attempt-00\\request\\program.py\", line 19, in build_category\r\n    clipped = vector_clip(collection, campus_diss)\r\n              ^^^^^^^^^^^\r\nNameError: name 'vector_clip' is not defined. Did you mean: 'vector_join'?\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 34, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\worker.py\", line 17, in main\r\n    namespace = runpy.run_path(str(request / \"program.py\"), init_globals=gis.namespace())\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\episodes\\09-eager-r01\\attempt-00\\request\\program.py\", line 32, in <module>\r\n    green_out = build_category(green_32650, 'green')\r\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\episodes\\09-eager-r01\\attempt-00\\request\\program.py\", line 19, in build_category\r\n    clipped = vector_clip(collection, campus_diss)\r\n              ^^^^^^^^^^^\r\nNameError: name 'vector_clip' is not defined. Did you mean: 'vector_join'?\r\n"
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 161.17124929997954,
+  "provider_reported_usage": {
+    "prompt_tokens": 13704,
+    "completion_tokens": 3804,
+    "total_tokens": 17508
+  },
+  "requests_with_usage": 1
+}

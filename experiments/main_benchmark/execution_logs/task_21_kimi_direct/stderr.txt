@@ -1,0 +1,4 @@
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N09-python-r01\attempt-00\request\program.py:25: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  campus_union = campus.geometry.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N09-python-r01\attempt-00\request\program.py:41: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  sports_buffer_union = sports.geometry.buffer(buffer_distance).unary_union

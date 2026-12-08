@@ -1,0 +1,23 @@
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "source_id",
+    "block_area_m2",
+    "code1_count"
+  ],
+  "key_fields": [
+    "source_id"
+  ],
+  "exact_fields": [
+    "source_id",
+    "code1_count"
+  ],
+  "crs": "EPSG:32616",
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-05,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "layer_policy": "one GeoPackage layer"
+}

@@ -1,0 +1,86 @@
+{
+  "task_id": "33",
+  "original_task_id": "R02",
+  "category": "Raster",
+  "task_description": "输入标识：img_may、mask_may。\r\n\r\n计算5月影像NDWI，以严格大于0.1的有效像元作为水体候选。按四邻域划分连通斑块，只保留不少于5个10米像元的斑块。将每个保留斑块转为面，保留孔洞，输出patch_id、pixel_count、area_m2和斑块内平均NDWI。面积按像元数×100平方米计算。\r\n\r\n公开计算口径（两组相同）：\r\n影像使用 prepared 反射率版本，波段名 B3/B4/B8。它已完成 DN×0.0001−0.1 与 SCL 处理，不能重复缩放或偏移。保留有限的负反射率及大于1的值，不自动截断。NDVI=(B8−B4)/(B8+B4)，NDWI=(B3−B8)/(B3+B8)。相关分母绝对值≤1e-6或输入无效时，该指数无效；指数不截断到[−1,1]。\r\n有效掩膜中1为有效、0为无效，0是有意义的标记值，不是缺失值。统计有效比例时分母是范围内全部像元中心数；指数均值的分母是相应指数有效像元数，两者须区分。\r\n本组局地几何运算明确使用EPSG:32650；这是题目约定，不是系统预审策略。稳定source_id在正式实验输入准备时固定。所有像元空间统计按像元中心，不以all_touched选取；空统计count=0、均值等=null。仅在输入影像/DSM的实际范围内有栅格支持，不补零或外推。\r\n输出必须保留规定CRS、网格、波段/字段及无效掩膜。NoData的实际数值编码可不同，但有效位置须一致。面积按任务定义的平面几何或像元数×像元面积计算，不能混用；空类别是否保留按任务约定。表格输出采用JSON对象或记录数组；多产物输出使用具名结果清单。\r\n\r\n\r\n输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。\r\n\r\n稳定编号与类别约定：patch_id 按斑块首个像元从北到南、西到东排序，从1开始。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"patch_id\",\r\n    \"pixel_count\",\r\n    \"area_m2\",\r\n    \"mean_ndwi\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"patch_id\"\r\n  ],\r\n  \"crs\": \"EPSG:32650\",\r\n  \"exact_fields\": [\r\n    \"patch_id\",\r\n    \"pixel_count\"\r\n  ],\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-06,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"null_statistics\": \"empty count=0; missing means and undefined differences=null; retain empty classes when requested\",\r\n  \"layer_policy\": \"one GeoPackage layer; layer name unrestricted\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "img_may",
+      "type": "Raster",
+      "revision": "candidate-269ac75b04efa18d",
+      "path": "inputs/resource_000.tif",
+      "title": "img_may",
+      "sha256": "269ac75b04efa18da7f9ef1262a9c8b1d9b0ad3c1feec7fb6bd441ded92dec54",
+      "raster": {
+        "bands": [
+          "B3",
+          "B4",
+          "B8"
+        ],
+        "crs": "EPSG:32650",
+        "width": 1020,
+        "height": 1020,
+        "transform": [
+          10.0,
+          0.0,
+          665100.0,
+          0.0,
+          -10.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    },
+    {
+      "id": "mask_may",
+      "type": "Raster",
+      "revision": "candidate-8599b2fff1ad6983",
+      "path": "inputs/resource_001.tif",
+      "title": "mask_may",
+      "sha256": "8599b2fff1ad6983294f5f923d47f703708226c90c8c6cd1b63e5b9684a19c17",
+      "raster": {
+        "bands": [
+          "valid_1_invalid_0"
+        ],
+        "crs": "EPSG:32650",
+        "width": 1020,
+        "height": 1020,
+        "transform": [
+          10.0,
+          0.0,
+          665100.0,
+          0.0,
+          -10.0,
+          3535920.0
+        ]
+      },
+      "vector": null
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "patch_id",
+      "pixel_count",
+      "area_m2",
+      "mean_ndwi"
+    ],
+    "key_fields": [
+      "patch_id"
+    ],
+    "crs": "EPSG:32650",
+    "exact_fields": [
+      "patch_id",
+      "pixel_count"
+    ],
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-06,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+    "layer_policy": "one GeoPackage layer; layer name unrestricted"
+  },
+  "reference_path": "private/33/result.gpkg"
+}

@@ -1,0 +1,93 @@
+{
+  "task_id": "23",
+  "original_task_id": "N11",
+  "category": "Vector",
+  "task_description": "输入标识：metro, aoi_nj, bus_stops。\r\n\r\n输入：`metro,aoi_nj,bus_stops`。只取中心在AOI内的地铁站，构造0–300米和300–600米两个互斥圈；按站、圈统计公交站记录数和唯一`xy_id`数，共26行，圈可越出AOI但须与AOI相交后统计。共享边界计入内圈：外圈计数按600米累计计数减300米累计计数得到。输出GeoPackage面：`source_id,ring_id,inner_m,outer_m,record_count,unique_xy_count`。\r\n\r\n公开计算口径（两组相同）：\r\n影像是prepared反射率，B3/B4/B8；NDVI=(B8−B4)/(B8+B4)，NDWI=(B3−B8)/(B3+B8)。输入无效或分母绝对值≤1e−6时指数无效。两期比较只在所需指数均有效且mask_pair=1的像元上进行；差值为11月减5月。掩膜0是有效标记值，不是NoData。\r\n距离、长度和面积使用EPSG:32650。10米像元面积100平方米，30米像元面积900平方米；仅按几何内像元中心统计。source_id为原始零起始行号。空统计计数为0，未定义均值或差值为null。\r\n斑块题使用四邻域，保留孔洞；先排除小斑块，再按最北、最西首个像元排序，patch_id自1开始，不输出背景。\r\n沿线采样题保留原始线坐标方向、重走和自交；只有离开采样区域后再次进入才拆部件。每部件包含起终点，末端不足间距仍加终点且不重复。部件按有向端点、原部件及原链距排序，part_id自0开始，chainage_m在各部件重置；第一点或相邻值无效时相邻差为null。\r\n输出仅保留规定字段、CRS和几何/栅格网格；交付为单图层GeoPackage或指定GeoTIFF。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"source_id\",\r\n    \"ring_id\",\r\n    \"inner_m\",\r\n    \"outer_m\",\r\n    \"record_count\",\r\n    \"unique_xy_count\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"source_id\",\r\n    \"ring_id\"\r\n  ],\r\n  \"exact_fields\": [\r\n    \"source_id\",\r\n    \"ring_id\",\r\n    \"record_count\",\r\n    \"unique_xy_count\"\r\n  ],\r\n  \"crs\": \"EPSG:32650\",\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-06,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"layer_policy\": \"one GeoPackage layer\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "metro",
+      "type": "Vector",
+      "revision": "candidate-21d858ef40e8002f",
+      "path": "inputs/resource_000.gpkg",
+      "title": "metro",
+      "sha256": "21d858ef40e8002fd3cd2c0af1203f1a6d23a52b0722aec170ae0224ef14693b",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Point"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "aoi_nj",
+      "type": "Vector",
+      "revision": "candidate-7c9175b56ccd3ad2",
+      "path": "inputs/resource_001.gpkg",
+      "title": "aoi_nj",
+      "sha256": "7c9175b56ccd3ad20f7733ec3d532ce049eef84199d1f2e2bd3e7e8b48623afd",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "bus_stops",
+      "type": "Vector",
+      "revision": "candidate-a37bce80da8b3aac",
+      "path": "inputs/resource_002.gpkg",
+      "title": "bus_stops",
+      "sha256": "a37bce80da8b3aac1b52738b1aeb65048acaead335af8ee5e7cfbf1cbb155ffb",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Point"
+        ],
+        "fields": [
+          "source_id",
+          "xy_id"
+        ]
+      }
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "source_id",
+      "ring_id",
+      "inner_m",
+      "outer_m",
+      "record_count",
+      "unique_xy_count"
+    ],
+    "key_fields": [
+      "source_id",
+      "ring_id"
+    ],
+    "exact_fields": [
+      "source_id",
+      "ring_id",
+      "record_count",
+      "unique_xy_count"
+    ],
+    "crs": "EPSG:32650",
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-06,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "layer_policy": "one GeoPackage layer"
+  },
+  "reference_path": "private/23/result.gpkg"
+}

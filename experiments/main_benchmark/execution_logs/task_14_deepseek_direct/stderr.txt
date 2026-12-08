@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-new20-deepseek_thinking32768-r1-v1\episodes\N02-python-r01\attempt-00\request\program.py", line 232, in <module>
+    main()
+  File "<PROJECT_ROOT>\runtime\experiment-new20-deepseek_thinking32768-r1-v1\episodes\N02-python-r01\attempt-00\request\program.py", line 134, in main
+    sum_delta = np.bincount(
+                ^^^^^^^^^^^^
+ValueError: object too deep for desired array

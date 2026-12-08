@@ -1,0 +1,8 @@
+```python
+dem = geo.raster("tutorial_dem")
+high = dem.compare("ge", 1100)
+class_raster = high.rename("class")
+zones = class_raster.polygonize(band="class", code_field="code", area_field="area")
+zones = zones.rename_properties(old=["code", "area"], new=["elevation_class", "area_m2"])
+result = zones.select_properties("elevation_class", "pixel_count", "area_m2")
+```

@@ -1,0 +1,26 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "statistic": {
+      "enum": [
+        "min",
+        "max",
+        "mean"
+      ],
+      "title": "Statistic",
+      "type": "string"
+    },
+    "size": {
+      "maximum": 101,
+      "minimum": 1,
+      "title": "Size",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "statistic",
+    "size"
+  ],
+  "title": "FocalParams",
+  "type": "object"
+}

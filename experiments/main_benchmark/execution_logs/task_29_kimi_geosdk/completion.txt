@@ -1,0 +1,8 @@
+```python
+dsm = geo.raster('dsm_hs').select('Elevation')
+max7 = dsm.focal('max', 7)
+min7 = dsm.focal('min', 7)
+relief = max7.subtract(min7)
+relief_class = relief.reclassify([100, 200], [1, 2, 3])
+result = relief_class.rename('relief_class_7')
+```

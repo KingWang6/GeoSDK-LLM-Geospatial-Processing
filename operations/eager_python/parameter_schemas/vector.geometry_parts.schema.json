@@ -1,0 +1,19 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "dimension": {
+      "enum": [
+        "point",
+        "line",
+        "polygon"
+      ],
+      "title": "Dimension",
+      "type": "string"
+    }
+  },
+  "required": [
+    "dimension"
+  ],
+  "title": "GeometryPartsParams",
+  "type": "object"
+}

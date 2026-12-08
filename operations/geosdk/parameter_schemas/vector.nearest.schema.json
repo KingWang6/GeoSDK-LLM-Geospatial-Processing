@@ -1,0 +1,34 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "k": {
+      "default": 1,
+      "maximum": 100,
+      "minimum": 1,
+      "title": "K",
+      "type": "integer"
+    },
+    "id_field": {
+      "default": "source_id",
+      "title": "Id Field",
+      "type": "string"
+    },
+    "exclude_self": {
+      "default": false,
+      "title": "Exclude Self",
+      "type": "boolean"
+    },
+    "prefix": {
+      "default": "nearest",
+      "title": "Prefix",
+      "type": "string"
+    },
+    "connections": {
+      "default": false,
+      "title": "Connections",
+      "type": "boolean"
+    }
+  },
+  "title": "NearestParams",
+  "type": "object"
+}

@@ -1,0 +1,34 @@
+{
+  "task_number": "09",
+  "original_task_id": "K01",
+  "model": "deepseek",
+  "arm": "sdk",
+  "episode_id": "K01-sdk-r01",
+  "primary_correct": true,
+  "raw_correct": true,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 5,
+    "reference_rows": 5,
+    "fields": {
+      "area_m2": true,
+      "campus_ratio": true,
+      "category": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/09/deepseek/sdk/result.gpkg",
+  "file_sha256": {
+    "program.py": "ae8ac9f7021d34d6abd7fd3e7abb8dfa53278fa250eb1093c543a0e760ef13ac",
+    "graph.json": "2521dcdcc2bad3eee54513c3135f8f6cbab29eb6c2523726497dccd079e16dd6",
+    "result.gpkg": "a06ca9ee835a259335f7d22833dd4a852ec7f09cdc848eaf81ece53f57e2cc1a"
+  },
+  "archived_outcome_sha256": "ab3b7921382600a984da482b29afcf664aabec134b70634d9d94ce73d86de54b"
+}

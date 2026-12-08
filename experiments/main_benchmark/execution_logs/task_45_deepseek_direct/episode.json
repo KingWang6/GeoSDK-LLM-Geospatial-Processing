@@ -1,0 +1,83 @@
+{
+  "id": "T05-python-r01",
+  "task_id": "T05",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/T05-python-r01.json",
+  "context_sha256": "17b335540d32068f9585fb644d40e3f2e3929c5a3b112c1ba712c42346717e96",
+  "model_requests": 1,
+  "elapsed_s": 175.9513055999996,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.9463742000007187,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": true,
+      "rows": 389,
+      "reference_rows": 389,
+      "fields": {
+        "nearest_id": false,
+        "source_id": false,
+        "length_m": true,
+        "nearest_distance": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 0.9463742000007187,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": true,
+      "rows": 389,
+      "reference_rows": 389,
+      "fields": {
+        "nearest_id": false,
+        "source_id": false,
+        "length_m": true,
+        "nearest_distance": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 174.8590067999976,
+  "provider_reported_usage": {
+    "prompt_tokens": 9504,
+    "completion_tokens": 15922,
+    "total_tokens": 25426
+  },
+  "requests_with_usage": 1
+}

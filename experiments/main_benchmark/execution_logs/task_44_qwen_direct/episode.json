@@ -1,0 +1,67 @@
+{
+  "id": "T04-python-r01",
+  "task_id": "T04",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/T04-python-r01.json",
+  "context_sha256": "f4c670fa8b249bb07580b0ac7536f08cbeed651b381bd9d3148f643a280f2c3b",
+  "model_requests": 1,
+  "elapsed_s": 7.141733000000386,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 0.707017700000506,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-extra10-qwen-r1-v1\\episodes\\T04-python-r01\\attempt-00\\request\\program.py\", line 43, in <module>\r\n    result.to_file(\"outputs/result.gpkg\", driver=\"GPKG\", layer=\"result\")\r\n    ^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pandas\\core\\generic.py\", line 6434, in __getattr__\r\n    return object.__getattribute__(self, name)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAttributeError: 'DataFrame' object has no attribute 'to_file'. Did you mean: 'to_pickle'?\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-extra10-qwen-r1-v1\\episodes\\T04-python-r01\\attempt-00\\request\\program.py\", line 43, in <module>\r\n    result.to_file(\"outputs/result.gpkg\", driver=\"GPKG\", layer=\"result\")\r\n    ^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pandas\\core\\generic.py\", line 6434, in __getattr__\r\n    return object.__getattribute__(self, name)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAttributeError: 'DataFrame' object has no attribute 'to_file'. Did you mean: 'to_pickle'?\r\n"
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 0.707017700000506,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-extra10-qwen-r1-v1\\episodes\\T04-python-r01\\attempt-00\\request\\program.py\", line 43, in <module>\r\n    result.to_file(\"outputs/result.gpkg\", driver=\"GPKG\", layer=\"result\")\r\n    ^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pandas\\core\\generic.py\", line 6434, in __getattr__\r\n    return object.__getattribute__(self, name)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAttributeError: 'DataFrame' object has no attribute 'to_file'. Did you mean: 'to_pickle'?\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-extra10-qwen-r1-v1\\episodes\\T04-python-r01\\attempt-00\\request\\program.py\", line 43, in <module>\r\n    result.to_file(\"outputs/result.gpkg\", driver=\"GPKG\", layer=\"result\")\r\n    ^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pandas\\core\\generic.py\", line 6434, in __getattr__\r\n    return object.__getattribute__(self, name)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAttributeError: 'DataFrame' object has no attribute 'to_file'. Did you mean: 'to_pickle'?\r\n"
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 5.920179700000517,
+  "provider_reported_usage": {
+    "prompt_tokens": 9271,
+    "completion_tokens": 669,
+    "total_tokens": 9940
+  },
+  "requests_with_usage": 1
+}

@@ -1,0 +1,14 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "by": {
+      "items": {
+        "type": "string"
+      },
+      "title": "By",
+      "type": "array"
+    }
+  },
+  "title": "DissolveParams",
+  "type": "object"
+}

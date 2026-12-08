@@ -1,0 +1,109 @@
+{
+  "task_id": "08",
+  "original_task_id": "J08",
+  "category": "Vector",
+  "task_description": "输入标识：reach15、reach30、reach45、bus_stops。\r\n\r\n对 15、30、45 分钟公交+地铁面集分别统计其覆盖的公交记录数及不同坐标位置数，并统计相对于全部更早标签所覆盖的位置集合的新增位置数。边界点计入，面片重叠不重复匹配同一条公交记录。输出每个标签的融合几何及三项计数。\r\n\r\n\r\n输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"minutes\",\r\n    \"bus_records\",\r\n    \"bus_unique_xy\",\r\n    \"new_unique_xy\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"minutes\"\r\n  ],\r\n  \"crs\": \"EPSG:32650\",\r\n  \"exact_fields\": [\r\n    \"minutes\",\r\n    \"bus_records\",\r\n    \"bus_unique_xy\",\r\n    \"new_unique_xy\"\r\n  ],\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-06,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"null_statistics\": \"empty count=0; missing means and undefined differences=null; retain empty classes when requested\",\r\n  \"layer_policy\": \"one GeoPackage layer; layer name unrestricted\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "bus_stops",
+      "type": "Vector",
+      "revision": "candidate-a37bce80da8b3aac",
+      "path": "inputs/resource_000.gpkg",
+      "title": "bus_stops",
+      "sha256": "a37bce80da8b3aac1b52738b1aeb65048acaead335af8ee5e7cfbf1cbb155ffb",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Point"
+        ],
+        "fields": [
+          "source_id",
+          "xy_id"
+        ]
+      }
+    },
+    {
+      "id": "reach15",
+      "type": "Vector",
+      "revision": "candidate-964513d6257c9576",
+      "path": "inputs/resource_001.gpkg",
+      "title": "reach15",
+      "sha256": "964513d6257c9576d30bb32965b12f677c1d064e6c1884d5614f6cc1a8d7ba30",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "reach30",
+      "type": "Vector",
+      "revision": "candidate-d059a860076d024b",
+      "path": "inputs/resource_002.gpkg",
+      "title": "reach30",
+      "sha256": "d059a860076d024bf503ab6090cfb8ee897b253da8c0f85f4bbf15c9e18f431e",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "reach45",
+      "type": "Vector",
+      "revision": "candidate-e8872d2266b278b9",
+      "path": "inputs/resource_003.gpkg",
+      "title": "reach45",
+      "sha256": "e8872d2266b278b9489cafa9827ee26da52782ffca8fce51a7f9790faa85cc26",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "minutes",
+      "bus_records",
+      "bus_unique_xy",
+      "new_unique_xy"
+    ],
+    "key_fields": [
+      "minutes"
+    ],
+    "crs": "EPSG:32650",
+    "exact_fields": [
+      "minutes",
+      "bus_records",
+      "bus_unique_xy",
+      "new_unique_xy"
+    ],
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-06,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+    "layer_policy": "one GeoPackage layer; layer name unrestricted"
+  },
+  "reference_path": "private/08/result.gpkg"
+}

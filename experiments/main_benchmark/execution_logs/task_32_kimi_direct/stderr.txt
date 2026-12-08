@@ -1,0 +1,262 @@
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:52: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  aoi_union = aoi.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:78: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_union = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union
+<PROJECT_ROOT>\runtime\experiment-new20-kimi-r1-v1\episodes\N20-python-r01\attempt-00\request\program.py:108: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  line_geom = group.unary_union

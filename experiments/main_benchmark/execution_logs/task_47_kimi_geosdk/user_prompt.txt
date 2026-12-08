@@ -1,0 +1,31 @@
+T07｜土地利用单元的3×3局部起伏均值
+
+输入资源：landuse, landuse_dem。矢量输入按源行号写入source_id；输入已统一到公开资源目录中的投影坐标系。起伏=有效完整3×3窗口最大高程减最小高程；边缘及任何含NoData窗口为无效；再按有效像元中心分区统计。
+距离、长度、面积均按EPSG:32649投影平面单位计算。仅输出契约指定字段，不输出额外字段。交付单个GeoPackage图层或GeoTIFF，保持输入几何/栅格网格；不使用源目录已有Result/result作为答案。
+
+输出契约：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "source_id",
+    "landuse",
+    "relief_count",
+    "mean_relief_m"
+  ],
+  "key_fields": [
+    "source_id"
+  ],
+  "exact_fields": [
+    "source_id",
+    "landuse",
+    "relief_count"
+  ],
+  "crs": "EPSG:32649",
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-05,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "layer_policy": "one GeoPackage layer"
+}

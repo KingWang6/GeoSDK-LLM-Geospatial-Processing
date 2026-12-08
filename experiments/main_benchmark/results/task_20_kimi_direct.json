@@ -1,0 +1,35 @@
+{
+  "task_number": "20",
+  "original_task_id": "N08",
+  "model": "kimi",
+  "arm": "python",
+  "episode_id": "N08-python-r01",
+  "primary_correct": true,
+  "raw_correct": true,
+  "failure_stage": "correct",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 1157,
+    "reference_rows": 1157,
+    "fields": {
+      "chainage_m": true,
+      "distance_m": true,
+      "source_id": true,
+      "sport_id": true,
+      "part_id": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/20/kimi/python/result.gpkg",
+  "file_sha256": {
+    "program.py": "f1f70b93a993433f1a2f13006fd0aa940990f25145d4446d0cea4d899a278794",
+    "result.gpkg": "291f359f347d4a037364b46a9c04bc3b585d64f767a34a565930d399fe1ceb8e"
+  },
+  "archived_outcome_sha256": "92d2bc0021f19a286ae6688886b4495f218859b1caaaa795aac1a379128a798c"
+}

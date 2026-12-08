@@ -1,0 +1,67 @@
+{
+  "id": "R02-python-r01",
+  "task_id": "R02",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/R02-python-r01.json",
+  "context_sha256": "b4361f7b0493f99d2e80b48fa4ba2e5f47b53f774d94fee18aad24bd0325c502",
+  "model_requests": 1,
+  "elapsed_s": 29.36237810000057,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 0.43576240000038524,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-formal20-qwen38-low-128k-r3-v1\\episodes\\R02-python-r01\\attempt-00\\request\\program.py\", line 3, in <module>\r\n    from rasterio.features import polygonize\r\nImportError: cannot import name 'polygonize' from 'rasterio.features' (<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\rasterio\\features.py)\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-formal20-qwen38-low-128k-r3-v1\\episodes\\R02-python-r01\\attempt-00\\request\\program.py\", line 3, in <module>\r\n    from rasterio.features import polygonize\r\nImportError: cannot import name 'polygonize' from 'rasterio.features' (<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\rasterio\\features.py)\r\n"
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 0.43576240000038524,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-formal20-qwen38-low-128k-r3-v1\\episodes\\R02-python-r01\\attempt-00\\request\\program.py\", line 3, in <module>\r\n    from rasterio.features import polygonize\r\nImportError: cannot import name 'polygonize' from 'rasterio.features' (<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\rasterio\\features.py)\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-formal20-qwen38-low-128k-r3-v1\\episodes\\R02-python-r01\\attempt-00\\request\\program.py\", line 3, in <module>\r\n    from rasterio.features import polygonize\r\nImportError: cannot import name 'polygonize' from 'rasterio.features' (<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\rasterio\\features.py)\r\n"
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 27.173124599999937,
+  "provider_reported_usage": {
+    "prompt_tokens": 9822,
+    "completion_tokens": 5240,
+    "total_tokens": 15062
+  },
+  "requests_with_usage": 1
+}

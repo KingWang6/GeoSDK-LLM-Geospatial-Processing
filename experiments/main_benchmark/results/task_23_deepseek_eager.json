@@ -1,0 +1,207 @@
+{
+  "episode_id": "23-eager-r01",
+  "task_id": "23",
+  "arm": "eager",
+  "repetition": 1,
+  "raw_correct": false,
+  "reevaluated_correct": false,
+  "changed": false,
+  "infrastructure_error": false,
+  "original_evaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 26,
+    "reference_rows": 26,
+    "fields": {
+      "record_count": false,
+      "inner_m": true,
+      "source_id": true,
+      "outer_m": true,
+      "ring_id": true,
+      "unique_xy_count": false
+    },
+    "geometry_equal": false,
+    "max_geometry_distance": 317.6101823945887,
+    "max_geometry_difference_area": 229263.30403032945
+  },
+  "reevaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 26,
+    "reference_rows": 26,
+    "fields": {
+      "unique_xy_count": false,
+      "ring_id": true,
+      "inner_m": true,
+      "source_id": true,
+      "record_count": false,
+      "outer_m": true
+    },
+    "geometry_equal": false,
+    "max_geometry_distance": 317.6101823945887,
+    "max_geometry_difference_area": 229263.30403032945,
+    "raw_geometry_equal": false,
+    "geometry_correction": "fixed_precision_boundary_band_v2",
+    "coordinate_distance_limit_unchanged": 1e-07,
+    "comparison_precision": 1e-08,
+    "normalization": "Both valid geometries normalized in memory; files and attributes unchanged",
+    "geometry_pairs": [
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00037783973889765984,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165674596,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00037783973889746815,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165663793,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0003778397388971166,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.001131519216566007,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00037783973889742587,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165660293,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0003778397388974355,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165659424,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00037783973889774565,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165670296,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00037783973889798293,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165678432,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0003778397388971595,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165664472,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0003778397388973479,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165668037,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0003778397388972652,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.0011315192165659575,
+        "passed": true
+      },
+      {
+        "distance": 0.0,
+        "area_difference": 0.0,
+        "area_limit": 0.00037783973889700785,
+        "passed": true
+      },
+      {
+        "distance": 135.60341328009963,
+        "area_difference": 70012.9229976899,
+        "area_limit": 0.0011252517205231427,
+        "passed": false
+      },
+      {
+        "distance": 6.637939429841936,
+        "area_difference": 527.6266372416579,
+        "area_limit": 0.0003777473686084007,
+        "passed": false
+      },
+      {
+        "distance": 312.84598681619303,
+        "area_difference": 226884.47600442433,
+        "area_limit": 0.0010841053351080803,
+        "passed": false
+      },
+      {
+        "distance": 9.243962709791958,
+        "area_difference": 877.9611857766798,
+        "area_limit": 0.00037768308414593205,
+        "passed": false
+      },
+      {
+        "distance": 317.6101823954933,
+        "area_difference": 229263.30403115004,
+        "area_limit": 0.0010795842605991785,
+        "passed": false
+      }
+    ]
+  }
+}

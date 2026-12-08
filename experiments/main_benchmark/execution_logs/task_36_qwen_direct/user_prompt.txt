@@ -1,0 +1,43 @@
+输入标识：bus_routes、aoi_nj、img_may、img_nov、mask_pair。
+
+仅保留与AOI具有非零长度交集的公交线路，裁剪后每个源source_id仍是一项统计对象。对其AOI内线段的50米缓冲先按source_id融合，再与AOI相交。统计共同NDVI支持上的两期均值、差值均值与像元数，并输出区内线路长度及廊道面积。最终保留源线路在AOI内的线几何，不输出缓冲面。
+
+公开计算口径（两组相同）：
+影像使用 prepared 反射率版本，波段名 B3/B4/B8。它已完成 DN×0.0001−0.1 与 SCL 处理，不能重复缩放或偏移。保留有限的负反射率及大于1的值，不自动截断。NDVI=(B8−B4)/(B8+B4)，NDWI=(B3−B8)/(B3+B8)。相关分母绝对值≤1e-6或输入无效时，该指数无效；指数不截断到[−1,1]。
+跨期计算在相同地理像元上进行。除任务另有明确要求，使用两期输入均有效且本任务所需指数均有限的共同支持；单期无效不能当作0或变化。两期是2024-05-10和2024-11-06，差值统一为11月减5月，仅描述季节差异，不归因为建设或退化。
+本组局地几何运算明确使用EPSG:32650；这是题目约定，不是系统预审策略。稳定source_id在正式实验输入准备时固定。所有像元空间统计按像元中心，不以all_touched选取；空统计count=0、均值等=null。仅在输入影像/DSM的实际范围内有栅格支持，不补零或外推。
+本任务的平面缓冲采用每象限16段的圆弧近似、圆形连接；所有不同站点/线路分别统计，不因范围重叠而跨对象去重。任务要求融合时另行融合。站点或道路与2024年影像并非经独立核验的同期调查，只处理给定几何快照。
+输出必须保留规定CRS、网格、波段/字段及无效掩膜。NoData的实际数值编码可不同，但有效位置须一致。面积按任务定义的平面几何或像元数×像元面积计算，不能混用；空类别是否保留按任务约定。表格输出采用JSON对象或记录数组；多产物输出使用具名结果清单。
+
+
+输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。
+
+输出规范：
+{
+  "type": "Vector",
+  "container": "GeoPackage",
+  "required_fields": [
+    "source_id",
+    "inside_length_m",
+    "corridor_m2",
+    "n_pair",
+    "may_mean",
+    "nov_mean",
+    "delta_mean"
+  ],
+  "key_fields": [
+    "source_id"
+  ],
+  "crs": "EPSG:32650",
+  "exact_fields": [
+    "source_id",
+    "n_pair"
+  ],
+  "numeric_atol": 1e-08,
+  "numeric_rtol": 1e-09,
+  "geometry_area_atol": 1e-06,
+  "geometry_distance_atol": 1e-07,
+  "extra_fields": "forbidden",
+  "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+  "layer_policy": "one GeoPackage layer; layer name unrestricted"
+}

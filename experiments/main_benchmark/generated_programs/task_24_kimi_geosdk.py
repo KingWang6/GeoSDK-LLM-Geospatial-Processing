@@ -1,0 +1,7 @@
+district_32650 = geo.vector('district').reproject('EPSG:32650')
+routes_32650 = geo.vector('bus_routes').reproject('EPSG:32650')
+metro_32650 = geo.vector('metro').reproject('EPSG:32650')
+clipped_routes = routes_32650.clip(district_32650)
+measured_routes = clipped_routes.measure('inside_length_m', 'length')
+counted_routes = measured_routes.spatial_count(metro_32650, 'near_metro_count', unique_by='source_id', distance=400)
+result = counted_routes.select_properties('source_id', 'inside_length_m', 'near_metro_count')

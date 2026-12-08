@@ -1,0 +1,593 @@
+{
+  "style": "ordinary Python function calls over materialized data objects",
+  "functions": [
+    {
+      "function": "absolute_raster",
+      "signature": "absolute_raster(image)",
+      "inputs": {
+        "image": "Raster"
+      },
+      "optional_inputs": [],
+      "summary": "Absolute values; preserve masks."
+    },
+    {
+      "function": "add_rasters",
+      "signature": "add_rasters(image, other=None, *, scalar=None)",
+      "inputs": {
+        "image": "Raster",
+        "other": "Raster"
+      },
+      "optional_inputs": [
+        "other"
+      ],
+      "summary": "Element-wise raster add, or finite scalar. No automatic alignment or reprojection."
+    },
+    {
+      "function": "raster_aggregate",
+      "signature": "raster_aggregate(image, *, factor, min_valid)",
+      "inputs": {
+        "image": "Raster"
+      },
+      "optional_inputs": [],
+      "summary": "Nonoverlapping factor*factor per-band mean; min_valid gate; dimensions must divide exactly; affine scaled, no shifting or resampling."
+    },
+    {
+      "function": "clip_raster",
+      "signature": "clip_raster(image, zones, *, all_touched=False)",
+      "inputs": {
+        "image": "Raster",
+        "zones": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Mask and crop with supplied geometry coordinates. No automatic coordinate transformation."
+    },
+    {
+      "function": "compare_raster",
+      "signature": "compare_raster(image, other=None, *, scalar=None, predicate)",
+      "inputs": {
+        "image": "Raster",
+        "other": "Raster"
+      },
+      "optional_inputs": [
+        "other"
+      ],
+      "summary": "Compare to scalar or raster; output 0/1, propagate both input masks; no alignment."
+    },
+    {
+      "function": "raster_components",
+      "signature": "raster_components(image, values=None, *, band, min_cells=1)",
+      "inputs": {
+        "image": "Raster",
+        "values": "Raster"
+      },
+      "optional_inputs": [
+        "values"
+      ],
+      "summary": "Four-connected nonzero valid cells, stable IDs by top-left pixel; omit components below min_cells, preserve holes; patch_id,pixel_count,area_m2 and optional mean_value from first values band."
+    },
+    {
+      "function": "divide_rasters",
+      "signature": "divide_rasters(image, other=None, *, scalar=None)",
+      "inputs": {
+        "image": "Raster",
+        "other": "Raster"
+      },
+      "optional_inputs": [
+        "other"
+      ],
+      "summary": "Element-wise raster divide, or finite scalar. No automatic alignment or reprojection."
+    },
+    {
+      "function": "raster_focal",
+      "signature": "raster_focal(image, *, statistic, size)",
+      "inputs": {
+        "image": "Raster"
+      },
+      "optional_inputs": [],
+      "summary": "Per-band complete odd square window reduction including center; any missing neighbor and outer half-window border invalid."
+    },
+    {
+      "function": "read_raster",
+      "signature": "read_raster(resource_id)",
+      "inputs": {},
+      "optional_inputs": [],
+      "summary": "Load a registered raster; no arbitrary path."
+    },
+    {
+      "function": "mask_raster",
+      "signature": "mask_raster(image, condition)",
+      "inputs": {
+        "image": "Raster",
+        "condition": "Raster"
+      },
+      "optional_inputs": [],
+      "summary": "Keep image cells where condition is valid and nonzero. No alignment or reprojection."
+    },
+    {
+      "function": "multiply_rasters",
+      "signature": "multiply_rasters(image, other=None, *, scalar=None)",
+      "inputs": {
+        "image": "Raster",
+        "other": "Raster"
+      },
+      "optional_inputs": [
+        "other"
+      ],
+      "summary": "Element-wise raster multiply, or finite scalar. No automatic alignment or reprojection."
+    },
+    {
+      "function": "polygonize_raster",
+      "signature": "polygonize_raster(image, values=None, *, band, code_field='code', mean_field='mean_value', area_field='area')",
+      "inputs": {
+        "image": "Raster",
+        "values": "Raster"
+      },
+      "optional_inputs": [
+        "values"
+      ],
+      "summary": "Integer single-band labels, 4-connected shapes dissolved per code. Omit masked cells; pixel_count, configurable area_field=abs(affine determinant)*count (coordinate square units), optional mean from values band 1. No class means if values is absent; no geometry repair."
+    },
+    {
+      "function": "reclassify_raster",
+      "signature": "reclassify_raster(image, *, breaks, values)",
+      "inputs": {
+        "image": "Raster"
+      },
+      "optional_inputs": [],
+      "summary": "Bins [-inf,b0), [b0,b1), ..., [bn,inf]; equality enters upper bin. Preserve masks."
+    },
+    {
+      "function": "rename_bands",
+      "signature": "rename_bands(image, *, names)",
+      "inputs": {
+        "image": "Raster"
+      },
+      "optional_inputs": [],
+      "summary": "Rename every band in order."
+    },
+    {
+      "function": "raster_sample",
+      "signature": "raster_sample(image, points, *, band, field='value')",
+      "inputs": {
+        "image": "Raster",
+        "points": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Read containing raster pixel at each point; outside/masked value=null; no coordinate transformation."
+    },
+    {
+      "function": "select_bands",
+      "signature": "select_bands(image, *, names)",
+      "inputs": {
+        "image": "Raster"
+      },
+      "optional_inputs": [],
+      "summary": "Select existing bands by name."
+    },
+    {
+      "function": "raster_stack",
+      "signature": "raster_stack(image, other)",
+      "inputs": {
+        "image": "Raster",
+        "other": "Raster"
+      },
+      "optional_inputs": [],
+      "summary": "Append bands; explicit identical grid required by operation; no resampling; unique band names."
+    },
+    {
+      "function": "raster_statistics",
+      "signature": "raster_statistics(image, *, band, statistics, prefix='stat')",
+      "inputs": {
+        "image": "Raster"
+      },
+      "optional_inputs": [],
+      "summary": "One-row JSON-compatible table: count=0 and other stats=null on empty support; linear quantiles, prefixed columns."
+    },
+    {
+      "function": "subtract_rasters",
+      "signature": "subtract_rasters(image, other=None, *, scalar=None)",
+      "inputs": {
+        "image": "Raster",
+        "other": "Raster"
+      },
+      "optional_inputs": [
+        "other"
+      ],
+      "summary": "Element-wise raster subtract, or finite scalar. No automatic alignment or reprojection."
+    },
+    {
+      "function": "derive_terrain",
+      "signature": "derive_terrain(image, *, metric, band='Elevation', z_factor=1.0)",
+      "inputs": {
+        "image": "Raster"
+      },
+      "optional_inputs": [],
+      "summary": "3x3 Horn gradient in supplied affine coordinate units, multiplied by z_factor; degrees. Any missing neighbor or outer border invalid. Aspect downslope clockwise from north, flat=0. No CRS policy."
+    },
+    {
+      "function": "replace_raster_where",
+      "signature": "replace_raster_where(image, condition, *, value)",
+      "inputs": {
+        "image": "Raster",
+        "condition": "Raster"
+      },
+      "optional_inputs": [],
+      "summary": "Replace with scalar where condition is nonzero; propagate image and condition masks."
+    },
+    {
+      "function": "zonal_statistics",
+      "signature": "zonal_statistics(image, zones, *, band, statistics, prefix='stat', all_touched=False)",
+      "inputs": {
+        "image": "Raster",
+        "zones": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Zonal statistics using supplied geometry coordinates; no automatic transformation. Omit masked/nonfinite cells. Empty zones: count=0, other stats=null; preserve zones."
+    },
+    {
+      "function": "zonal_statistics_centers",
+      "signature": "zonal_statistics_centers(image, zones, *, band, statistics, prefix='stat', all_touched=False, exclusive_by=None)",
+      "inputs": {
+        "image": "Raster",
+        "zones": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Explicit pixel-center coverage including boundary; all_touched must be false. Preserve zones; empty count=0, other stats=null. exclusive_by optionally assigns overlap to first row within each group, before data masking; independent groups may overlap. No coordinate transformation."
+    },
+    {
+      "function": "table_calculate",
+      "signature": "table_calculate(collection, *, field, operation, left, right)",
+      "inputs": {
+        "collection": "Table"
+      },
+      "optional_inputs": [],
+      "summary": "Column arithmetic; strings reference fields; zero division and nonfinite values become null."
+    },
+    {
+      "function": "table_concat",
+      "signature": "table_concat(collection, other)",
+      "inputs": {
+        "collection": "Table",
+        "other": "Table"
+      },
+      "optional_inputs": [],
+      "summary": "Append rows in order; union property columns; no implicit coordinate conversion."
+    },
+    {
+      "function": "table_filter",
+      "signature": "table_filter(collection, *, field, predicate, value)",
+      "inputs": {
+        "collection": "Table"
+      },
+      "optional_inputs": [],
+      "summary": "Compare a property to a literal; null comparisons never match."
+    },
+    {
+      "function": "table_join",
+      "signature": "table_join(collection, other, *, on, fields)",
+      "inputs": {
+        "collection": "Table",
+        "other": "Table"
+      },
+      "optional_inputs": [],
+      "summary": "Left many-to-one property join on keys; preserve left geometry/order. Empty keys broadcast exactly one right row; reject collisions or duplicate right keys."
+    },
+    {
+      "function": "table_lag_difference",
+      "signature": "table_lag_difference(collection, *, field, output, by, order)",
+      "inputs": {
+        "collection": "Table"
+      },
+      "optional_inputs": [],
+      "summary": "Sort by group/order; current minus previous; first or missing pair gives null."
+    },
+    {
+      "function": "table_rename_properties",
+      "signature": "table_rename_properties(collection, *, old, new)",
+      "inputs": {
+        "collection": "Table"
+      },
+      "optional_inputs": [],
+      "summary": "Rename property columns; reject missing fields and duplicate target columns."
+    },
+    {
+      "function": "table_row_id",
+      "signature": "table_row_id(collection, *, field='row_id', start=1)",
+      "inputs": {
+        "collection": "Table"
+      },
+      "optional_inputs": [],
+      "summary": "Stable sequential IDs in current row order; reject existing field."
+    },
+    {
+      "function": "table_select",
+      "signature": "table_select(collection, *, by=[])",
+      "inputs": {
+        "collection": "Table"
+      },
+      "optional_inputs": [],
+      "summary": "Select columns specified by by; preserve row order."
+    },
+    {
+      "function": "table_set_property",
+      "signature": "table_set_property(collection, *, field, value)",
+      "inputs": {
+        "collection": "Table"
+      },
+      "optional_inputs": [],
+      "summary": "Set a literal property, preserving rows."
+    },
+    {
+      "function": "buffer_vector",
+      "signature": "buffer_vector(collection, *, distance)",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Planar buffer in input coordinate units, including degrees. Signed finite distance; no CRS policy or implicit reprojection."
+    },
+    {
+      "function": "vector_calculate",
+      "signature": "vector_calculate(collection, *, field, operation, left, right)",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Column arithmetic; strings reference fields; zero division and nonfinite values become null."
+    },
+    {
+      "function": "clip_vector",
+      "signature": "clip_vector(collection, zones)",
+      "inputs": {
+        "collection": "Vector",
+        "zones": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Intersect each geometry with union of zones; preserve rows including empty geometries. No repair or transformation."
+    },
+    {
+      "function": "vector_complete",
+      "signature": "vector_complete(collection, *, field, values, zero_fields=[])",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Order and complete unique category values with EMPTY geometries; specified numeric fields fill zero, other fields null; reject duplicate keys or unlisted values."
+    },
+    {
+      "function": "vector_concat",
+      "signature": "vector_concat(collection, other)",
+      "inputs": {
+        "collection": "Vector",
+        "other": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Append rows in order; union property columns; no implicit coordinate conversion."
+    },
+    {
+      "function": "vector_difference",
+      "signature": "vector_difference(collection, zones)",
+      "inputs": {
+        "collection": "Vector",
+        "zones": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Subtract union of zones from each row, keeping attributes and empties."
+    },
+    {
+      "function": "vector_dissolve",
+      "signature": "vector_dissolve(collection, *, by=[])",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Union geometries per key in first-occurrence order; retain only keys and geometry. Without keys return one row including EMPTY for no input."
+    },
+    {
+      "function": "vector_explode",
+      "signature": "vector_explode(collection)",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Split multipart geometries in library order; retain properties; omit empty parts."
+    },
+    {
+      "function": "vector_filter",
+      "signature": "vector_filter(collection, *, field, predicate, value)",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Compare a property to a literal; null comparisons never match."
+    },
+    {
+      "function": "vector_geometry_parts",
+      "signature": "vector_geometry_parts(collection, *, dimension)",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Extract specified dimension recursively from collections, preserving one row including empty result per input."
+    },
+    {
+      "function": "vector_grid",
+      "signature": "vector_grid(collection, *, columns, rows, field='grid_id')",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Split union bounding box into columns*rows rectangles; north-to-south, west-to-east IDs starting at 1. Does not clip to union."
+    },
+    {
+      "function": "vector_join",
+      "signature": "vector_join(collection, other, *, on, fields)",
+      "inputs": {
+        "collection": "Vector",
+        "other": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Left many-to-one property join on keys; preserve left geometry/order. Empty keys broadcast exactly one right row; reject collisions or duplicate right keys."
+    },
+    {
+      "function": "vector_lag_difference",
+      "signature": "vector_lag_difference(collection, *, field, output, by, order)",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Sort by group/order; current minus previous; first or missing pair gives null."
+    },
+    {
+      "function": "read_vector",
+      "signature": "read_vector(resource_id)",
+      "inputs": {},
+      "optional_inputs": [],
+      "summary": "Load a registered vector; no arbitrary path."
+    },
+    {
+      "function": "vector_measure",
+      "signature": "vector_measure(collection, *, field, metric)",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Add planar geometry area or length in coordinate units; no CRS policy."
+    },
+    {
+      "function": "vector_nearest",
+      "signature": "vector_nearest(collection, other, *, k=1, id_field='source_id', exclude_self=False, prefix='nearest', connections=False)",
+      "inputs": {
+        "collection": "Vector",
+        "other": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Rank planar geometry distances then candidate ID; optional self exclusion by id_field; retain query geometry or shortest connecting lines. Add prefix_id, prefix_distance, prefix_rank; no matches retain query with null fields."
+    },
+    {
+      "function": "vector_overlap_area",
+      "signature": "vector_overlap_area(collection, other, *, field, exclude_matching=None)",
+      "inputs": {
+        "collection": "Vector",
+        "other": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Area intersecting union of other geometries, optionally excluding rows with equal specified key; preserve query geometry."
+    },
+    {
+      "function": "rename_vector_fields",
+      "signature": "rename_vector_fields(collection, *, old, new)",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Rename existing property columns in old/new lists, preserving geometry and other properties."
+    },
+    {
+      "function": "reproject_vector",
+      "signature": "reproject_vector(collection, *, crs)",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Explicitly reproject vector geometries."
+    },
+    {
+      "function": "create_buffer_rings",
+      "signature": "create_buffer_rings(collection, *, radii)",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Per feature, ordered concentric buffer differences in input units; quad_segs=16, round joins; add ring_id=1..N, inner_distance, outer_distance (input coordinate units); preserve source properties."
+    },
+    {
+      "function": "vector_row_id",
+      "signature": "vector_row_id(collection, *, field='row_id', start=1)",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Stable sequential IDs in current row order; reject existing field."
+    },
+    {
+      "function": "vector_sample_lines",
+      "signature": "vector_sample_lines(collection, zones, *, distance, id_field='source_id')",
+      "inputs": {
+        "collection": "Vector",
+        "zones": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Clip original line traversals to union of zones without merging retraced segments or splitting at self intersections. Sample each contiguous in-zone traversal every distance plus endpoints once. Original direction retained. Sort by oriented endpoint tuples then original part/chainage for zero-based part_id; chainage_m resets per clipped traversal."
+    },
+    {
+      "function": "select_fields",
+      "signature": "select_fields(collection, *, names)",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Select existing properties; preserve geometry."
+    },
+    {
+      "function": "vector_set_property",
+      "signature": "vector_set_property(collection, *, field, value)",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Set a literal property, preserving rows."
+    },
+    {
+      "function": "sort_by_geometry",
+      "signature": "sort_by_geometry(collection)",
+      "inputs": {
+        "collection": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Sort by geometry bounds then normalized WKB, ascending; empty geometries last. Useful before stable patch numbering."
+    },
+    {
+      "function": "vector_spatial_count",
+      "signature": "vector_spatial_count(collection, points, *, field, unique_by=None, distance=None)",
+      "inputs": {
+        "collection": "Vector",
+        "points": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Per query geometry count intersecting input rows including boundary, or rows within explicit distance. Optional unique_by distinct non-null property. No cross-query deduplication."
+    },
+    {
+      "function": "filter_features",
+      "signature": "filter_features(collection, zones, *, predicate='intersects')",
+      "inputs": {
+        "collection": "Vector",
+        "zones": "Vector"
+      },
+      "optional_inputs": [],
+      "summary": "Filter by predicate against union of zones; preserve input attributes/order; no transformation."
+    },
+    {
+      "function": "normalized_difference",
+      "signature": "normalized_difference(image, positive_band, negative_band, name='index')",
+      "summary": "Calculate a normalized difference index from two existing raster bands."
+    },
+    {
+      "function": "outputs",
+      "signature": "outputs(names, values)",
+      "summary": "Return a named dictionary of materialized output objects."
+    }
+  ],
+  "data_objects": {
+    "Raster": "RasterValue containing a masked array, transform, CRS and band names",
+    "Vector": "GeoPandas GeoDataFrame",
+    "Table": "Pandas DataFrame"
+  },
+  "execution": "Each function performs its GIS operation immediately and returns the actual result object.",
+  "restrictions": [
+    "Do not use GeoSDK expression objects or chained data-object methods.",
+    "Do not import geosdk or access arbitrary input/output paths.",
+    "Read inputs only with read_raster(resource_id) and read_vector(resource_id).",
+    "Assign the final data object or outputs(...) result to result."
+  ]
+}

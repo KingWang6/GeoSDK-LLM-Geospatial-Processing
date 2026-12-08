@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\runtime\experiment-new20-qwen_local-r1-v1\episodes\N01-python-r01\attempt-00\request\program.py", line 3, in <module>
+    from rasterio.features import connected_components, shapes
+ImportError: cannot import name 'connected_components' from 'rasterio.features' (<PROJECT_ROOT>\.venv-geosdk\Lib\site-packages\rasterio\features.py)

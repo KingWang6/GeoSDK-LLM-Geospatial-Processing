@@ -1,0 +1,4 @@
+<PROJECT_ROOT>\runtime\experiment-formal20-qwen38-low-128k-r3-v1\episodes\R11-python-r01\attempt-00\request\program.py:82: RuntimeWarning: Mean of empty slice
+  may_mean_blocks = np.nanmean(ndvi_may_masked, axis=(1, 3))
+<PROJECT_ROOT>\runtime\experiment-formal20-qwen38-low-128k-r3-v1\episodes\R11-python-r01\attempt-00\request\program.py:83: RuntimeWarning: Mean of empty slice
+  nov_mean_blocks = np.nanmean(ndvi_nov_masked, axis=(1, 3))

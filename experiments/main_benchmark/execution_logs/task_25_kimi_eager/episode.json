@@ -1,0 +1,81 @@
+{
+  "id": "25-eager-r01",
+  "task_id": "25",
+  "arm": "eager",
+  "repetition": 1,
+  "context": "contexts/25-eager-r01.json",
+  "context_sha256": "440c2c8e71ed9afa52f019d8dc0a207e3d2171017eb003dc0b31363b59299a54",
+  "model_requests": 1,
+  "elapsed_s": 2.9102419999835547,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.6132434000028297,
+      "infrastructure_error": false,
+      "diagnostic": "<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\analysis_kernels.py:131: UserWarning: GeoSeries.notna() previously returned False for both missing (None) and empty geometries. Now, it only returns False for missing values. Since the calling GeoSeries contains empty geometries, the result has changed compared to previous versions of GeoPandas.\r\nGiven a GeoSeries 's', you can use '~s.is_empty & s.notna()' to get back the old behaviour.\r\n\r\nTo further ignore this warning, you can do: \r\nimport warnings; warnings.filterwarnings('ignore', 'GeoSeries.notna', UserWarning)\r\n  .loc[lambda f: ~f.geometry.is_empty & f.geometry.notna()]\r\n<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\analysis_kernels.py:131: UserWarning: GeoSeries.notna() previously returned False for both missing (None) and empty geometries. Now, it only returns False for missing values. Since the calling GeoSeries contains empty geometries, the result has changed compared to previous versions of GeoPandas.\r\nGiven a GeoSeries 's', you can use '~s.is_empty & s.notna()' to get back the old behaviour.\r\n\r\nTo further ignore this warning, you can do: \r\nimport warnings; warnings.filterwarnings('ignore', 'GeoSeries.notna', UserWarning)\r\n  .loc[lambda f: ~f.geometry.is_empty & f.geometry.notna()]\r\n<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\analysis_kernels.py:131: UserWarning: GeoSeries.notna() previously returned False for both missing (None) and empty geometries. Now, it only returns False for missing values. Since the calling GeoSeries contains empty geometries, the result has changed compared to previous versions of GeoPandas.\r\nGiven a GeoSeries 's', you can use '~s.is_empty & s.notna()' to get back the old behaviour.\r\n\r\nTo further ignore this warning, you can do: \r\nimport warnings; warnings.filterwarnings('ignore', 'GeoSeries.notna', UserWarning)\r\n  .loc[lambda f: ~f.geometry.is_empty & f.geometry.notna()]\r\n"
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 632,
+      "reference_rows": 632,
+      "fields": {
+        "source_id": true,
+        "band_id": true,
+        "inside_length_m": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": true,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.6132434000028297,
+      "infrastructure_error": false,
+      "diagnostic": "<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\analysis_kernels.py:131: UserWarning: GeoSeries.notna() previously returned False for both missing (None) and empty geometries. Now, it only returns False for missing values. Since the calling GeoSeries contains empty geometries, the result has changed compared to previous versions of GeoPandas.\r\nGiven a GeoSeries 's', you can use '~s.is_empty & s.notna()' to get back the old behaviour.\r\n\r\nTo further ignore this warning, you can do: \r\nimport warnings; warnings.filterwarnings('ignore', 'GeoSeries.notna', UserWarning)\r\n  .loc[lambda f: ~f.geometry.is_empty & f.geometry.notna()]\r\n<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\analysis_kernels.py:131: UserWarning: GeoSeries.notna() previously returned False for both missing (None) and empty geometries. Now, it only returns False for missing values. Since the calling GeoSeries contains empty geometries, the result has changed compared to previous versions of GeoPandas.\r\nGiven a GeoSeries 's', you can use '~s.is_empty & s.notna()' to get back the old behaviour.\r\n\r\nTo further ignore this warning, you can do: \r\nimport warnings; warnings.filterwarnings('ignore', 'GeoSeries.notna', UserWarning)\r\n  .loc[lambda f: ~f.geometry.is_empty & f.geometry.notna()]\r\n<PROJECT_ROOT>\\runtime\\experiment50-functional-baseline-v1\\kimi\\controller\\functional\\functional_gis_baseline\\analysis_kernels.py:131: UserWarning: GeoSeries.notna() previously returned False for both missing (None) and empty geometries. Now, it only returns False for missing values. Since the calling GeoSeries contains empty geometries, the result has changed compared to previous versions of GeoPandas.\r\nGiven a GeoSeries 's', you can use '~s.is_empty & s.notna()' to get back the old behaviour.\r\n\r\nTo further ignore this warning, you can do: \r\nimport warnings; warnings.filterwarnings('ignore', 'GeoSeries.notna', UserWarning)\r\n  .loc[lambda f: ~f.geometry.is_empty & f.geometry.notna()]\r\n"
+    },
+    "evaluation": {
+      "passed": true,
+      "structure_equal": true,
+      "rows": 632,
+      "reference_rows": 632,
+      "fields": {
+        "source_id": true,
+        "band_id": true,
+        "inside_length_m": true
+      },
+      "geometry_equal": true,
+      "max_geometry_distance": 0.0,
+      "max_geometry_difference_area": 0.0
+    }
+  },
+  "infrastructure_error": false,
+  "correct": true,
+  "model_elapsed_s": 231.42063139998936,
+  "provider_reported_usage": {
+    "prompt_tokens": 13844,
+    "completion_tokens": 5287,
+    "total_tokens": 19131
+  },
+  "requests_with_usage": 1
+}

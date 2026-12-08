@@ -1,0 +1,44 @@
+{
+  "task_id": "49",
+  "original_task_id": "T09",
+  "category": "Raster",
+  "task_description": "49｜地形坡度三级分区\r\n\r\n输入资源：terrain_dem。输入已统一到公开资源目录中的投影坐标系。用3×3 Horn法计算坡度角度；<5°为1，[5°,15°)为2，≥15°为3；边缘或含NoData窗口保持NoData。\r\n距离、长度、面积均按EPSG:32649投影平面单位计算。仅输出契约指定字段，不输出额外字段。交付单个GeoPackage图层或GeoTIFF，保持输入几何/栅格网格；不使用源目录已有Result/result作为答案。\r\n\r\n输出契约：\r\n{\r\n  \"type\": \"Raster\",\r\n  \"container\": \"GeoTIFF\",\r\n  \"bands\": [\r\n    \"slope_class\"\r\n  ],\r\n  \"crs\": \"EPSG:32649\",\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09\r\n}\r\n",
+  "resources": [
+    {
+      "id": "terrain_dem",
+      "type": "Raster",
+      "revision": "source-bf888e37a35ad8c7",
+      "path": "inputs/resource_000.tif",
+      "title": "terrain_dem",
+      "sha256": "bf888e37a35ad8c7f223ed39d2796d0cd6a06772bc9a87df999109d00c271a40",
+      "raster": {
+        "bands": [
+          "Elevation"
+        ],
+        "crs": "EPSG:32649",
+        "width": 498,
+        "height": 504,
+        "transform": [
+          24.938532193519666,
+          0.0,
+          353161.32894666505,
+          0.0,
+          -24.938532193519666,
+          4203472.188775915
+        ]
+      },
+      "vector": null
+    }
+  ],
+  "output_contract": {
+    "type": "Raster",
+    "container": "GeoTIFF",
+    "bands": [
+      "slope_class"
+    ],
+    "crs": "EPSG:32649",
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09
+  },
+  "reference_path": "private/49/result.tif"
+}

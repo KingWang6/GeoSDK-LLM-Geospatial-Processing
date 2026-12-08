@@ -1,0 +1,54 @@
+{
+  "task_id": "06",
+  "original_task_id": "J06",
+  "category": "Vector",
+  "task_description": "输入标识：metro。\r\n\r\n在 EPSG:32650 下，为每个地铁站寻找除自身之外距离最近的 3 个站点，输出从源站到邻站的直线，包含源标识、邻站标识、近邻次序和距离。同距离按邻站 source_id 升序排序；保留方向，因此 A→B 与 B→A 是不同记录。仅表示几何邻接，不表示地铁线路连接。\r\n\r\n\r\n输入准备规则：source_id 为原始零起始行号；公交 xy_id 按重投影前精确坐标对编号，同坐标记录共享 xy_id，记录不删除。原始业务属性不参与本任务。\r\n\r\n输出规范：\r\n{\r\n  \"type\": \"Vector\",\r\n  \"container\": \"GeoPackage\",\r\n  \"required_fields\": [\r\n    \"from_id\",\r\n    \"to_id\",\r\n    \"rank\",\r\n    \"distance_m\"\r\n  ],\r\n  \"key_fields\": [\r\n    \"from_id\",\r\n    \"rank\"\r\n  ],\r\n  \"crs\": \"EPSG:32650\",\r\n  \"exact_fields\": [\r\n    \"from_id\",\r\n    \"to_id\",\r\n    \"rank\"\r\n  ],\r\n  \"numeric_atol\": 1e-08,\r\n  \"numeric_rtol\": 1e-09,\r\n  \"geometry_area_atol\": 1e-06,\r\n  \"geometry_distance_atol\": 1e-07,\r\n  \"extra_fields\": \"forbidden\",\r\n  \"null_statistics\": \"empty count=0; missing means and undefined differences=null; retain empty classes when requested\",\r\n  \"layer_policy\": \"one GeoPackage layer; layer name unrestricted\"\r\n}\r\n",
+  "resources": [
+    {
+      "id": "metro",
+      "type": "Vector",
+      "revision": "candidate-21d858ef40e8002f",
+      "path": "inputs/resource_000.gpkg",
+      "title": "metro",
+      "sha256": "21d858ef40e8002fd3cd2c0af1203f1a6d23a52b0722aec170ae0224ef14693b",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Point"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ],
+  "output_contract": {
+    "type": "Vector",
+    "container": "GeoPackage",
+    "required_fields": [
+      "from_id",
+      "to_id",
+      "rank",
+      "distance_m"
+    ],
+    "key_fields": [
+      "from_id",
+      "rank"
+    ],
+    "crs": "EPSG:32650",
+    "exact_fields": [
+      "from_id",
+      "to_id",
+      "rank"
+    ],
+    "numeric_atol": 1e-08,
+    "numeric_rtol": 1e-09,
+    "geometry_area_atol": 1e-06,
+    "geometry_distance_atol": 1e-07,
+    "extra_fields": "forbidden",
+    "null_statistics": "empty count=0; missing means and undefined differences=null; retain empty classes when requested",
+    "layer_policy": "one GeoPackage layer; layer name unrestricted"
+  },
+  "reference_path": "private/06/result.gpkg"
+}

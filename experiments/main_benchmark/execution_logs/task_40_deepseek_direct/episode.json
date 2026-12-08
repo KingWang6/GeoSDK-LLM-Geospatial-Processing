@@ -1,0 +1,67 @@
+{
+  "id": "R11-python-r01",
+  "task_id": "R11",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/R11-python-r01.json",
+  "context_sha256": "618c512b3242674c0a6b5fa8a10e7616cc1ed56340ec5f3430877820b8940988",
+  "model_requests": 1,
+  "elapsed_s": 196.93221339999945,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 1.0624710000010964,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-old20-deepseek-r1-v2-network\\episodes\\R11-python-r01\\attempt-00\\request\\program.py\", line 208, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-old20-deepseek-r1-v2-network\\episodes\\R11-python-r01\\attempt-00\\request\\program.py\", line 148, in main\r\n    band_geoms[b] = unary_union(geoms_by_band[b])\r\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\shapely\\ops.py\", line 123, in unary_union\r\n    return shapely.union_all(geoms, axis=None)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\shapely\\decorators.py\", line 184, in wrapper\r\n    result = func(*args, **kwargs)\r\n             ^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\shapely\\set_operations.py\", line 535, in union_all\r\n    collections = lib.create_collection(\r\n                  ^^^^^^^^^^^^^^^^^^^^^^\r\nTypeError: One of the arguments is of incorrect type. Please provide only Geometry objects.\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-old20-deepseek-r1-v2-network\\episodes\\R11-python-r01\\attempt-00\\request\\program.py\", line 208, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-old20-deepseek-r1-v2-network\\episodes\\R11-python-r01\\attempt-00\\request\\program.py\", line 148, in main\r\n    band_geoms[b] = unary_union(geoms_by_band[b])\r\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\shapely\\ops.py\", line 123, in unary_union\r\n    return shapely.union_all(geoms, axis=None)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\shapely\\decorators.py\", line 184, in wrapper\r\n    result = func(*args, **kwargs)\r\n             ^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\shapely\\set_operations.py\", line 535, in union_all\r\n    collections = lib.create_collection(\r\n                  ^^^^^^^^^^^^^^^^^^^^^^\r\nTypeError: One of the arguments is of incorrect type. Please provide only Geometry objects.\r\n"
+      }
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": false,
+    "output_success": false,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 1,
+      "timed_out": false,
+      "elapsed_s": 1.0624710000010964,
+      "infrastructure_error": false,
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-old20-deepseek-r1-v2-network\\episodes\\R11-python-r01\\attempt-00\\request\\program.py\", line 208, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-old20-deepseek-r1-v2-network\\episodes\\R11-python-r01\\attempt-00\\request\\program.py\", line 148, in main\r\n    band_geoms[b] = unary_union(geoms_by_band[b])\r\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\shapely\\ops.py\", line 123, in unary_union\r\n    return shapely.union_all(geoms, axis=None)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\shapely\\decorators.py\", line 184, in wrapper\r\n    result = func(*args, **kwargs)\r\n             ^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\shapely\\set_operations.py\", line 535, in union_all\r\n    collections = lib.create_collection(\r\n                  ^^^^^^^^^^^^^^^^^^^^^^\r\nTypeError: One of the arguments is of incorrect type. Please provide only Geometry objects.\r\n"
+    },
+    "error": {
+      "code": "EXECUTION",
+      "message": "Program execution failed",
+      "details": {
+        "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-old20-deepseek-r1-v2-network\\episodes\\R11-python-r01\\attempt-00\\request\\program.py\", line 208, in <module>\r\n    main()\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-old20-deepseek-r1-v2-network\\episodes\\R11-python-r01\\attempt-00\\request\\program.py\", line 148, in main\r\n    band_geoms[b] = unary_union(geoms_by_band[b])\r\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\shapely\\ops.py\", line 123, in unary_union\r\n    return shapely.union_all(geoms, axis=None)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\shapely\\decorators.py\", line 184, in wrapper\r\n    result = func(*args, **kwargs)\r\n             ^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\shapely\\set_operations.py\", line 535, in union_all\r\n    collections = lib.create_collection(\r\n                  ^^^^^^^^^^^^^^^^^^^^^^\r\nTypeError: One of the arguments is of incorrect type. Please provide only Geometry objects.\r\n"
+      }
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 194.0982561000019,
+  "provider_reported_usage": {
+    "prompt_tokens": 10427,
+    "completion_tokens": 23937,
+    "total_tokens": 34364
+  },
+  "requests_with_usage": 1
+}

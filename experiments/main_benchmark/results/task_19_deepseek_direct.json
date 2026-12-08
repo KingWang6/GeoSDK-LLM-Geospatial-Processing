@@ -1,0 +1,35 @@
+{
+  "task_number": "19",
+  "original_task_id": "N07",
+  "model": "deepseek",
+  "arm": "python",
+  "episode_id": "N07-python-r01",
+  "primary_correct": false,
+  "raw_correct": false,
+  "failure_stage": "analytical_result",
+  "execution_success": true,
+  "output_success": true,
+  "raw_error_code": null,
+  "raw_evaluation": {
+    "passed": false,
+    "structure_equal": true,
+    "rows": 5591,
+    "reference_rows": 5591,
+    "fields": {
+      "delta_relief_7_m": true,
+      "part_id": false,
+      "source_id": true,
+      "chainage_m": true,
+      "relief_7_m": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 4.799926683327254e-10,
+    "max_geometry_difference_area": 0.0
+  },
+  "result_path": "outputs/experiment50-records/artifacts/19/deepseek/python/result.gpkg",
+  "file_sha256": {
+    "program.py": "691731330d3054ef2e382783a6492c0c1a6b7d8448230994a073a9afec90b237",
+    "result.gpkg": "6ca1f33480cd63a9fcdc08f8c19b49453dd8ff18cb6f79c2083ec89a40cbd209"
+  },
+  "archived_outcome_sha256": "1ce48749ad5d1899a6524e6cfde2c86b0297e60991a98ec53cfe6bc57afa39d3"
+}

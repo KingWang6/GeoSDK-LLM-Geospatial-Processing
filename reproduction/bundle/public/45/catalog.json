@@ -1,0 +1,41 @@
+{
+  "schema_version": "geosdk.catalog/1",
+  "resources": [
+    {
+      "id": "north_roads",
+      "type": "Vector",
+      "revision": "source-64d453931d2e55de",
+      "path": "inputs/resource_000.gpkg",
+      "title": "north_roads",
+      "sha256": "64d453931d2e55debb7e5e9bde4869dbad523b341fcc9a7503a3c2e2aa99d40e",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32649",
+        "geometry_types": [
+          "LineString"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    },
+    {
+      "id": "south_roads",
+      "type": "Vector",
+      "revision": "source-4cf3636d05ef5f2b",
+      "path": "inputs/resource_001.gpkg",
+      "title": "south_roads",
+      "sha256": "4cf3636d05ef5f2b1b8f3be46dc87cb1ada93e5edbcadbcaf8c36afd0c7ed6c2",
+      "raster": null,
+      "vector": {
+        "crs": "EPSG:32649",
+        "geometry_types": [
+          "LineString"
+        ],
+        "fields": [
+          "source_id"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "on": {
+      "items": {
+        "type": "string"
+      },
+      "title": "On",
+      "type": "array"
+    },
+    "fields": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Fields",
+      "type": "array"
+    }
+  },
+  "required": [
+    "on",
+    "fields"
+  ],
+  "title": "JoinParams",
+  "type": "object"
+}

@@ -1,0 +1,49 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "field": {
+      "minLength": 1,
+      "title": "Field",
+      "type": "string"
+    },
+    "predicate": {
+      "enum": [
+        "lt",
+        "le",
+        "eq",
+        "ne",
+        "ge",
+        "gt"
+      ],
+      "title": "Predicate",
+      "type": "string"
+    },
+    "value": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "integer"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Value"
+    }
+  },
+  "required": [
+    "field",
+    "predicate",
+    "value"
+  ],
+  "title": "FilterParams",
+  "type": "object"
+}

@@ -1,0 +1,15 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "resource_id": {
+      "minLength": 1,
+      "title": "Resource Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "resource_id"
+  ],
+  "title": "LoadParams",
+  "type": "object"
+}

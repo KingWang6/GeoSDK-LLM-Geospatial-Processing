@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying GeoSDK study and identify the code release used."
+title: "GeoSDK LLM Geospatial Processing"
+type: software
+authors:
+  - name: "GeoSDK study team"
+license: MIT
+version: "0.1.0"
+preferred-citation:
+  type: article
+  title: "A Declarative SDK-Based Framework for Reliable LLM-Driven Geospatial Processing"
+  authors:
+    - family-names: Wang
+      given-names: Jin
+    - family-names: Xie
+      given-names: Wei
+    - family-names: Yue
+      given-names: Songshan
+    - family-names: Chen
+      given-names: Min
+    - family-names: Wen
+      given-names: Yongning

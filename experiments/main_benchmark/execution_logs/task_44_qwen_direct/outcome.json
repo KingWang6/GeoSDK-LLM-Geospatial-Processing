@@ -1,0 +1,24 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": null,
+  "execution_success": false,
+  "output_success": false,
+  "correct": false,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 1,
+    "timed_out": false,
+    "elapsed_s": 0.707017700000506,
+    "infrastructure_error": false,
+    "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-extra10-qwen-r1-v1\\episodes\\T04-python-r01\\attempt-00\\request\\program.py\", line 43, in <module>\r\n    result.to_file(\"outputs/result.gpkg\", driver=\"GPKG\", layer=\"result\")\r\n    ^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pandas\\core\\generic.py\", line 6434, in __getattr__\r\n    return object.__getattribute__(self, name)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAttributeError: 'DataFrame' object has no attribute 'to_file'. Did you mean: 'to_pickle'?\r\n"
+  },
+  "error": {
+    "code": "EXECUTION",
+    "message": "Program execution failed",
+    "details": {
+      "diagnostic": "Traceback (most recent call last):\r\n  File \"<PROJECT_ROOT>\\runtime\\experiment-extra10-qwen-r1-v1\\episodes\\T04-python-r01\\attempt-00\\request\\program.py\", line 43, in <module>\r\n    result.to_file(\"outputs/result.gpkg\", driver=\"GPKG\", layer=\"result\")\r\n    ^^^^^^^^^^^^^^\r\n  File \"<PROJECT_ROOT>\\.venv-geosdk\\Lib\\site-packages\\pandas\\core\\generic.py\", line 6434, in __getattr__\r\n    return object.__getattribute__(self, name)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAttributeError: 'DataFrame' object has no attribute 'to_file'. Did you mean: 'to_pickle'?\r\n"
+    }
+  }
+}

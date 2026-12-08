@@ -1,0 +1,40 @@
+{
+  "attempt": 0,
+  "source_received": true,
+  "parse_success": true,
+  "graph_success": null,
+  "execution_success": true,
+  "output_success": true,
+  "correct": true,
+  "infrastructure_error": false,
+  "execution": {
+    "returncode": 0,
+    "timed_out": false,
+    "elapsed_s": 1.239132000002428,
+    "infrastructure_error": false,
+    "diagnostic": ""
+  },
+  "evaluation": {
+    "passed": true,
+    "structure_equal": true,
+    "rows": 9,
+    "reference_rows": 9,
+    "fields": {
+      "own_difference": true,
+      "grid_id": true,
+      "nov_pair_mean": true,
+      "pair_valid_ratio": true,
+      "nov_valid_ratio": true,
+      "may_valid_ratio": true,
+      "nov_own_mean": true,
+      "may_own_mean": true,
+      "n_total": true,
+      "n_index_pair": true,
+      "may_pair_mean": true,
+      "paired_difference": true
+    },
+    "geometry_equal": true,
+    "max_geometry_distance": 0.0,
+    "max_geometry_difference_area": 0.0
+  }
+}

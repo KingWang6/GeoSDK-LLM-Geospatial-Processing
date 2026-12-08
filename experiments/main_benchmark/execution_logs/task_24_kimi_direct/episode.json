@@ -1,0 +1,71 @@
+{
+  "id": "N12-python-r01",
+  "task_id": "N12",
+  "arm": "python",
+  "repetition": 1,
+  "context": "contexts/N12-python-r01.json",
+  "context_sha256": "125f60925a36e416a15edd5a10b7ccf7f0bf5e327d923cfb5e4b948e61905b1c",
+  "model_requests": 1,
+  "elapsed_s": 156.05770779999875,
+  "first_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.5039593000037712,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": false,
+      "rows": 728,
+      "reference_rows": 216,
+      "error": "OUTPUT_STRUCTURE",
+      "missing_fields": [],
+      "extra_fields": []
+    }
+  },
+  "final_attempt": {
+    "attempt": 0,
+    "source_received": true,
+    "parse_success": true,
+    "graph_success": null,
+    "execution_success": true,
+    "output_success": true,
+    "correct": false,
+    "infrastructure_error": false,
+    "execution": {
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_s": 1.5039593000037712,
+      "infrastructure_error": false,
+      "diagnostic": ""
+    },
+    "evaluation": {
+      "passed": false,
+      "structure_equal": false,
+      "rows": 728,
+      "reference_rows": 216,
+      "error": "OUTPUT_STRUCTURE",
+      "missing_fields": [],
+      "extra_fields": []
+    }
+  },
+  "infrastructure_error": false,
+  "correct": false,
+  "model_elapsed_s": 154.0331495999999,
+  "provider_reported_usage": {
+    "prompt_tokens": 9488,
+    "completion_tokens": 4283,
+    "total_tokens": 13771
+  },
+  "requests_with_usage": 1
+}
