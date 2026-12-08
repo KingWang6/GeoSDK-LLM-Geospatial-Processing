@@ -1945,6 +1945,7 @@
       "additionalProperties": false,
       "properties": {
         "by": {
+          "description": "Column names in output order.",
           "items": {
             "type": "string"
           },
@@ -1952,10 +1953,10 @@
           "type": "array"
         }
       },
-      "title": "DissolveParams",
+      "title": "TableSelectParams",
       "type": "object"
     },
-    "summary": "Select columns specified by by; preserve row order."
+    "summary": "Select the specified table columns in order while preserving row order."
   },
   {
     "id": "geo:vector.sort_geometry:v1",

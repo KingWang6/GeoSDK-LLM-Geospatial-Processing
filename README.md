@@ -11,7 +11,7 @@ This repository accompanies the GeoSDK study of first-generation program correct
 ## Audit the study
 
 - [Episode-level ledger](results/main_results.csv) links to the generated program, request, execution outcome, and evaluation for each episode.
-- [Paired outcomes](results/paired_comparisons.csv) and [paired statistics](results/statistical_results.csv) are reproducible with standard Python.
+- [Method accuracies and confidence intervals](results/method_accuracy.csv), [paired outcomes](results/paired_comparisons.csv), and [paired statistics](results/statistical_results.csv) are reproducible with standard Python.
 - [Benchmark tasks](benchmark/tasks), [output contracts](benchmark/output_contracts), [resource manifest](benchmark/resources_manifest.csv), and [prompt index](prompts/prompt_index.csv) document the inputs to the models.
 - [Source code](src), [version provenance](provenance/run_index.json), and [independent reference workflows](reference_workflows) document the implementation.
 - [Mechanism programs and logs](experiments/mechanism_experiments) and [failure cases](results/failure_analysis.csv) support the qualitative analysis.

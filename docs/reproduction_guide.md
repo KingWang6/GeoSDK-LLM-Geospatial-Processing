@@ -2,7 +2,13 @@
 
 ## Audit archived findings
 
-Run `python scripts/paired_statistics.py --output recomputed_statistics` and compare the resulting CSVs with [results](../results). `python scripts/analyze_failures.py` summarizes primary outcome stages. The paired exact test uses the two discordant counts. The pooled test treats model-task pairs as independent and is descriptive. The percentile intervals resample task IDs and keep the three models together within each sampled task. Related tasks can share datasets.
+Run `python scripts/paired_statistics.py --output recomputed_statistics` to reproduce Tables 4–6 from the [episode-level scores](../results/main_results.csv). [Method accuracy](../results/method_accuracy.csv) gives the pooled accuracies and their intervals for Table 4. [Paired comparisons](../results/paired_comparisons.csv) gives the model-task outcomes used to compute the per-model counts in Table 4. [Paired statistics](../results/statistical_results.csv) gives the pooled paired counts and differences for Table 5 and the Holm-adjusted p-values for Table 6.
+
+The 95% percentile intervals use 20,000 draws with seed `20261208`. Each draw samples 50 task IDs with replacement. Pooled intervals keep all three models together within each sampled task, and each comparison uses the same sampled tasks for both methods. Rates and interval limits in the CSVs are proportions. Related tasks can share datasets.
+
+The two-sided exact McNemar test uses the discordant counts. Holm correction covers the nine tests formed by three method comparisons and three models. The pooled p-values treat model-task pairs as independent and are descriptive. Their Holm-adjusted field is blank.
+
+Run `python scripts/analyze_failures.py` to summarize primary outcome stages.
 
 The [main results ledger](../results/main_results.csv) references the archived requests, programs, execution logs, and evaluations. System messages include task-specific context. [prompt_index.csv](../prompts/prompt_index.csv) connects each request to its full system text by SHA-256. The model identifiers describe the recorded endpoint assignments. Provider build identifiers and server-side quantization for the API aliases are unavailable.
 

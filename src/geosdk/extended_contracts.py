@@ -11,6 +11,10 @@ class DissolveParams(Contract):
     by: list[str] = Field(default_factory=list)
 
 
+class TableSelectParams(Contract):
+    by: list[str] = Field(default_factory=list, description="Column names in output order.")
+
+
 class MeasureParams(Contract):
     field: str = Field(min_length=1)
     metric: Literal["area", "length"]
@@ -323,8 +327,8 @@ def specifications(spec):
                 "table.select",
                 "Table",
                 {"collection": "Table"},
-                DissolveParams,
-                "Select columns specified by by; preserve row order.",
+                TableSelectParams,
+                "Select the specified table columns in order while preserving row order.",
             ),
         ]
     )
